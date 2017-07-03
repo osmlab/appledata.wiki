@@ -20,7 +20,8 @@ Click the plus sign at upper right to add a new one.
 
 ![](https://i.imgur.com/fw04Miq.png)
 
-Type a name like Validation Paint or whatever you'd like, and put https://github.com/osmlab/appledata/archive/josm_paint_inline_validation.zip in the URL field, and the paint style will appear in your Map Paint Styles window.
+Type a name like Inline Validation or whatever you'd like, and put `https://github.com/osmlab/appledata/archive/josm_paint_inline_validation.zip` in the URL field, and the paint style will appear in your Map Paint Styles window.
+
 ### How It Works
 
 This paint style uses mapcss to flag a variety of data situations for review. Proactively flagging for incorrect tag combinations, missing tags, or suspicious data can help identify errors much faster than reviewing each feature.
