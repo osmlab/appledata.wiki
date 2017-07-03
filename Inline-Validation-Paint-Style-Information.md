@@ -24,7 +24,7 @@ Type a name like Inline Validation or whatever you'd like, and put `https://gith
 
 ### How It Works
 
-This paint style uses mapcss to flag a variety of data situations for review. Proactively flagging for incorrect tag combinations, missing tags, or suspicious data can help identify errors much faster than reviewing each feature.
+This paint style uses [MapCSS](http://wiki.openstreetmap.org/wiki/MapCSS) to flag a variety of data situations for review. Proactively flagging for incorrect tag combinations, missing tags, or suspicious data can help identify errors much faster than reviewing each feature.
 
 This style, by no means, is an absolute replacement for JOSM Validation Checks and is intented to suppliment the JOSM Validation Checks.
 
