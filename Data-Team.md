@@ -15,6 +15,14 @@ Below is a list of the team members supporting the mapping projects.
 | [pseudathi](http://www.openstreetmap.org/user/pseudathi)            | 
 | [pj_99](http://www.openstreetmap.org/user/pj_99)            | 
 | [div5](http://www.openstreetmap.org/user/div5)            |
+| [NoSwet](http://www.openstreetmap.org/user/NoSwet)            |
+| [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            |
+| [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
+| [StreetSai](http://www.openstreetmap.org/user/StreetSai)            |
+| [And_12](http://www.openstreetmap.org/user/And_12)            |
+| [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
+| [happy-camper](https://www.openstreetmap.org/user/happy-camper)            |
+| [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
