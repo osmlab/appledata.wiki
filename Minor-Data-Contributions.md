@@ -1,4 +1,4 @@
-This contribution is made available for use under the OpenStreetMap ODbL license.
+This contribution is made available for use under the OpenStreetMap [ODbL](https://opendatacommons.org/licenses/odbl/) license.
 
 Projection: This data is in EPSG 4326, WGS 84 https://epsg.io/4326
 
