@@ -27,6 +27,11 @@ Below is a list of the team members supporting the mapping projects.
 | [bmpira](http://www.openstreetmap.org/user/bmpira)            |
 | [vitavikas](http://www.openstreetmap.org/user/vitavikas)            |
 | [arugula3](http://www.openstreetmap.org/user/arugula3) |
+| [s_rilla](https://www.openstreetmap.org/user/s_rilla) |
+| [Savinirs](https://www.openstreetmap.org/user/Savinirs) |
+| [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
+| [Anilina](https://www.openstreetmap.org/user/Anilina) |
+| [Lilles](https://www.openstreetmap.org/user/Lilles) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
