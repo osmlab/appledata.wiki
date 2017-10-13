@@ -34,6 +34,11 @@ Below is a list of the team members supporting the mapping projects.
 | [Lilles](https://www.openstreetmap.org/user/Lilles) |
 | [bolalala](https://www.openstreetmap.org/user/bolalala) |
 | [mala16](https://www.openstreetmap.org/user/mala16) |
+| [Rasterfarian89](https://www.openstreetmap.org/user/Rasterfarian89) |
+| [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
+| [harharhar3](https://www.openstreetmap.org/user/harharhar3) |
+| [da_mappiest](https://www.openstreetmap.org/user/da_mappiest) |
+| [sabi90](https://www.openstreetmap.org/user/sabi90) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
