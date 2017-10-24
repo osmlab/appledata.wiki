@@ -39,6 +39,9 @@ Below is a list of the team members supporting the mapping projects.
 | [harharhar3](https://www.openstreetmap.org/user/harharhar3) |
 | [da_mappiest](https://www.openstreetmap.org/user/da_mappiest) |
 | [sabi90](https://www.openstreetmap.org/user/sabi90) |
+| [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
+| [geo_roads](https://www.openstreetmap.org/user/geo_roads) |
+| [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
