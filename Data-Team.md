@@ -42,6 +42,10 @@ Below is a list of the team members supporting the mapping projects.
 | [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
 | [geo_roads](https://www.openstreetmap.org/user/geo_roads) |
 | [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
+| [vince_togi](https://www.openstreetmap.org/user/vince_togi) |
+| [pink84](https://www.openstreetmap.org/user/pink84) |
+| [mappy_sravy](https://www.openstreetmap.org/user/mappy_sravy) |
+| [KrisC17](https://www.openstreetmap.org/user/KrisC17) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
