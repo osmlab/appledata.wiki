@@ -51,6 +51,14 @@ Below is a list of the team members supporting the mapping projects.
 | [Hersheys](https://www.openstreetmap.org/user/Hersheys) |
 | [shuboom](https://www.openstreetmap.org/user/shuboom) |
 | [KartoSliwka](https://www.openstreetmap.org/user/KartoSliwka) |
+| [Wonderworld](https://www.openstreetmap.org/user/Wonderworld) |
+| [whatmeinfallible](https://www.openstreetmap.org/user/whatmeinfallible) |
+| [Isabeau_Navarre](https://www.openstreetmap.org/user/Isabeau_Navarre) |
+| [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
+| [Red_Ranger](https://www.openstreetmap.org/user/Red_Ranger) |
+| [ebraplmap](https://www.openstreetmap.org/user/ebraplmap) |
+| [Avocadough!](https://www.openstreetmap.org/user/Avocadough!) |
+| [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
