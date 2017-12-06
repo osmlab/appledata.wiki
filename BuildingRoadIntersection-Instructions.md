@@ -1,6 +1,6 @@
 Apple’s data team created a MapRoulette challenge for Building-Road Intersections. Here's more about what the checks look for and how to fix the issues.
 
-We created the checks using [Atlas](https://github.com/osmlab/atlas-checks), a tool we developed that anyone can use to query and find potential issues in OpenStreetMap data. After making the checks with Atlas we added them to MapRoulette as challenges.
+We created the checks using [Atlas](https://github.com/osmlab/atlas-checks), a tool we developed that anyone can use to query and find potential issues in OpenStreetMap data. After making the checks with Atlas we added them to [MapRoulette](http://maproulette.org/map/2820/) as challenges.
 
 ### BuildingRoadIntersectionCheck challenge
 
