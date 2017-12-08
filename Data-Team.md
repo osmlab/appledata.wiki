@@ -60,14 +60,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Avocadough!](https://www.openstreetmap.org/user/Avocadough!) |
 | [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
 | [RockyRacoon](https://www.openstreetmap.org/user/RockyRacoon) |
-| [katykiran](https://www.openstreetmap.org/user/katykiran) |
-| [spartan7](https://www.openstreetmap.org/user/spartan7) |
-| [Mr_sidwin](https://www.openstreetmap.org/user/Mr_sidwin) |
-| [poly_yash05](https://www.openstreetmap.org/user/poly_yash05) |
-| [saye_Krun](https://www.openstreetmap.org/user/saye_Krun) |
-| [Niksy_18](https://www.openstreetmap.org/user/Niksy_18) |
-| [akeesa](https://www.openstreetmap.org/user/akeesa) |
-| [ishveen5](https://www.openstreetmap.org/user/ishveen5) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
