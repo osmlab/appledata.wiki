@@ -5,3 +5,5 @@ Projection: This data is in EPSG 4326, WGS 84 https://epsg.io/4326
 | Country     | Description | Link |
 | ------------|-------------|------------|
 | Ukraine      | 20 features   |  [Download](https://apple.box.com/s/cvrm43iab9ub405w8hg5e7t4vpgav923)   |
+| Ukraine part 2 | 1 feature | [Download](https://apple.box.com/s/5r7na2idanl4kdhq18gs2l9q8xaexku1)    |
+| Belarus | 1 feature | [Download](https://apple.box.com/s/dqu26f6rttmcke401an0ikx0opa8paio) |
