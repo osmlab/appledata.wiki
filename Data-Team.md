@@ -11,11 +11,8 @@ Below is a list of the team members supporting the mapping projects.
 | [geoJenn](http://www.openstreetmap.org/user/geoJenn)            |  
 | [brittster](http://www.openstreetmap.org/user/brittster)            | 
 | [CapAhab](http://www.openstreetmap.org/user/CapAhab)            | 
-| [prade_g](http://www.openstreetmap.org/user/prade_g)            | 
-| [pseudathi](http://www.openstreetmap.org/user/pseudathi)            | 
 | [pj_99](http://www.openstreetmap.org/user/pj_99)            | 
 | [div5](http://www.openstreetmap.org/user/div5)            |
-| [NoSwet](http://www.openstreetmap.org/user/NoSwet)            |
 | [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            |
 | [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
 | [StreetSai](http://www.openstreetmap.org/user/StreetSai)            |
