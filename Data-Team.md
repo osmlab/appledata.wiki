@@ -68,6 +68,12 @@ Below is a list of the team members supporting the mapping projects.
 | [Niksy_18](https://www.openstreetmap.org/user/Niksy_18) |
 | [akeesa](https://www.openstreetmap.org/user/akeesa) |
 | [ishveen5](https://www.openstreetmap.org/user/ishveen5) |
+| [K_Run13](https://www.openstreetmap.org/user/K_Run13) |
+| [Mkarth](https://www.openstreetmap.org/user/Mkarth) |
+| [Spidey10](https://www.openstreetmap.org/user/Spidey10) |
+| [Bhag_V](https://www.openstreetmap.org/user/Bhag_V) |
+| [Scheve](https://www.openstreetmap.org/user/Scheve) |
+| [varP87](https://www.openstreetmap.org/user/varP87) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
