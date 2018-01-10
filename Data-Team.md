@@ -71,6 +71,11 @@ Below is a list of the team members supporting the mapping projects.
 | [Bhag_V](https://www.openstreetmap.org/user/Bhag_V) |
 | [Scheve](https://www.openstreetmap.org/user/Scheve) |
 | [varP87](https://www.openstreetmap.org/user/varP87) |
+| [Deer_24](https://www.openstreetmap.org/user/Deer_24) |
+| [Brat_43](https://www.openstreetmap.org/user/Brat_43) |
+| [Gushiv01](https://www.openstreetmap.org/user/Gushiv01) |
+| [Umas2](https://www.openstreetmap.org/user/Umas2) |
+| [18Vish](https://www.openstreetmap.org/user/18Vish) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
