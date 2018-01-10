@@ -7,8 +7,6 @@ Below is a list of the team members supporting the mapping projects.
 | [cartogram](https://www.openstreetmap.org/user/cartogram)      |  
 | [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |
 | [Evandering](http://www.openstreetmap.org/user/Evandering)            | 
-| [bgard](http://www.openstreetmap.org/user/bgard)            | 
-| [geoJenn](http://www.openstreetmap.org/user/geoJenn)            |  
 | [brittster](http://www.openstreetmap.org/user/brittster)            | 
 | [CapAhab](http://www.openstreetmap.org/user/CapAhab)            | 
 | [pj_99](http://www.openstreetmap.org/user/pj_99)            | 
@@ -28,10 +26,8 @@ Below is a list of the team members supporting the mapping projects.
 | [Savinirs](https://www.openstreetmap.org/user/Savinirs) |
 | [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
 | [Anilina](https://www.openstreetmap.org/user/Anilina) |
-| [Lilles](https://www.openstreetmap.org/user/Lilles) |
 | [bolalala](https://www.openstreetmap.org/user/bolalala) |
 | [mala16](https://www.openstreetmap.org/user/mala16) |
-| [Rasterfarian89](https://www.openstreetmap.org/user/Rasterfarian89) |
 | [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
 | [harharhar3](https://www.openstreetmap.org/user/harharhar3) |
 | [da_mappiest](https://www.openstreetmap.org/user/da_mappiest) |
