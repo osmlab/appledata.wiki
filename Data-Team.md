@@ -6,9 +6,7 @@ Below is a list of the team members supporting the mapping projects.
 | [feta2](http://www.openstreetmap.org/user/feta2)             | 
 | [cartogram](https://www.openstreetmap.org/user/cartogram)      |  
 | [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |
-| [Evandering](http://www.openstreetmap.org/user/Evandering)            | 
 | [brittster](http://www.openstreetmap.org/user/brittster)            | 
-| [CapAhab](http://www.openstreetmap.org/user/CapAhab)            | 
 | [pj_99](http://www.openstreetmap.org/user/pj_99)            | 
 | [div5](http://www.openstreetmap.org/user/div5)            |
 | [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            |
@@ -45,10 +43,8 @@ Below is a list of the team members supporting the mapping projects.
 | [shuboom](https://www.openstreetmap.org/user/shuboom) |
 | [KartoSliwka](https://www.openstreetmap.org/user/KartoSliwka) |
 | [Wonderworld](https://www.openstreetmap.org/user/Wonderworld) |
-| [whatmeinfallible](https://www.openstreetmap.org/user/whatmeinfallible) |
 | [Isabeau_Navarre](https://www.openstreetmap.org/user/Isabeau_Navarre) |
 | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
-| [Red_Ranger](https://www.openstreetmap.org/user/Red_Ranger) |
 | [ebraplmap](https://www.openstreetmap.org/user/ebraplmap) |
 | [Avocadough!](https://www.openstreetmap.org/user/Avocadough!) |
 | [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
