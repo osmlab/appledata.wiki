@@ -77,6 +77,12 @@ Below is a list of the team members supporting the mapping projects.
 | [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
 | [Maddy66](https://www.openstreetmap.org/user/Maddy66) |
 | [historicalYas](https://www.openstreetmap.org/user/historicalYas) |
+| [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) |
+| [WingardiumMapiosa](https://www.openstreetmap.org/user/WingardiumMapiosa) |
+| [LingleBells](https://www.openstreetmap.org/user/LingleBells) |
+| [berms](https://www.openstreetmap.org/user/berms) |
+| [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
+| [GeoSaurus](https://www.openstreetmap.org/user/GeoSaurus) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
