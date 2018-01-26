@@ -83,6 +83,7 @@ Below is a list of the team members supporting the mapping projects.
 | [berms](https://www.openstreetmap.org/user/berms) |
 | [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
 | [GeoSaurus](https://www.openstreetmap.org/user/GeoSaurus) |
+| [ruggs](https://www.openstreetmap.org/user/ruggs) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
