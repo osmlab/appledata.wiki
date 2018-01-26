@@ -73,6 +73,10 @@ Below is a list of the team members supporting the mapping projects.
 | [kaptainsim](https://www.openstreetmap.org/user/kaptainsim) |
 | [Mark51](https://www.openstreetmap.org/user/Mark51) |
 | [alekk](https://www.openstreetmap.org/user/alekk) |
+| [ballaris](https://www.openstreetmap.org/user/ballaris) |
+| [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
+| [Maddy66](https://www.openstreetmap.org/user/Maddy66) |
+| [historicalYas](https://www.openstreetmap.org/user/historicalYas) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
