@@ -81,6 +81,14 @@ Below is a list of the team members supporting the mapping projects.
 | [berms](https://www.openstreetmap.org/user/berms) |
 | [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
 | [ruggs](https://www.openstreetmap.org/user/ruggs) |
+| [rangolifan](https://www.openstreetmap.org/user/rangolifan) |
+| [vlsl_jay](https://www.openstreetmap.org/user/vlsl_jay) |
+| [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) |
+| [matNJ](https://www.openstreetmap.org/user/matNJ) |
+| [traveledu](https://www.openstreetmap.org/user/traveledu) |
+| [verafutbol](https://www.openstreetmap.org/user/verafutbol) |
+| [rocky_Rockz](https://www.openstreetmap.org/user/rocky_Rockz) |
+
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
