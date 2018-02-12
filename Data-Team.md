@@ -88,6 +88,10 @@ Below is a list of the team members supporting the mapping projects.
 | [traveledu](https://www.openstreetmap.org/user/traveledu) |
 | [verafutbol](https://www.openstreetmap.org/user/verafutbol) |
 | [rocky_Rockz](https://www.openstreetmap.org/user/rocky_Rockz) |
+| [sushBee](https://www.openstreetmap.org/user/sushBee) |
+| [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
+| [happyPy](https://www.openstreetmap.org/user/happyPy) |
+| [chesschamp28](https://www.openstreetmap.org/user/chesschamp28) |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
