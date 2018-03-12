@@ -62,7 +62,10 @@ Below is a list of the team members supporting the mapping projects.
 | [Gushiv01](https://www.openstreetmap.org/user/Gushiv01) |
 | [Umas2](https://www.openstreetmap.org/user/Umas2) |
 | [18Vish](https://www.openstreetmap.org/user/18Vish) |
+| [Xoticc04](https://www.openstreetmap.org/user/Xoticc04) |
 | [luckyNP](https://www.openstreetmap.org/user/luckyNP) |
+| [kaptainsim](https://www.openstreetmap.org/user/kaptainsim) |
+| [Mark51](https://www.openstreetmap.org/user/Mark51) |
 | [alekk](https://www.openstreetmap.org/user/alekk) |
 | [ballaris](https://www.openstreetmap.org/user/ballaris) |
 | [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
@@ -85,6 +88,37 @@ Below is a list of the team members supporting the mapping projects.
 | [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
 | [happyPy](https://www.openstreetmap.org/user/happyPy) |
 | [chesschamp28](https://www.openstreetmap.org/user/chesschamp28) |
+| [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
+| [banglequeen](https://www.openstreetmap.org/user/banglequeen) |
+| [round_the_world](https://www.openstreetmap.org/user/round_the_world) |
+| [pani_rani](https://www.openstreetmap.org/user/pani_rani) |
+| [icecreamfan](https://www.openstreetmap.org/user/icecreamfan) |
+| [Pee_Dee](https://www.openstreetmap.org/user/Pee_Dee) |
+| [photogswa](https://www.openstreetmap.org/user/photogswa) |
+| [g_art_k](https://www.openstreetmap.org/user/g_art_k) |
+| [rony_pony](https://www.openstreetmap.org/user/rony_pony) |
+| [adventureG](https://www.openstreetmap.org/user/adventureG) |
+| [shymy95](https://www.openstreetmap.org/user/shymy95) |
+| [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
+| [Batree](https://www.openstreetmap.org/user/Batree) |
+| [djcomic](https://www.openstreetmap.org/user/djcomic) |
+| [trekB001](https://www.openstreetmap.org/user/trekB001) |
+| [snooker66](https://www.openstreetmap.org/user/snooker66) |
+| [ADKdances](https://www.openstreetmap.org/user/ADKdances) |
+| [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
+| [Rawan18](https://www.openstreetmap.org/user/Rawan18) |
+| [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) |
+| [mapaholic260](https://www.openstreetmap.org/user/mapaholic260) |
+| [mapzania](https://www.openstreetmap.org/user/mapzania) |
+| [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
+| [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) |
+| [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
+| [moviebuffAS](https://www.openstreetmap.org/user/moviebuffAS) |
+| [gmeg_sings](https://www.openstreetmap.org/user/gmeg_sings) |
+| [shinnyS](https://www.openstreetmap.org/user/shinnyS) |
+| [crazy_mathi](https://www.openstreetmap.org/user/crazy_mathi) |
+| [beatboxhelen](https://www.openstreetmap.org/user/beatboxhelen) |
+
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
