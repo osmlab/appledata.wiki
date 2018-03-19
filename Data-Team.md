@@ -118,8 +118,13 @@ Below is a list of the team members supporting the mapping projects.
 | [shinnyS](https://www.openstreetmap.org/user/shinnyS) |
 | [crazy_mathi](https://www.openstreetmap.org/user/crazy_mathi) |
 | [beatboxhelen](https://www.openstreetmap.org/user/beatboxhelen) |
-
-
+| [prettyReady](https://www.openstreetmap.org/user/prettyReady) |
+| [k_honey](https://www.openstreetmap.org/user/k_honey) |
+| [sportyAT](https://www.openstreetmap.org/user/sportyAT) |
+| [toonz](https://www.openstreetmap.org/user/toonz) |
+| [venni](https://www.openstreetmap.org/user/venni) |
+| [BeautyWithBrains](https://www.openstreetmap.org/user/BeautyWithBrains) |
+| [season3](https://www.openstreetmap.org/user/season3) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
