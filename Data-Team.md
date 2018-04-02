@@ -14,7 +14,6 @@ Below is a list of the team members supporting the mapping projects.
 | [StreetSai](http://www.openstreetmap.org/user/StreetSai)            |
 | [And_12](http://www.openstreetmap.org/user/And_12)            |
 | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
-| [happy-camper](https://www.openstreetmap.org/user/happy-camper)            |
 | [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            |
 | [hula-hula](http://www.openstreetmap.org/user/hula-hula)            |
 | [bmpira](http://www.openstreetmap.org/user/bmpira)            |
