@@ -105,7 +105,6 @@ Below is a list of the team members supporting the mapping projects.
 | [snooker66](https://www.openstreetmap.org/user/snooker66) |
 | [ADKdances](https://www.openstreetmap.org/user/ADKdances) |
 | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
-| [Rawan18](https://www.openstreetmap.org/user/Rawan18) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) |
 | [mapaholic260](https://www.openstreetmap.org/user/mapaholic260) |
 | [mapzania](https://www.openstreetmap.org/user/mapzania) |
