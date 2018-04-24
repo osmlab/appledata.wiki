@@ -122,7 +122,11 @@ Below is a list of the team members supporting the mapping projects.
 | [toonz](https://www.openstreetmap.org/user/toonz) |
 | [venni](https://www.openstreetmap.org/user/venni) |
 | [BeautyWithBrains](https://www.openstreetmap.org/user/BeautyWithBrains) |
+| [Street_Shark](https://www.openstreetmap.org/user/Street_Shark) |
 | [season3](https://www.openstreetmap.org/user/season3) |
+| [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) |
+| [Vaikriz](https://www.openstreetmap.org/user/Vaikriz) |
+| [Neesa](https://www.openstreetmap.org/user/Neesa) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
