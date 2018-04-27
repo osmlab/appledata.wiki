@@ -127,6 +127,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) |
 | [Vaikriz](https://www.openstreetmap.org/user/Vaikriz) |
 | [Neesa](https://www.openstreetmap.org/user/Neesa) |
+| [Palolo](https://www.openstreetmap.org/user/Palolo) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
