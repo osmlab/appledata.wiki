@@ -30,7 +30,6 @@ Below is a list of the team members supporting the mapping projects.
 | [geo_roads](https://www.openstreetmap.org/user/geo_roads) |
 | [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
 | [vince_togi](https://www.openstreetmap.org/user/vince_togi) |
-| [mappy_sravy](https://www.openstreetmap.org/user/mappy_sravy) |
 | [karD89](https://www.openstreetmap.org/user/karD89) |
 | [sieara21](https://www.openstreetmap.org/user/sieara21) |
 | [Hersheys](https://www.openstreetmap.org/user/Hersheys) |
@@ -46,7 +45,6 @@ Below is a list of the team members supporting the mapping projects.
 | [katykiran](https://www.openstreetmap.org/user/katykiran) |
 | [spartan7](https://www.openstreetmap.org/user/spartan7) |
 | [Mr_sidwin](https://www.openstreetmap.org/user/Mr_sidwin) |
-| [poly_yash05](https://www.openstreetmap.org/user/poly_yash05) |
 | [saye_Krun](https://www.openstreetmap.org/user/saye_Krun) |
 | [Niksy_18](https://www.openstreetmap.org/user/Niksy_18) |
 | [akeesa](https://www.openstreetmap.org/user/akeesa) |
@@ -54,7 +52,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Mkarth](https://www.openstreetmap.org/user/Mkarth) |
 | [Spidey10](https://www.openstreetmap.org/user/Spidey10) |
 | [Bhag_V](https://www.openstreetmap.org/user/Bhag_V) |
-| [Scheve](https://www.openstreetmap.org/user/Scheve) |
 | [varP87](https://www.openstreetmap.org/user/varP87) |
 | [Deer_24](https://www.openstreetmap.org/user/Deer_24) |
 | [Brat_43](https://www.openstreetmap.org/user/Brat_43) |
@@ -77,7 +74,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
 | [ruggs](https://www.openstreetmap.org/user/ruggs) |
 | [rangolifan](https://www.openstreetmap.org/user/rangolifan) |
-| [vlsl_jay](https://www.openstreetmap.org/user/vlsl_jay) |
 | [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) |
 | [matNJ](https://www.openstreetmap.org/user/matNJ) |
 | [traveledu](https://www.openstreetmap.org/user/traveledu) |
@@ -86,7 +82,6 @@ Below is a list of the team members supporting the mapping projects.
 | [sushBee](https://www.openstreetmap.org/user/sushBee) |
 | [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
 | [happyPy](https://www.openstreetmap.org/user/happyPy) |
-| [chesschamp28](https://www.openstreetmap.org/user/chesschamp28) |
 | [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
 | [banglequeen](https://www.openstreetmap.org/user/banglequeen) |
 | [round_the_world](https://www.openstreetmap.org/user/round_the_world) |
@@ -124,6 +119,7 @@ Below is a list of the team members supporting the mapping projects.
 | [BeautyWithBrains](https://www.openstreetmap.org/user/BeautyWithBrains) |
 | [Street_Shark](https://www.openstreetmap.org/user/Street_Shark) |
 | [season3](https://www.openstreetmap.org/user/season3) |
+| [Chetan_Gowda](https://www.openstreetmap.org/user/Chetan_Gowda) |
 | [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) |
 | [Vaikriz](https://www.openstreetmap.org/user/Vaikriz) |
 | [Neesa](https://www.openstreetmap.org/user/Neesa) |
