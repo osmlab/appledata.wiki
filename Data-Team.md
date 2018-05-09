@@ -58,10 +58,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Gushiv01](https://www.openstreetmap.org/user/Gushiv01) |
 | [Umas2](https://www.openstreetmap.org/user/Umas2) |
 | [18Vish](https://www.openstreetmap.org/user/18Vish) |
-| [Xoticc04](https://www.openstreetmap.org/user/Xoticc04) |
 | [luckyNP](https://www.openstreetmap.org/user/luckyNP) |
-| [kaptainsim](https://www.openstreetmap.org/user/kaptainsim) |
-| [Mark51](https://www.openstreetmap.org/user/Mark51) |
 | [alekk](https://www.openstreetmap.org/user/alekk) |
 | [ballaris](https://www.openstreetmap.org/user/ballaris) |
 | [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
