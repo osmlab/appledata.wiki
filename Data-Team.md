@@ -32,9 +32,7 @@ Below is a list of the team members supporting the mapping projects.
 | [vince_togi](https://www.openstreetmap.org/user/vince_togi) |
 | [karD89](https://www.openstreetmap.org/user/karD89) |
 | [sieara21](https://www.openstreetmap.org/user/sieara21) |
-| [Hersheys](https://www.openstreetmap.org/user/Hersheys) |
 | [shuboom](https://www.openstreetmap.org/user/shuboom) |
-| [KartoSliwka](https://www.openstreetmap.org/user/KartoSliwka) |
 | [Wonderworld](https://www.openstreetmap.org/user/Wonderworld) |
 | [Isabeau_Navarre](https://www.openstreetmap.org/user/Isabeau_Navarre) |
 | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
@@ -47,7 +45,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Mr_sidwin](https://www.openstreetmap.org/user/Mr_sidwin) |
 | [saye_Krun](https://www.openstreetmap.org/user/saye_Krun) |
 | [Niksy_18](https://www.openstreetmap.org/user/Niksy_18) |
-| [akeesa](https://www.openstreetmap.org/user/akeesa) |
 | [K_Run13](https://www.openstreetmap.org/user/K_Run13) |
 | [Mkarth](https://www.openstreetmap.org/user/Mkarth) |
 | [Spidey10](https://www.openstreetmap.org/user/Spidey10) |
@@ -70,7 +67,6 @@ Below is a list of the team members supporting the mapping projects.
 | [berms](https://www.openstreetmap.org/user/berms) |
 | [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
 | [ruggs](https://www.openstreetmap.org/user/ruggs) |
-| [rangolifan](https://www.openstreetmap.org/user/rangolifan) |
 | [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) |
 | [matNJ](https://www.openstreetmap.org/user/matNJ) |
 | [traveledu](https://www.openstreetmap.org/user/traveledu) |
