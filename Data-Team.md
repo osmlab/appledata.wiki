@@ -15,8 +15,6 @@ Below is a list of the team members supporting the mapping projects.
 | [And_12](http://www.openstreetmap.org/user/And_12)            |
 | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
 | [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            |
-| [hula-hula](http://www.openstreetmap.org/user/hula-hula)            |
-| [bmpira](http://www.openstreetmap.org/user/bmpira)            |
 | [Savinirs](https://www.openstreetmap.org/user/Savinirs) |
 | [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
 | [Anilina](https://www.openstreetmap.org/user/Anilina) |
@@ -25,7 +23,6 @@ Below is a list of the team members supporting the mapping projects.
 | [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
 | [harharhar3](https://www.openstreetmap.org/user/harharhar3) |
 | [da_mappiest](https://www.openstreetmap.org/user/da_mappiest) |
-| [sabi90](https://www.openstreetmap.org/user/sabi90) |
 | [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
 | [geo_roads](https://www.openstreetmap.org/user/geo_roads) |
 | [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
