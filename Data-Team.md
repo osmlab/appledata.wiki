@@ -22,7 +22,6 @@ Below is a list of the team members supporting the mapping projects.
 | [mala16](https://www.openstreetmap.org/user/mala16) |
 | [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
 | [harharhar3](https://www.openstreetmap.org/user/harharhar3) |
-| [da_mappiest](https://www.openstreetmap.org/user/da_mappiest) |
 | [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
 | [geo_roads](https://www.openstreetmap.org/user/geo_roads) |
 | [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
