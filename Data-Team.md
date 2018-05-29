@@ -133,6 +133,15 @@ Below is a list of the team members supporting the mapping projects.
 | [Vaikriz](https://www.openstreetmap.org/user/Vaikriz) |
 | [Neesa](https://www.openstreetmap.org/user/Neesa) |
 | [Palolo](https://www.openstreetmap.org/user/Palolo) |
+| [KS_RS](https://www.openstreetmap.org/user/KS_RS) |
+| [gottim_LA](https://www.openstreetmap.org/user/gottim_LA) |
+| [babluthewarrior](https://www.openstreetmap.org/user/babluthewarrior) |
+| [Musicpen](https://www.openstreetmap.org/user/Musicpen) |
+| [Superria](https://www.openstreetmap.org/user/Superria) |
+| [leeminhoo](https://www.openstreetmap.org/user/leeminhoo) |
+| [rach22](https://www.openstreetmap.org/user/rach22) |
+| [gsspaints](https://www.openstreetmap.org/user/gsspaints) |
+
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
