@@ -90,7 +90,6 @@ Below is a list of the team members supporting the mapping projects.
 | [ADKdances](https://www.openstreetmap.org/user/ADKdances) |
 | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) |
-| [mapaholic260](https://www.openstreetmap.org/user/mapaholic260) |
 | [mapzania](https://www.openstreetmap.org/user/mapzania) |
 | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
 | [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) |
