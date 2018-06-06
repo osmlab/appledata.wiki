@@ -12,7 +12,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            |
 | [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
 | [StreetSai](http://www.openstreetmap.org/user/StreetSai)            |
-| [And_12](http://www.openstreetmap.org/user/And_12)            |
 | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
 | [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            |
 | [Savinirs](https://www.openstreetmap.org/user/Savinirs) |
