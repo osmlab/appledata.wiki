@@ -58,7 +58,6 @@ Below is a list of the team members supporting the mapping projects.
 | [historicalYas](https://www.openstreetmap.org/user/historicalYas) |
 | [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) |
 | [WingardiumMapiosa](https://www.openstreetmap.org/user/WingardiumMapiosa) |
-| [LingleBells](https://www.openstreetmap.org/user/LingleBells) |
 | [berms](https://www.openstreetmap.org/user/berms) |
 | [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
 | [ruggs](https://www.openstreetmap.org/user/ruggs) |
