@@ -138,7 +138,42 @@ Below is a list of the team members supporting the mapping projects.
 | [leeminhoo](https://www.openstreetmap.org/user/leeminhoo) |
 | [rach22](https://www.openstreetmap.org/user/rach22) |
 | [gsspaints](https://www.openstreetmap.org/user/gsspaints) |
-
+| [likes2map](https://www.openstreetmap.org/user/likes2map) |
+| [eg_ggts](https://www.openstreetmap.org/user/eg_ggts) |
+| [Kat_Pat](https://www.openstreetmap.org/user/Kat_Pat) |
+| [yale_dale](https://www.openstreetmap.org/user/yale_dale) |
+| [lucky_33](https://www.openstreetmap.org/user/lucky_33) |
+| [de_nada](https://www.openstreetmap.org/user/de_nada) |
+| [loko123](https://www.openstreetmap.org/user/loko123) |
+| [PaintItRed](https://www.openstreetmap.org/user/PaintItRed) |
+| [Sonny2001](https://www.openstreetmap.org/user/Sonny2001) |
+| [dancingVJL](https://www.openstreetmap.org/user/dancingVJL) |
+| [maps_guy](https://www.openstreetmap.org/user/maps_guy) |
+| [Atlasphere](https://www.openstreetmap.org/user/Atlasphere) |
+| [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) |
+| [DulyNoded](https://www.openstreetmap.org/user/DulyNoded) |
+| [Nickopotomus](https://www.openstreetmap.org/user/Nickopotomus) |
+| [moon_walker](https://www.openstreetmap.org/user/moon_walker) |
+| [MargoKat](https://www.openstreetmap.org/user/MargoKat) |
+| [koinguy](https://www.openstreetmap.org/user/koinguy) |
+| [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) |
+| [MisterTravel](https://www.openstreetmap.org/user/MisterTravel) |
+| [jo_yo](https://www.openstreetmap.org/user/jo_yo) |
+| [rosey100](https://www.openstreetmap.org/user/rosey100) |
+| [bikey2](https://www.openstreetmap.org/user/bikey2) |
+| [knightkm](https://www.openstreetmap.org/user/knightkm) |
+| [kook24](https://www.openstreetmap.org/user/kook24) |
+| [hypermee](https://www.openstreetmap.org/user/hypermee) |
+| [movie_fan_sal](https://www.openstreetmap.org/user/movie_fan_sal) |
+| [JPDrives](https://www.openstreetmap.org/user/JPDrives) |
+| [catymaty](https://www.openstreetmap.org/user/catymaty) |
+| [DantheHorrorMan](https://www.openstreetmap.org/user/DantheHorrorMan) |
+| [yaya_B](https://www.openstreetmap.org/user/yaya_B) |
+| [BD_Selfie](https://www.openstreetmap.org/user/BD_Selfie) |
+| [rightmate](https://www.openstreetmap.org/user/rightmate) |
+| [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
+| [Sporty_Pal](https://www.openstreetmap.org/user/Sporty_Pal) |
+| [stand_it](https://www.openstreetmap.org/user/stand_it) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
  
