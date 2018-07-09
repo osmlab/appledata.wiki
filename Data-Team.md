@@ -7,7 +7,6 @@ Below is a list of the team members supporting the mapping projects.
 | [cartogram](https://www.openstreetmap.org/user/cartogram)      |  
 | [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |
 | [brittster](http://www.openstreetmap.org/user/brittster)            | 
-| [pj_99](http://www.openstreetmap.org/user/pj_99)            | 
 | [div5](http://www.openstreetmap.org/user/div5)            |
 | [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            |
 | [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
@@ -47,7 +46,6 @@ Below is a list of the team members supporting the mapping projects.
 | [varP87](https://www.openstreetmap.org/user/varP87) |
 | [Deer_24](https://www.openstreetmap.org/user/Deer_24) |
 | [Brat_43](https://www.openstreetmap.org/user/Brat_43) |
-| [Gushiv01](https://www.openstreetmap.org/user/Gushiv01) |
 | [Umas2](https://www.openstreetmap.org/user/Umas2) |
 | [18Vish](https://www.openstreetmap.org/user/18Vish) |
 | [luckyNP](https://www.openstreetmap.org/user/luckyNP) |
@@ -81,14 +79,12 @@ Below is a list of the team members supporting the mapping projects.
 | [adventureG](https://www.openstreetmap.org/user/adventureG) |
 | [shymy95](https://www.openstreetmap.org/user/shymy95) |
 | [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
-| [Batree](https://www.openstreetmap.org/user/Batree) |
 | [djcomic](https://www.openstreetmap.org/user/djcomic) |
 | [trekB001](https://www.openstreetmap.org/user/trekB001) |
 | [snooker66](https://www.openstreetmap.org/user/snooker66) |
 | [ADKdances](https://www.openstreetmap.org/user/ADKdances) |
 | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) |
-| [mapzania](https://www.openstreetmap.org/user/mapzania) |
 | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
 | [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) |
 | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
@@ -143,7 +139,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Kat_Pat](https://www.openstreetmap.org/user/Kat_Pat) |
 | [yale_dale](https://www.openstreetmap.org/user/yale_dale) |
 | [lucky_33](https://www.openstreetmap.org/user/lucky_33) |
-| [de_nada](https://www.openstreetmap.org/user/de_nada) |
 | [loko123](https://www.openstreetmap.org/user/loko123) |
 | [PaintItRed](https://www.openstreetmap.org/user/PaintItRed) |
 | [Sonny2001](https://www.openstreetmap.org/user/Sonny2001) |
@@ -167,7 +162,7 @@ Below is a list of the team members supporting the mapping projects.
 | [movie_fan_sal](https://www.openstreetmap.org/user/movie_fan_sal) |
 | [JPDrives](https://www.openstreetmap.org/user/JPDrives) |
 | [catymaty](https://www.openstreetmap.org/user/catymaty) |
-| [DantheHorrorMan](https://www.openstreetmap.org/user/DantheHorrorMan) |
+| [DantheMovieMan](https://www.openstreetmap.org/user/DantheMovieMan) |
 | [yaya_B](https://www.openstreetmap.org/user/yaya_B) |
 | [BD_Selfie](https://www.openstreetmap.org/user/BD_Selfie) |
 | [rightmate](https://www.openstreetmap.org/user/rightmate) |
