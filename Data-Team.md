@@ -170,5 +170,5 @@ Below is a list of the team members supporting the mapping projects.
 | [Sporty_Pal](https://www.openstreetmap.org/user/Sporty_Pal) |
 | [stand_it](https://www.openstreetmap.org/user/stand_it) |
 
-For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry)
+For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
