@@ -38,7 +38,6 @@ Below is a list of the team members supporting the mapping projects.
 | [spartan7](https://www.openstreetmap.org/user/spartan7) |
 | [Mr_sidwin](https://www.openstreetmap.org/user/Mr_sidwin) |
 | [saye_Krun](https://www.openstreetmap.org/user/saye_Krun) |
-| [Niksy_18](https://www.openstreetmap.org/user/Niksy_18) |
 | [K_Run13](https://www.openstreetmap.org/user/K_Run13) |
 | [Mkarth](https://www.openstreetmap.org/user/Mkarth) |
 | [Spidey10](https://www.openstreetmap.org/user/Spidey10) |
