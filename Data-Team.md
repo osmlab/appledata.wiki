@@ -168,6 +168,9 @@ Below is a list of the team members supporting the mapping projects.
 | [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
 | [Sporty_Pal](https://www.openstreetmap.org/user/Sporty_Pal) |
 | [stand_it](https://www.openstreetmap.org/user/stand_it) |
+| [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
+| [galileo_01](https://www.openstreetmap.org/user/galileo_01) |
+| [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
