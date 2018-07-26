@@ -171,6 +171,20 @@ Below is a list of the team members supporting the mapping projects.
 | [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
 | [galileo_01](https://www.openstreetmap.org/user/galileo_01) |
 | [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
+| [Man_San](https://www.openstreetmap.org/user/Man_San) |
+| [melodyandmaps](https://www.openstreetmap.org/user/melodyandmaps) |
+| [SBJC](https://www.openstreetmap.org/user/SBJC) |
+| [SewingCarto](https://www.openstreetmap.org/user/SewingCarto) |
+| [RichNodes](https://www.openstreetmap.org/user/RichNodes) |
+| [knight_moves](https://www.openstreetmap.org/user/knight_moves) |
+| [serveandvolley](https://www.openstreetmap.org/user/serveandvolley) |
+| [RGSwimmer](https://www.openstreetmap.org/user/RGSwimmer) |
+| [CartonewsSVK](https://www.openstreetmap.org/user/CartonewsSVK) |
+| [ghthegamer](https://www.openstreetmap.org/user/ghthegamer) |
+| [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) |
+| [rikaDances](https://www.openstreetmap.org/user/rikaDances) |
+| [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) |
+
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
