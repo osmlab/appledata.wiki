@@ -184,6 +184,16 @@ Below is a list of the team members supporting the mapping projects.
 | [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) |
 | [rikaDances](https://www.openstreetmap.org/user/rikaDances) |
 | [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) |
+| [rainbow_roads](https://www.openstreetmap.org/user/rainbow_roads) |
+| [cartorhythm](https://www.openstreetmap.org/user/cartorhythm) |
+| [GeologicTime](https://www.openstreetmap.org/user/GeologicTime) |
+| [g3reader](https://www.openstreetmap.org/user/g3reader) |
+| [TRthegamer](https://www.openstreetmap.org/user/TRthegamer) |
+| [SingCountry](https://www.openstreetmap.org/user/SingCountry) |
+| [technoH](https://www.openstreetmap.org/user/technoH) |
+| [js_drives](https://www.openstreetmap.org/user/js_drives) |
+| [WayJayM](https://www.openstreetmap.org/user/WayJayM) |
+| [easy_go](https://www.openstreetmap.org/user/easy_go) |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
