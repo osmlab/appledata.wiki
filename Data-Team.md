@@ -184,6 +184,8 @@ Below is a list of the team members supporting the mapping projects.
 | [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) |
 | [rikaDances](https://www.openstreetmap.org/user/rikaDances) |
 | [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) |
+| [pvlovesmusic](https://www.openstreetmap.org/user/pvlovesmusic) |
+| [puzzleKandi](https://www.openstreetmap.org/user/puzzleKandi) |
 | [rainbow_roads](https://www.openstreetmap.org/user/rainbow_roads) |
 | [cartorhythm](https://www.openstreetmap.org/user/cartorhythm) |
 | [GeologicTime](https://www.openstreetmap.org/user/GeologicTime) |
@@ -194,6 +196,8 @@ Below is a list of the team members supporting the mapping projects.
 | [js_drives](https://www.openstreetmap.org/user/js_drives) |
 | [WayJayM](https://www.openstreetmap.org/user/WayJayM) |
 | [easy_go](https://www.openstreetmap.org/user/easy_go) |
+| [LemonEarlMapper](https://www.openstreetmap.org/user/LemonEarlMapper) |
+
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
