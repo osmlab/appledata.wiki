@@ -47,7 +47,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Brat_43](https://www.openstreetmap.org/user/Brat_43) |
 | [Umas2](https://www.openstreetmap.org/user/Umas2) |
 | [18Vish](https://www.openstreetmap.org/user/18Vish) |
-| [luckyNP](https://www.openstreetmap.org/user/luckyNP) |
 | [alekk](https://www.openstreetmap.org/user/alekk) |
 | [ballaris](https://www.openstreetmap.org/user/ballaris) |
 | [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
@@ -80,7 +79,6 @@ Below is a list of the team members supporting the mapping projects.
 | [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
 | [djcomic](https://www.openstreetmap.org/user/djcomic) |
 | [trekB001](https://www.openstreetmap.org/user/trekB001) |
-| [snooker66](https://www.openstreetmap.org/user/snooker66) |
 | [ADKdances](https://www.openstreetmap.org/user/ADKdances) |
 | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) |
@@ -103,7 +101,6 @@ Below is a list of the team members supporting the mapping projects.
 | [ola_hola](https://www.openstreetmap.org/user/ola_hola) |
 | [milky_way23](https://www.openstreetmap.org/user/milky_way23) |
 | [yusha5](https://www.openstreetmap.org/user/yusha5) |
-| [lala_dance](https://www.openstreetmap.org/user/lala_dance) |
 | [kan_kan](https://www.openstreetmap.org/user/kan_kan) |
 | [L1nny](https://www.openstreetmap.org/user/L1nny) |
 | [chao_wow](https://www.openstreetmap.org/user/chao_wow) |
@@ -113,7 +110,6 @@ Below is a list of the team members supporting the mapping projects.
 | [vin_vin](https://www.openstreetmap.org/user/vin_vin) |
 | [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
 | [crickySN](https://www.openstreetmap.org/user/crickySN) |
-| [poly_lang](https://www.openstreetmap.org/user/poly_lang) |
 | [poohvoo](https://www.openstreetmap.org/user/poohvoo) |
 | [Itsalex](https://www.openstreetmap.org/user/Itsalex) |
 | [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
@@ -166,7 +162,6 @@ Below is a list of the team members supporting the mapping projects.
 | [BD_Selfie](https://www.openstreetmap.org/user/BD_Selfie) |
 | [rightmate](https://www.openstreetmap.org/user/rightmate) |
 | [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
-| [Sporty_Pal](https://www.openstreetmap.org/user/Sporty_Pal) |
 | [stand_it](https://www.openstreetmap.org/user/stand_it) |
 | [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
 | [galileo_01](https://www.openstreetmap.org/user/galileo_01) |
