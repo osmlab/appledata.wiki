@@ -30,8 +30,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Wonderworld](https://www.openstreetmap.org/user/Wonderworld) |
 | [Isabeau_Navarre](https://www.openstreetmap.org/user/Isabeau_Navarre) |
 | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
-| [ebraplmap](https://www.openstreetmap.org/user/ebraplmap) |
-| [Avocadough!](https://www.openstreetmap.org/user/Avocadough!) |
 | [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
 | [RockyRacoon](https://www.openstreetmap.org/user/RockyRacoon) |
 | [katykiran](https://www.openstreetmap.org/user/katykiran) |
