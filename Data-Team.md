@@ -190,6 +190,28 @@ Below is a list of the team members supporting the mapping projects.
 | [WayJayM](https://www.openstreetmap.org/user/WayJayM) |
 | [easy_go](https://www.openstreetmap.org/user/easy_go) |
 | [LemonEarlMapper](https://www.openstreetmap.org/user/LemonEarlMapper) |
+| [SpatialInterest](https://www.openstreetmap.org/user/SpatialInterest) |
+| [maximummap](https://www.openstreetmap.org/user/maximummap) |
+| [theglobetrotter](https://www.openstreetmap.org/user/theglobetrotter) |
+| [upupdowndown](https://www.openstreetmap.org/user/upupdowndown) |
+| [TortesCakesMaps](https://www.openstreetmap.org/user/TortesCakesMaps) |
+| [cuemapper](https://www.openstreetmap.org/user/cuemapper) |
+| [Ratazo_Ritz](https://www.openstreetmap.org/user/Ratazo_Ritz) |
+| [geodesserts](https://www.openstreetmap.org/user/geodesserts) |
+| [dancinRash](https://www.openstreetmap.org/user/dancinRash) |
+| [Kitty_Mars](https://www.openstreetmap.org/user/Kitty_Mars) |
+| [rowdy_rockz](https://www.openstreetmap.org/user/rowdy_rockz) |
+| [theplateau](https://www.openstreetmap.org/user/theplateau) |
+| [mapsGR](https://www.openstreetmap.org/user/mapsGR) |
+| [gymsNmaps](https://www.openstreetmap.org/user/gymsNmaps) |
+| [CartoDog](https://www.openstreetmap.org/user/CartoDog) |
+| [KRHoney](https://www.openstreetmap.org/user/KRHoney) |
+| [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
+| [Avid_Reader](https://www.openstreetmap.org/user/Avid_Reader) |
+| [ZoyaSwims](https://www.openstreetmap.org/user/ZoyaSwims) |
+| [bowlingandmapping](https://www.openstreetmap.org/user/bowlingandmapping) |
+| [miniP](https://www.openstreetmap.org/user/miniP) |
+| [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) |
 
 
 
