@@ -28,7 +28,6 @@ Below is a list of the team members supporting the mapping projects.
 | [sieara21](https://www.openstreetmap.org/user/sieara21) |
 | [shuboom](https://www.openstreetmap.org/user/shuboom) |
 | [Wonderworld](https://www.openstreetmap.org/user/Wonderworld) |
-| [Isabeau_Navarre](https://www.openstreetmap.org/user/Isabeau_Navarre) |
 | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
 | [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
 | [RockyRacoon](https://www.openstreetmap.org/user/RockyRacoon) |
@@ -53,7 +52,6 @@ Below is a list of the team members supporting the mapping projects.
 | [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) |
 | [WingardiumMapiosa](https://www.openstreetmap.org/user/WingardiumMapiosa) |
 | [berms](https://www.openstreetmap.org/user/berms) |
-| [Maperouse](https://www.openstreetmap.org/user/Maperouse) |
 | [ruggs](https://www.openstreetmap.org/user/ruggs) |
 | [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) |
 | [matNJ](https://www.openstreetmap.org/user/matNJ) |
