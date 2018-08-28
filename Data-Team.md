@@ -27,7 +27,6 @@ Below is a list of the team members supporting the mapping projects.
 | [karD89](https://www.openstreetmap.org/user/karD89) |
 | [sieara21](https://www.openstreetmap.org/user/sieara21) |
 | [shuboom](https://www.openstreetmap.org/user/shuboom) |
-| [Wonderworld](https://www.openstreetmap.org/user/Wonderworld) |
 | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
 | [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
 | [RockyRacoon](https://www.openstreetmap.org/user/RockyRacoon) |
