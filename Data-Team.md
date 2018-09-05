@@ -1,216 +1,108 @@
 Below is a list of the team members supporting the mapping projects. 
 
-| Name             |
-| ---------------- |
-| [MikeDrop](https://www.openstreetmap.org/user/MikeDrop)         | 
-| [feta2](http://www.openstreetmap.org/user/feta2)             | 
-| [cartogram](https://www.openstreetmap.org/user/cartogram)      |  
-| [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |
-| [brittster](http://www.openstreetmap.org/user/brittster)            | 
-| [div5](http://www.openstreetmap.org/user/div5)            |
-| [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            |
-| [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
-| [StreetSai](http://www.openstreetmap.org/user/StreetSai)            |
-| [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
-| [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            |
-| [Savinirs](https://www.openstreetmap.org/user/Savinirs) |
-| [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
-| [Anilina](https://www.openstreetmap.org/user/Anilina) |
-| [bolalala](https://www.openstreetmap.org/user/bolalala) |
-| [mala16](https://www.openstreetmap.org/user/mala16) |
-| [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
-| [harharhar3](https://www.openstreetmap.org/user/harharhar3) |
-| [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
-| [geo_roads](https://www.openstreetmap.org/user/geo_roads) |
-| [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
-| [vince_togi](https://www.openstreetmap.org/user/vince_togi) |
-| [karD89](https://www.openstreetmap.org/user/karD89) |
-| [sieara21](https://www.openstreetmap.org/user/sieara21) |
-| [shuboom](https://www.openstreetmap.org/user/shuboom) |
-| [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
-| [the_lerics](https://www.openstreetmap.org/user/the_lerics) |
-| [RockyRacoon](https://www.openstreetmap.org/user/RockyRacoon) |
-| [katykiran](https://www.openstreetmap.org/user/katykiran) |
-| [spartan7](https://www.openstreetmap.org/user/spartan7) |
-| [Mr_sidwin](https://www.openstreetmap.org/user/Mr_sidwin) |
-| [saye_Krun](https://www.openstreetmap.org/user/saye_Krun) |
-| [K_Run13](https://www.openstreetmap.org/user/K_Run13) |
-| [Mkarth](https://www.openstreetmap.org/user/Mkarth) |
-| [Spidey10](https://www.openstreetmap.org/user/Spidey10) |
-| [Bhag_V](https://www.openstreetmap.org/user/Bhag_V) |
-| [varP87](https://www.openstreetmap.org/user/varP87) |
-| [Deer_24](https://www.openstreetmap.org/user/Deer_24) |
-| [Brat_43](https://www.openstreetmap.org/user/Brat_43) |
-| [Umas2](https://www.openstreetmap.org/user/Umas2) |
-| [18Vish](https://www.openstreetmap.org/user/18Vish) |
-| [alekk](https://www.openstreetmap.org/user/alekk) |
-| [ballaris](https://www.openstreetmap.org/user/ballaris) |
-| [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
-| [Maddy66](https://www.openstreetmap.org/user/Maddy66) |
-| [historicalYas](https://www.openstreetmap.org/user/historicalYas) |
-| [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) |
-| [WingardiumMapiosa](https://www.openstreetmap.org/user/WingardiumMapiosa) |
-| [berms](https://www.openstreetmap.org/user/berms) |
-| [ruggs](https://www.openstreetmap.org/user/ruggs) |
-| [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) |
-| [matNJ](https://www.openstreetmap.org/user/matNJ) |
-| [traveledu](https://www.openstreetmap.org/user/traveledu) |
-| [verafutbol](https://www.openstreetmap.org/user/verafutbol) |
-| [rocky_Rockz](https://www.openstreetmap.org/user/rocky_Rockz) |
-| [sushBee](https://www.openstreetmap.org/user/sushBee) |
-| [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
-| [happyPy](https://www.openstreetmap.org/user/happyPy) |
-| [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
-| [banglequeen](https://www.openstreetmap.org/user/banglequeen) |
-| [round_the_world](https://www.openstreetmap.org/user/round_the_world) |
-| [pani_rani](https://www.openstreetmap.org/user/pani_rani) |
-| [icecreamfan](https://www.openstreetmap.org/user/icecreamfan) |
-| [Pee_Dee](https://www.openstreetmap.org/user/Pee_Dee) |
-| [photogswa](https://www.openstreetmap.org/user/photogswa) |
-| [g_art_k](https://www.openstreetmap.org/user/g_art_k) |
-| [rony_pony](https://www.openstreetmap.org/user/rony_pony) |
-| [adventureG](https://www.openstreetmap.org/user/adventureG) |
-| [shymy95](https://www.openstreetmap.org/user/shymy95) |
-| [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
-| [djcomic](https://www.openstreetmap.org/user/djcomic) |
-| [trekB001](https://www.openstreetmap.org/user/trekB001) |
-| [ADKdances](https://www.openstreetmap.org/user/ADKdances) |
-| [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
-| [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) |
-| [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
-| [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) |
-| [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
-| [moviebuffAS](https://www.openstreetmap.org/user/moviebuffAS) |
-| [gmeg_sings](https://www.openstreetmap.org/user/gmeg_sings) |
-| [shinnyS](https://www.openstreetmap.org/user/shinnyS) |
-| [crazy_mathi](https://www.openstreetmap.org/user/crazy_mathi) |
-| [beatboxhelen](https://www.openstreetmap.org/user/beatboxhelen) |
-| [prettyReady](https://www.openstreetmap.org/user/prettyReady) |
-| [k_honey](https://www.openstreetmap.org/user/k_honey) |
-| [sportyAT](https://www.openstreetmap.org/user/sportyAT) |
-| [toonz](https://www.openstreetmap.org/user/toonz) |
-| [venni](https://www.openstreetmap.org/user/venni) |
-| [BeautyWithBrains](https://www.openstreetmap.org/user/BeautyWithBrains) |
-| [snDiscover](https://www.openstreetmap.org/user/snDiscover) |
-| [chan_man](https://www.openstreetmap.org/user/chan_man) |
-| [ola_hola](https://www.openstreetmap.org/user/ola_hola) |
-| [milky_way23](https://www.openstreetmap.org/user/milky_way23) |
-| [yusha5](https://www.openstreetmap.org/user/yusha5) |
-| [kan_kan](https://www.openstreetmap.org/user/kan_kan) |
-| [L1nny](https://www.openstreetmap.org/user/L1nny) |
-| [chao_wow](https://www.openstreetmap.org/user/chao_wow) |
-| [jula_june](https://www.openstreetmap.org/user/jula_june) |
-| [VeeBee23](https://www.openstreetmap.org/user/VeeBee23) |
-| [Tauntaun](https://www.openstreetmap.org/user/Tauntaun) |
-| [vin_vin](https://www.openstreetmap.org/user/vin_vin) |
-| [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
-| [crickySN](https://www.openstreetmap.org/user/crickySN) |
-| [poohvoo](https://www.openstreetmap.org/user/poohvoo) |
-| [Itsalex](https://www.openstreetmap.org/user/Itsalex) |
-| [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
-| [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) |
-| [Street_Shark](https://www.openstreetmap.org/user/Street_Shark) |
-| [season3](https://www.openstreetmap.org/user/season3) |
-| [Chetan_Gowda](https://www.openstreetmap.org/user/Chetan_Gowda) |
-| [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) |
-| [Vaikriz](https://www.openstreetmap.org/user/Vaikriz) |
-| [Neesa](https://www.openstreetmap.org/user/Neesa) |
-| [Palolo](https://www.openstreetmap.org/user/Palolo) |
-| [KS_RS](https://www.openstreetmap.org/user/KS_RS) |
-| [gottim_LA](https://www.openstreetmap.org/user/gottim_LA) |
-| [babluthewarrior](https://www.openstreetmap.org/user/babluthewarrior) |
-| [Musicpen](https://www.openstreetmap.org/user/Musicpen) |
-| [Superria](https://www.openstreetmap.org/user/Superria) |
-| [leeminhoo](https://www.openstreetmap.org/user/leeminhoo) |
-| [rach22](https://www.openstreetmap.org/user/rach22) |
-| [gsspaints](https://www.openstreetmap.org/user/gsspaints) |
-| [likes2map](https://www.openstreetmap.org/user/likes2map) |
-| [eg_ggts](https://www.openstreetmap.org/user/eg_ggts) |
-| [Kat_Pat](https://www.openstreetmap.org/user/Kat_Pat) |
-| [yale_dale](https://www.openstreetmap.org/user/yale_dale) |
-| [lucky_33](https://www.openstreetmap.org/user/lucky_33) |
-| [loko123](https://www.openstreetmap.org/user/loko123) |
-| [PaintItRed](https://www.openstreetmap.org/user/PaintItRed) |
-| [Sonny2001](https://www.openstreetmap.org/user/Sonny2001) |
-| [dancingVJL](https://www.openstreetmap.org/user/dancingVJL) |
-| [maps_guy](https://www.openstreetmap.org/user/maps_guy) |
-| [Atlasphere](https://www.openstreetmap.org/user/Atlasphere) |
-| [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) |
-| [DulyNoded](https://www.openstreetmap.org/user/DulyNoded) |
-| [Nickopotomus](https://www.openstreetmap.org/user/Nickopotomus) |
-| [moon_walker](https://www.openstreetmap.org/user/moon_walker) |
-| [MargoKat](https://www.openstreetmap.org/user/MargoKat) |
-| [koinguy](https://www.openstreetmap.org/user/koinguy) |
-| [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) |
-| [MisterTravel](https://www.openstreetmap.org/user/MisterTravel) |
-| [jo_yo](https://www.openstreetmap.org/user/jo_yo) |
-| [rosey100](https://www.openstreetmap.org/user/rosey100) |
-| [bikey2](https://www.openstreetmap.org/user/bikey2) |
-| [knightkm](https://www.openstreetmap.org/user/knightkm) |
-| [kook24](https://www.openstreetmap.org/user/kook24) |
-| [hypermee](https://www.openstreetmap.org/user/hypermee) |
-| [movie_fan_sal](https://www.openstreetmap.org/user/movie_fan_sal) |
-| [JPDrives](https://www.openstreetmap.org/user/JPDrives) |
-| [catymaty](https://www.openstreetmap.org/user/catymaty) |
-| [DantheMovieMan](https://www.openstreetmap.org/user/DantheMovieMan) |
-| [yaya_B](https://www.openstreetmap.org/user/yaya_B) |
-| [BD_Selfie](https://www.openstreetmap.org/user/BD_Selfie) |
-| [rightmate](https://www.openstreetmap.org/user/rightmate) |
-| [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
-| [stand_it](https://www.openstreetmap.org/user/stand_it) |
-| [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
-| [galileo_01](https://www.openstreetmap.org/user/galileo_01) |
-| [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
-| [Man_San](https://www.openstreetmap.org/user/Man_San) |
-| [melodyandmaps](https://www.openstreetmap.org/user/melodyandmaps) |
-| [SBJC](https://www.openstreetmap.org/user/SBJC) |
-| [SewingCarto](https://www.openstreetmap.org/user/SewingCarto) |
-| [RichNodes](https://www.openstreetmap.org/user/RichNodes) |
-| [knight_moves](https://www.openstreetmap.org/user/knight_moves) |
-| [serveandvolley](https://www.openstreetmap.org/user/serveandvolley) |
-| [RGSwimmer](https://www.openstreetmap.org/user/RGSwimmer) |
-| [CartonewsSVK](https://www.openstreetmap.org/user/CartonewsSVK) |
-| [ghthegamer](https://www.openstreetmap.org/user/ghthegamer) |
-| [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) |
-| [rikaDances](https://www.openstreetmap.org/user/rikaDances) |
-| [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) |
-| [pvlovesmusic](https://www.openstreetmap.org/user/pvlovesmusic) |
-| [puzzleKandi](https://www.openstreetmap.org/user/puzzleKandi) |
-| [rainbow_roads](https://www.openstreetmap.org/user/rainbow_roads) |
-| [cartorhythm](https://www.openstreetmap.org/user/cartorhythm) |
-| [GeologicTime](https://www.openstreetmap.org/user/GeologicTime) |
-| [g3reader](https://www.openstreetmap.org/user/g3reader) |
-| [TRthegamer](https://www.openstreetmap.org/user/TRthegamer) |
-| [SingCountry](https://www.openstreetmap.org/user/SingCountry) |
-| [technoH](https://www.openstreetmap.org/user/technoH) |
-| [js_drives](https://www.openstreetmap.org/user/js_drives) |
-| [WayJayM](https://www.openstreetmap.org/user/WayJayM) |
-| [easy_go](https://www.openstreetmap.org/user/easy_go) |
-| [LemonEarlMapper](https://www.openstreetmap.org/user/LemonEarlMapper) |
-| [SpatialInterest](https://www.openstreetmap.org/user/SpatialInterest) |
-| [maximummap](https://www.openstreetmap.org/user/maximummap) |
-| [theglobetrotter](https://www.openstreetmap.org/user/theglobetrotter) |
-| [upupdowndown](https://www.openstreetmap.org/user/upupdowndown) |
-| [TortesCakesMaps](https://www.openstreetmap.org/user/TortesCakesMaps) |
-| [cuemapper](https://www.openstreetmap.org/user/cuemapper) |
-| [Ratazo_Ritz](https://www.openstreetmap.org/user/Ratazo_Ritz) |
-| [geodesserts](https://www.openstreetmap.org/user/geodesserts) |
-| [dancinRash](https://www.openstreetmap.org/user/dancinRash) |
-| [Kitty_Mars](https://www.openstreetmap.org/user/Kitty_Mars) |
-| [rowdy_rockz](https://www.openstreetmap.org/user/rowdy_rockz) |
-| [theplateau](https://www.openstreetmap.org/user/theplateau) |
-| [mapsGR](https://www.openstreetmap.org/user/mapsGR) |
-| [gymsNmaps](https://www.openstreetmap.org/user/gymsNmaps) |
-| [CartoDog](https://www.openstreetmap.org/user/CartoDog) |
-| [KRHoney](https://www.openstreetmap.org/user/KRHoney) |
-| [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
-| [Avid_Reader](https://www.openstreetmap.org/user/Avid_Reader) |
-| [ZoyaSwims](https://www.openstreetmap.org/user/ZoyaSwims) |
-| [bowlingandmapping](https://www.openstreetmap.org/user/bowlingandmapping) |
-| [miniP](https://www.openstreetmap.org/user/miniP) |
+| Name              | Name |
+| ---------------- | ---------------- |
+| [MikeDrop](https://www.openstreetmap.org/user/MikeDrop)         | [feta2](http://www.openstreetmap.org/user/feta2)             |
+| [cartogram](https://www.openstreetmap.org/user/cartogram)      | [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |  
+| [brittster](http://www.openstreetmap.org/user/brittster)            | [div5](http://www.openstreetmap.org/user/div5)            |
+| [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            | [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
+| [StreetSai](http://www.openstreetmap.org/user/StreetSai)            | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
+| [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            | [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
+| [Anilina](https://www.openstreetmap.org/user/Anilina) | [bolalala](https://www.openstreetmap.org/user/bolalala) |
+| [mala16](https://www.openstreetmap.org/user/mala16) | [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
+| [harharhar3](https://www.openstreetmap.org/user/harharhar3) | [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
+| [geo_roads](https://www.openstreetmap.org/user/geo_roads) | [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
+| [karD89](https://www.openstreetmap.org/user/karD89) | [sieara21](https://www.openstreetmap.org/user/sieara21) |
+| [shuboom](https://www.openstreetmap.org/user/shuboom) | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
+| [the_lerics](https://www.openstreetmap.org/user/the_lerics) | [RockyRacoon](https://www.openstreetmap.org/user/RockyRacoon) |
+| [katykiran](https://www.openstreetmap.org/user/katykiran) | [spartan7](https://www.openstreetmap.org/user/spartan7) |
+| [Mr_sidwin](https://www.openstreetmap.org/user/Mr_sidwin) | [saye_Krun](https://www.openstreetmap.org/user/saye_Krun) |
+| [K_Run13](https://www.openstreetmap.org/user/K_Run13) | [Mkarth](https://www.openstreetmap.org/user/Mkarth) |
+| [Spidey10](https://www.openstreetmap.org/user/Spidey10) | [Bhag_V](https://www.openstreetmap.org/user/Bhag_V) |
+| [varP87](https://www.openstreetmap.org/user/varP87) | [Deer_24](https://www.openstreetmap.org/user/Deer_24) |
+| [Brat_43](https://www.openstreetmap.org/user/Brat_43) | [Umas2](https://www.openstreetmap.org/user/Umas2) |
+| [18Vish](https://www.openstreetmap.org/user/18Vish) | [alekk](https://www.openstreetmap.org/user/alekk) |
+| [ballaris](https://www.openstreetmap.org/user/ballaris) | [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
+| [Maddy66](https://www.openstreetmap.org/user/Maddy66) | [historicalYas](https://www.openstreetmap.org/user/historicalYas) |
+| [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) | [WingardiumMapiosa](https://www.openstreetmap.org/user/WingardiumMapiosa) |
+| [berms](https://www.openstreetmap.org/user/berms) | [ruggs](https://www.openstreetmap.org/user/ruggs) |
+| [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) | [rocky_Rockz](https://www.openstreetmap.org/user/rocky_Rockz) |
+| [matNJ](https://www.openstreetmap.org/user/matNJ) | [verafutbol](https://www.openstreetmap.org/user/verafutbol) 
+| [sushBee](https://www.openstreetmap.org/user/sushBee) | [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
+| [happyPy](https://www.openstreetmap.org/user/happyPy) | [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
+| [banglequeen](https://www.openstreetmap.org/user/banglequeen) | [round_the_world](https://www.openstreetmap.org/user/round_the_world) |
+| [pani_rani](https://www.openstreetmap.org/user/pani_rani) | [icecreamfan](https://www.openstreetmap.org/user/icecreamfan) |
+| [Pee_Dee](https://www.openstreetmap.org/user/Pee_Dee) | [photogswa](https://www.openstreetmap.org/user/photogswa) |
+| [g_art_k](https://www.openstreetmap.org/user/g_art_k) | [adventureG](https://www.openstreetmap.org/user/adventureG) |
+| [shymy95](https://www.openstreetmap.org/user/shymy95) | [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
+| [djcomic](https://www.openstreetmap.org/user/djcomic) | [trekB001](https://www.openstreetmap.org/user/trekB001) |
+| [ADKdances](https://www.openstreetmap.org/user/ADKdances) | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
+| [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
+| [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
+| [moviebuffAS](https://www.openstreetmap.org/user/moviebuffAS) | [gmeg_sings](https://www.openstreetmap.org/user/gmeg_sings) |
+| [shinnyS](https://www.openstreetmap.org/user/shinnyS) | [crazy_mathi](https://www.openstreetmap.org/user/crazy_mathi) |
+| [beatboxhelen](https://www.openstreetmap.org/user/beatboxhelen) | [prettyReady](https://www.openstreetmap.org/user/prettyReady) |
+| [k_honey](https://www.openstreetmap.org/user/k_honey) | [sportyAT](https://www.openstreetmap.org/user/sportyAT) |
+| [toonz](https://www.openstreetmap.org/user/toonz) | [venni](https://www.openstreetmap.org/user/venni) |
+| [BeautyWithBrains](https://www.openstreetmap.org/user/BeautyWithBrains) | [snDiscover](https://www.openstreetmap.org/user/snDiscover) |
+| [chan_man](https://www.openstreetmap.org/user/chan_man) | [ola_hola](https://www.openstreetmap.org/user/ola_hola) |
+| [milky_way23](https://www.openstreetmap.org/user/milky_way23) | [yusha5](https://www.openstreetmap.org/user/yusha5) |
+| [kan_kan](https://www.openstreetmap.org/user/kan_kan) | [L1nny](https://www.openstreetmap.org/user/L1nny) |
+| [chao_wow](https://www.openstreetmap.org/user/chao_wow) | [jula_june](https://www.openstreetmap.org/user/jula_june) |
+| [VeeBee23](https://www.openstreetmap.org/user/VeeBee23) | [Tauntaun](https://www.openstreetmap.org/user/Tauntaun) |
+| [vin_vin](https://www.openstreetmap.org/user/vin_vin) | [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
+| [crickySN](https://www.openstreetmap.org/user/crickySN) | [poohvoo](https://www.openstreetmap.org/user/poohvoo) |
+| [Itsalex](https://www.openstreetmap.org/user/Itsalex) | [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
+| [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) | [Street_Shark](https://www.openstreetmap.org/user/Street_Shark) |
+| [season3](https://www.openstreetmap.org/user/season3) | [Chetan_Gowda](https://www.openstreetmap.org/user/Chetan_Gowda) |
+| [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) | [Neesa](https://www.openstreetmap.org/user/Neesa) |
+| [Palolo](https://www.openstreetmap.org/user/Palolo) | [KS_RS](https://www.openstreetmap.org/user/KS_RS) |
+| [gottim_LA](https://www.openstreetmap.org/user/gottim_LA) | [babluthewarrior](https://www.openstreetmap.org/user/babluthewarrior) |
+| [Musicpen](https://www.openstreetmap.org/user/Musicpen) | [Superria](https://www.openstreetmap.org/user/Superria) |
+| [leeminhoo](https://www.openstreetmap.org/user/leeminhoo) | [rach22](https://www.openstreetmap.org/user/rach22) |
+| [gsspaints](https://www.openstreetmap.org/user/gsspaints) | [likes2map](https://www.openstreetmap.org/user/likes2map) |
+| [eg_ggts](https://www.openstreetmap.org/user/eg_ggts) | [Kat_Pat](https://www.openstreetmap.org/user/Kat_Pat) |
+| [yale_dale](https://www.openstreetmap.org/user/yale_dale) | [lucky_33](https://www.openstreetmap.org/user/lucky_33) |
+| [loko123](https://www.openstreetmap.org/user/loko123) | [PaintItRed](https://www.openstreetmap.org/user/PaintItRed) |
+| [Sonny2001](https://www.openstreetmap.org/user/Sonny2001) | [dancingVJL](https://www.openstreetmap.org/user/dancingVJL) |
+| [maps_guy](https://www.openstreetmap.org/user/maps_guy) | [Atlasphere](https://www.openstreetmap.org/user/Atlasphere) |
+| [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [DulyNoded](https://www.openstreetmap.org/user/DulyNoded) |
+| [Nickopotomus](https://www.openstreetmap.org/user/Nickopotomus) | [moon_walker](https://www.openstreetmap.org/user/moon_walker) |
+| [MargoKat](https://www.openstreetmap.org/user/MargoKat) | [koinguy](https://www.openstreetmap.org/user/koinguy) |
+| [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) | [MisterTravel](https://www.openstreetmap.org/user/MisterTravel) |
+| [jo_yo](https://www.openstreetmap.org/user/jo_yo) | [rosey100](https://www.openstreetmap.org/user/rosey100) |
+| [bikey2](https://www.openstreetmap.org/user/bikey2) | [knightkm](https://www.openstreetmap.org/user/knightkm) |
+| [kook24](https://www.openstreetmap.org/user/kook24) | [hypermee](https://www.openstreetmap.org/user/hypermee) |
+| [movie_fan_sal](https://www.openstreetmap.org/user/movie_fan_sal) | [JPDrives](https://www.openstreetmap.org/user/JPDrives) |
+| [catymaty](https://www.openstreetmap.org/user/catymaty) | [DantheMovieMan](https://www.openstreetmap.org/user/DantheMovieMan) |
+| [yaya_B](https://www.openstreetmap.org/user/yaya_B) | [BD_Selfie](https://www.openstreetmap.org/user/BD_Selfie) |
+| [rightmate](https://www.openstreetmap.org/user/rightmate) | [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
+| [stand_it](https://www.openstreetmap.org/user/stand_it) | [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
+| [galileo_01](https://www.openstreetmap.org/user/galileo_01) | [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
+| [Man_San](https://www.openstreetmap.org/user/Man_San) | [melodyandmaps](https://www.openstreetmap.org/user/melodyandmaps) |
+| [SBJC](https://www.openstreetmap.org/user/SBJC) | [SewingCarto](https://www.openstreetmap.org/user/SewingCarto) |
+| [RichNodes](https://www.openstreetmap.org/user/RichNodes) | [knight_moves](https://www.openstreetmap.org/user/knight_moves) |
+| [serveandvolley](https://www.openstreetmap.org/user/serveandvolley) | [RGSwimmer](https://www.openstreetmap.org/user/RGSwimmer) |
+| [CartonewsSVK](https://www.openstreetmap.org/user/CartonewsSVK) | [ghthegamer](https://www.openstreetmap.org/user/ghthegamer) |
+| [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) | [rikaDances](https://www.openstreetmap.org/user/rikaDances) |
+| [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) | [pvlovesmusic](https://www.openstreetmap.org/user/pvlovesmusic) |
+| [puzzleKandi](https://www.openstreetmap.org/user/puzzleKandi) | [rainbow_roads](https://www.openstreetmap.org/user/rainbow_roads) |
+| [cartorhythm](https://www.openstreetmap.org/user/cartorhythm) | [GeologicTime](https://www.openstreetmap.org/user/GeologicTime) |
+| [g3reader](https://www.openstreetmap.org/user/g3reader) | [SingCountry](https://www.openstreetmap.org/user/SingCountry) |
+| [technoH](https://www.openstreetmap.org/user/technoH) | [js_drives](https://www.openstreetmap.org/user/js_drives) |
+| [WayJayM](https://www.openstreetmap.org/user/WayJayM) | [easy_go](https://www.openstreetmap.org/user/easy_go) |
+| [LemonEarlMapper](https://www.openstreetmap.org/user/LemonEarlMapper) | [SpatialInterest](https://www.openstreetmap.org/user/SpatialInterest) |
+| [maximummap](https://www.openstreetmap.org/user/maximummap) | [theglobetrotter](https://www.openstreetmap.org/user/theglobetrotter) |
+| [upupdowndown](https://www.openstreetmap.org/user/upupdowndown) | [TortesCakesMaps](https://www.openstreetmap.org/user/TortesCakesMaps) |
+| [cuemapper](https://www.openstreetmap.org/user/cuemapper) | [Ratazo_Ritz](https://www.openstreetmap.org/user/Ratazo_Ritz) |
+| [geodesserts](https://www.openstreetmap.org/user/geodesserts) | [dancinRash](https://www.openstreetmap.org/user/dancinRash) |
+| [Kitty_Mars](https://www.openstreetmap.org/user/Kitty_Mars) | [rowdy_rockz](https://www.openstreetmap.org/user/rowdy_rockz) |
+| [theplateau](https://www.openstreetmap.org/user/theplateau) | [mapsGR](https://www.openstreetmap.org/user/mapsGR) |
+| [gymsNmaps](https://www.openstreetmap.org/user/gymsNmaps) | [CartoDog](https://www.openstreetmap.org/user/CartoDog) |
+| [KRHoney](https://www.openstreetmap.org/user/KRHoney) | [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
+| [Avid_Reader](https://www.openstreetmap.org/user/Avid_Reader) | [ZoyaSwims](https://www.openstreetmap.org/user/ZoyaSwims) |
+| [bowlingandmapping](https://www.openstreetmap.org/user/bowlingandmapping) | [miniP](https://www.openstreetmap.org/user/miniP) |
 | [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) |
-
-
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
