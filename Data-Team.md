@@ -102,7 +102,9 @@ Below is a list of the team members supporting the mapping projects.
 | [KRHoney](https://www.openstreetmap.org/user/KRHoney) | [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
 | [Avid_Reader](https://www.openstreetmap.org/user/Avid_Reader) | [ZoyaSwims](https://www.openstreetmap.org/user/ZoyaSwims) |
 | [bowlingandmapping](https://www.openstreetmap.org/user/bowlingandmapping) | [miniP](https://www.openstreetmap.org/user/miniP) |
-| [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) |
+| [WesternQ](https://www.openstreetmap.org/user/WesternQ) | [Admasawi](https://www.openstreetmap.org/user/Admasawi) |
+| [mumblin](https://www.openstreetmap.org/user/mumblin) | [Amonite1025](https://www.openstreetmap.org/user/Amonite1025) |
+| [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) | [Mappy_McMapface](https://www.openstreetmap.org/user/Mappy_McMapface) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
