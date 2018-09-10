@@ -105,6 +105,20 @@ Below is a list of the team members supporting the mapping projects.
 | [WesternQ](https://www.openstreetmap.org/user/WesternQ) | [Admasawi](https://www.openstreetmap.org/user/Admasawi) |
 | [mumblin](https://www.openstreetmap.org/user/mumblin) | [Amonite1025](https://www.openstreetmap.org/user/Amonite1025) |
 | [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) | [Mappy_McMapface](https://www.openstreetmap.org/user/Mappy_McMapface) |
+| [pinky_16](https://www.openstreetmap.org/user/pinky_16) | [animalkingdom](https://www.openstreetmap.org/user/animalkingdom) |
+| [SuchDance](https://www.openstreetmap.org/user/SuchDance) | [mapmagician](https://www.openstreetmap.org/user/mapmagician) |
+| [popnlock](https://www.openstreetmap.org/user/popnlock) | [BatsmanMapsman](https://www.openstreetmap.org/user/BatsmanMapsman) |
+| [platformer](https://www.openstreetmap.org/user/platformer) | [bunty_6](https://www.openstreetmap.org/user/bunty_6) |
+| [top_spin](https://www.openstreetmap.org/user/top_spin) | [voyagerRB](https://www.openstreetmap.org/user/voyagerRB) |
+| [downwarddog](https://www.openstreetmap.org/user/downwarddog) | [MapsAndMarinates](https://www.openstreetmap.org/user/MapsAndMarinates) |
+| [MaillotJaune](https://www.openstreetmap.org/user/MaillotJaune) | [stampsNcharts](https://www.openstreetmap.org/user/stampsNcharts) |
+| [yeshja](https://www.openstreetmap.org/user/yeshja) | [tony_hny](https://www.openstreetmap.org/user/tony_hny) |
+| [gym_rat](https://www.openstreetmap.org/user/gym_rat) | [wgs_84](https://www.openstreetmap.org/user/wgs_84) |
+| [wild_river](https://www.openstreetmap.org/user/wild_river) | [featuresfoods](https://www.openstreetmap.org/user/featuresfoods) |
+| [mazesncarto](https://www.openstreetmap.org/user/mazesncarto) | [SinsowNorth](https://www.openstreetmap.org/user/SinsowNorth) |
+| [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
+| [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
+| [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Geo_Boarder](https://www.openstreetmap.org/user/Geo_Boarder) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
