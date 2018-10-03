@@ -53,7 +53,7 @@ Below is a list of the team members supporting the mapping projects.
 | [vin_vin](https://www.openstreetmap.org/user/vin_vin) | [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
 | [crickySN](https://www.openstreetmap.org/user/crickySN) | [poohvoo](https://www.openstreetmap.org/user/poohvoo) |
 | [Itsalex](https://www.openstreetmap.org/user/Itsalex) | [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
-| [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) | [Street_Shark](https://www.openstreetmap.org/user/Street_Shark) |
+| [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) | [Anacostan](https://www.openstreetmap.org/user/Anacostan) |
 | [season3](https://www.openstreetmap.org/user/season3) | [Chetan_Gowda](https://www.openstreetmap.org/user/Chetan_Gowda) |
 | [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) | [Neesa](https://www.openstreetmap.org/user/Neesa) |
 | [Palolo](https://www.openstreetmap.org/user/Palolo) | [KS_RS](https://www.openstreetmap.org/user/KS_RS) |
@@ -66,7 +66,7 @@ Below is a list of the team members supporting the mapping projects.
 | [loko123](https://www.openstreetmap.org/user/loko123) | [PaintItRed](https://www.openstreetmap.org/user/PaintItRed) |
 | [Sonny2001](https://www.openstreetmap.org/user/Sonny2001) | [dancingVJL](https://www.openstreetmap.org/user/dancingVJL) |
 | [maps_guy](https://www.openstreetmap.org/user/maps_guy) | [Atlasphere](https://www.openstreetmap.org/user/Atlasphere) |
-| [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [DulyNoded](https://www.openstreetmap.org/user/DulyNoded) |
+| [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [Kattegat](https://www.openstreetmap.org/user/Kattegat) |
 | [Nickopotomus](https://www.openstreetmap.org/user/Nickopotomus) | [moon_walker](https://www.openstreetmap.org/user/moon_walker) |
 | [MargoKat](https://www.openstreetmap.org/user/MargoKat) | [koinguy](https://www.openstreetmap.org/user/koinguy) |
 | [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) | [MisterTravel](https://www.openstreetmap.org/user/MisterTravel) |
@@ -104,7 +104,7 @@ Below is a list of the team members supporting the mapping projects.
 | [bowlingandmapping](https://www.openstreetmap.org/user/bowlingandmapping) | [miniP](https://www.openstreetmap.org/user/miniP) |
 | [WesternQ](https://www.openstreetmap.org/user/WesternQ) | [Admasawi](https://www.openstreetmap.org/user/Admasawi) |
 | [mumblin](https://www.openstreetmap.org/user/mumblin) | [Amonite1025](https://www.openstreetmap.org/user/Amonite1025) |
-| [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) | [Mappy_McMapface](https://www.openstreetmap.org/user/Mappy_McMapface) |
+| [the_ocean_waved](https://www.openstreetmap.org/user/the_ocean_waved) | [Zugspitze92](https://www.openstreetmap.org/user/Zugspitze92) |
 | [pinky_16](https://www.openstreetmap.org/user/pinky_16) | [animalkingdom](https://www.openstreetmap.org/user/animalkingdom) |
 | [SuchDance](https://www.openstreetmap.org/user/SuchDance) | [mapmagician](https://www.openstreetmap.org/user/mapmagician) |
 | [popnlock](https://www.openstreetmap.org/user/popnlock) | [BatsmanMapsman](https://www.openstreetmap.org/user/BatsmanMapsman) |
@@ -118,13 +118,12 @@ Below is a list of the team members supporting the mapping projects.
 | [mazesncarto](https://www.openstreetmap.org/user/mazesncarto) | [SinsowNorth](https://www.openstreetmap.org/user/SinsowNorth) |
 | [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
 | [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
-| [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Geo_Boarder](https://www.openstreetmap.org/user/Geo_Boarder) |
+| [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
 | [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) | [Kuskokwim](https://www.openstreetmap.org/user/Kuskokwim) |
 | [Chincoteague](https://www.openstreetmap.org/user/Chincoteague) | [Siguatepeque](https://www.openstreetmap.org/user/Siguatepeque) |
 | [Skaggerak](https://www.openstreetmap.org/user/Skaggerak) | [Monhegan](https://www.openstreetmap.org/user/Monhegan) |
-| [Drakensberg](https://www.openstreetmap.org/user/Drakensberg) | [Zugspitze92](https://www.openstreetmap.org/user/Zugspitze92) |
-| [Kattegat](https://www.openstreetmap.org/user/Kattegat) | [Anacostan](https://www.openstreetmap.org/user/Anacostan) |
-| [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
+| [Drakensberg](https://www.openstreetmap.org/user/Drakensberg) |  |
+
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
