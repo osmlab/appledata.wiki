@@ -119,6 +119,12 @@ Below is a list of the team members supporting the mapping projects.
 | [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
 | [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
 | [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Geo_Boarder](https://www.openstreetmap.org/user/Geo_Boarder) |
+| [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) | [Kuskokwim](https://www.openstreetmap.org/user/Kuskokwim) |
+| [Chincoteague](https://www.openstreetmap.org/user/Chincoteague) | [Siguatepeque](https://www.openstreetmap.org/user/Siguatepeque) |
+| [Skaggerak](https://www.openstreetmap.org/user/Skaggerak) | [Monhegan](https://www.openstreetmap.org/user/Monhegan) |
+| [Drakensberg](https://www.openstreetmap.org/user/Drakensberg) | [Zugspitze92](https://www.openstreetmap.org/user/Zugspitze92) |
+| [Kattegat](https://www.openstreetmap.org/user/Kattegat) | [Anacostan](https://www.openstreetmap.org/user/Anacostan) |
+| [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
