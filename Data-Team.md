@@ -102,7 +102,7 @@ Below is a list of the team members supporting the mapping projects.
 | [KRHoney](https://www.openstreetmap.org/user/KRHoney) | [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
 | [Avid_Reader](https://www.openstreetmap.org/user/Avid_Reader) | [ZoyaSwims](https://www.openstreetmap.org/user/ZoyaSwims) |
 | [bowlingandmapping](https://www.openstreetmap.org/user/bowlingandmapping) | [Chincoteague](https://www.openstreetmap.org/user/Chincoteague) |
-| [WesternQ](https://www.openstreetmap.org/user/WesternQ) | [Admasawi](https://www.openstreetmap.org/user/Admasawi) |
+| [Kuskokwim](https://www.openstreetmap.org/user/Kuskokwim) | [Admasawi](https://www.openstreetmap.org/user/Admasawi) |
 | [mumblin](https://www.openstreetmap.org/user/mumblin) | [Amonite1025](https://www.openstreetmap.org/user/Amonite1025) |
 | [Drakensberg](https://www.openstreetmap.org/user/Drakensberg) | [Zugspitze92](https://www.openstreetmap.org/user/Zugspitze92) |
 | [pinky_16](https://www.openstreetmap.org/user/pinky_16) | [animalkingdom](https://www.openstreetmap.org/user/animalkingdom) |
@@ -119,7 +119,7 @@ Below is a list of the team members supporting the mapping projects.
 | [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
 | [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
 | [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
-| [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) | [Kuskokwim](https://www.openstreetmap.org/user/Kuskokwim) |
+| [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) |  |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
