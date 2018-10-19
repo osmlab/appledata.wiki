@@ -119,7 +119,14 @@ Below is a list of the team members supporting the mapping projects.
 | [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
 | [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
 | [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
-| [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) |  |
+| [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) | [Taxila](https://www.openstreetmap.org/user/Taxila) |
+| [FortReno](https://www.openstreetmap.org/user/FortReno) | [Tusculum](https://www.openstreetmap.org/user/Tusculum) |
+| [Trastevere](https://www.openstreetmap.org/user/Trastevere) | [Tellico53](https://www.openstreetmap.org/user/Tellico53) |
+| [Sequim](https://www.openstreetmap.org/user/Sequim) | [Chinook23](https://www.openstreetmap.org/user/Chinook23) |
+| [NorthernLiberties](https://www.openstreetmap.org/user/NorthernLiberties) | [Jourdanplein](https://www.openstreetmap.org/user/Jourdanplein) |
+| [Stadhouderskade](https://www.openstreetmap.org/user/Stadhouderskade) | [upendraK](https://www.openstreetmap.org/user/upendraK) |
+| [teresa_P](https://www.openstreetmap.org/user/teresa_P) | [Iaiman](https://www.openstreetmap.org/user/Iaiman) |
+| [Martha_B](https://www.openstreetmap.org/user/Martha_B) |  |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
