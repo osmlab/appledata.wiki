@@ -126,7 +126,11 @@ Below is a list of the team members supporting the mapping projects.
 | [NorthernLiberties](https://www.openstreetmap.org/user/NorthernLiberties) | [Jourdanplein](https://www.openstreetmap.org/user/Jourdanplein) |
 | [Stadhouderskade](https://www.openstreetmap.org/user/Stadhouderskade) | [upendraK](https://www.openstreetmap.org/user/upendraK) |
 | [teresa_P](https://www.openstreetmap.org/user/teresa_P) | [Iaiman](https://www.openstreetmap.org/user/Iaiman) |
-| [Martha_B](https://www.openstreetmap.org/user/Martha_B) |  |
+| [Martha_B](https://www.openstreetmap.org/user/Martha_B) | [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) |
+| [KingRichardV](https://www.openstreetmap.org/user/KingRichardV) | [GazEddyr](https://www.openstreetmap.org/user/GazEddyr) |
+| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) |  |
+
+
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
