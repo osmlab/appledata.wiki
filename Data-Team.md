@@ -128,8 +128,7 @@ Below is a list of the team members supporting the mapping projects.
 | [teresa_P](https://www.openstreetmap.org/user/teresa_P) | [Iaiman](https://www.openstreetmap.org/user/Iaiman) |
 | [Martha_B](https://www.openstreetmap.org/user/Martha_B) | [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) |
 | [KingRichardV](https://www.openstreetmap.org/user/KingRichardV) | [GazEddyr](https://www.openstreetmap.org/user/GazEddyr) |
-| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) |  |
-
+| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) | [preetstreet3](https://www.openstreetmap.org/user/preetstreet3) |
 
 
 
