@@ -6,7 +6,7 @@ Below is a list of the team members supporting the mapping projects.
 | [cartogram](https://www.openstreetmap.org/user/cartogram)      | [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |  
 | [brittster](http://www.openstreetmap.org/user/brittster)            | [div5](http://www.openstreetmap.org/user/div5)            |
 | [Sr_ree](http://www.openstreetmap.org/user/Sr_ree)            | [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
-| [StreetSai](http://www.openstreetmap.org/user/StreetSai)            | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
+| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
 | [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            | [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
 | [Anilina](https://www.openstreetmap.org/user/Anilina) | [bolalala](https://www.openstreetmap.org/user/bolalala) |
 | [mala16](https://www.openstreetmap.org/user/mala16) | [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
@@ -35,7 +35,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Pee_Dee](https://www.openstreetmap.org/user/Pee_Dee) | [photogswa](https://www.openstreetmap.org/user/photogswa) |
 | [g_art_k](https://www.openstreetmap.org/user/g_art_k) | [adventureG](https://www.openstreetmap.org/user/adventureG) |
 | [shymy95](https://www.openstreetmap.org/user/shymy95) | [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
-| [djcomic](https://www.openstreetmap.org/user/djcomic) | [trekB001](https://www.openstreetmap.org/user/trekB001) |
+| [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) | [trekB001](https://www.openstreetmap.org/user/trekB001) |
 | [ADKdances](https://www.openstreetmap.org/user/ADKdances) | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
 | [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
@@ -86,7 +86,7 @@ Below is a list of the team members supporting the mapping projects.
 | [CartonewsSVK](https://www.openstreetmap.org/user/CartonewsSVK) | [ghthegamer](https://www.openstreetmap.org/user/ghthegamer) |
 | [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) | [rikaDances](https://www.openstreetmap.org/user/rikaDances) |
 | [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) | [pvlovesmusic](https://www.openstreetmap.org/user/pvlovesmusic) |
-| [puzzleKandi](https://www.openstreetmap.org/user/puzzleKandi) | [rainbow_roads](https://www.openstreetmap.org/user/rainbow_roads) |
+| [puzzleKandi](https://www.openstreetmap.org/user/puzzleKandi) | [GazEddyr](https://www.openstreetmap.org/user/GazEddyr) |
 | [cartorhythm](https://www.openstreetmap.org/user/cartorhythm) | [GeologicTime](https://www.openstreetmap.org/user/GeologicTime) |
 | [g3reader](https://www.openstreetmap.org/user/g3reader) | [SingCountry](https://www.openstreetmap.org/user/SingCountry) |
 | [technoH](https://www.openstreetmap.org/user/technoH) | [js_drives](https://www.openstreetmap.org/user/js_drives) |
@@ -126,9 +126,9 @@ Below is a list of the team members supporting the mapping projects.
 | [NorthernLiberties](https://www.openstreetmap.org/user/NorthernLiberties) | [Jourdanplein](https://www.openstreetmap.org/user/Jourdanplein) |
 | [Stadhouderskade](https://www.openstreetmap.org/user/Stadhouderskade) | [upendraK](https://www.openstreetmap.org/user/upendraK) |
 | [teresa_P](https://www.openstreetmap.org/user/teresa_P) | [Iaiman](https://www.openstreetmap.org/user/Iaiman) |
-| [Martha_B](https://www.openstreetmap.org/user/Martha_B) | [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) |
-| [KingRichardV](https://www.openstreetmap.org/user/KingRichardV) | [GazEddyr](https://www.openstreetmap.org/user/GazEddyr) |
-| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) | [preetstreet3](https://www.openstreetmap.org/user/preetstreet3) |
+| [Martha_B](https://www.openstreetmap.org/user/Martha_B) | [KingRichardV](https://www.openstreetmap.org/user/KingRichardV) |
+| [preetstreet3](https://www.openstreetmap.org/user/preetstreet3) |  |
+
 
 
 
