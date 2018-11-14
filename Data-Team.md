@@ -127,8 +127,19 @@ Below is a list of the team members supporting the mapping projects.
 | [Stadhouderskade](https://www.openstreetmap.org/user/Stadhouderskade) | [upendraK](https://www.openstreetmap.org/user/upendraK) |
 | [teresa_P](https://www.openstreetmap.org/user/teresa_P) | [Iaiman](https://www.openstreetmap.org/user/Iaiman) |
 | [Martha_B](https://www.openstreetmap.org/user/Martha_B) | [KingRichardV](https://www.openstreetmap.org/user/KingRichardV) |
-| [preetstreet3](https://www.openstreetmap.org/user/preetstreet3) |  |
-
+| [preetstreet3](https://www.openstreetmap.org/user/preetstreet3) | [Ayerawaddy](https://www.openstreetmap.org/user/Ayerawaddy) 
+| [Cascadia1905](https://www.openstreetmap.org/user/Cascadia1905) | [RubAlKhali](https://www.openstreetmap.org/user/RubAlKhali) |
+| [Nolichucky](https://www.openstreetmap.org/user/Nolichucky) | [CapGrisNez](https://www.openstreetmap.org/user/CapGrisNez) |
+| [Pamir20](https://www.openstreetmap.org/user/Pamir20) | [ThirdCataract](https://www.openstreetmap.org/user/ThirdCataract) |
+| [CassCorridor](https://www.openstreetmap.org/user/CassCorridor) | [DePijp](https://www.openstreetmap.org/user/DePijp) |
+| [MurchisonPromontory](https://www.openstreetmap.org/user/MurchisonPromontory) | [MileEnd](https://www.openstreetmap.org/user/MileEnd) |
+| [ElYunque](https://www.openstreetmap.org/user/ElYunque) | [The_Plateau](https://www.openstreetmap.org/user/The_Plateau) |
+| [Finisterre](https://www.openstreetmap.org/user/Finisterre) | [Henlopen](https://www.openstreetmap.org/user/Henlopen) |
+| [StormKing](https://www.openstreetmap.org/user/StormKing) | [MaunuKea](https://www.openstreetmap.org/user/MaunuKea) |
+| [Oconomowoc](https://www.openstreetmap.org/user/Oconomowoc) | [BdeMakaSka](https://www.openstreetmap.org/user/BdeMakaSka) |
+| [SutroTower](https://www.openstreetmap.org/user/SutroTower) | [Penobscot](https://www.openstreetmap.org/user/Penobscot) |
+| [Simcoe](https://www.openstreetmap.org/user/Simcoe) | [ClingmansDome](https://www.openstreetmap.org/user/ClingmansDome) |
+| [RossSea](https://www.openstreetmap.org/user/RossSea) | [EllsworthLand](https://www.openstreetmap.org/user/EllsworthLand) |
 
 
 
