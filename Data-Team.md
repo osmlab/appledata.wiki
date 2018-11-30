@@ -137,7 +137,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Oconomowoc](https://www.openstreetmap.org/user/Oconomowoc) | [BdeMakaSka](https://www.openstreetmap.org/user/BdeMakaSka) |
 | [SutroTower](https://www.openstreetmap.org/user/SutroTower) | [Penobscot](https://www.openstreetmap.org/user/Penobscot) |
 | [Simcoe](https://www.openstreetmap.org/user/Simcoe) | [ClingmansDome](https://www.openstreetmap.org/user/ClingmansDome) |
-| [RossSea](https://www.openstreetmap.org/user/RossSea) |
+| [RossSea](https://www.openstreetmap.org/user/RossSea) | [b_lingineni](https://www.openstreetmap.org/user/b_lingineni) |
 
 
 
