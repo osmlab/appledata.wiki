@@ -50,7 +50,7 @@ Below is a list of the team members supporting the mapping projects.
 | [chao_wow](https://www.openstreetmap.org/user/chao_wow) | [jula_june](https://www.openstreetmap.org/user/jula_june) |
 | [VeeBee23](https://www.openstreetmap.org/user/VeeBee23) | [Tauntaun](https://www.openstreetmap.org/user/Tauntaun) |
 | [vin_vin](https://www.openstreetmap.org/user/vin_vin) | [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
-| [crickySN](https://www.openstreetmap.org/user/crickySN) | [poohvoo](https://www.openstreetmap.org/user/poohvoo) |
+| [b_lingineni](https://www.openstreetmap.org/user/b_lingineni) | [poohvoo](https://www.openstreetmap.org/user/poohvoo) |
 | [Itsalex](https://www.openstreetmap.org/user/Itsalex) | [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
 | [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) | [Anacostan](https://www.openstreetmap.org/user/Anacostan) |
 | [season3](https://www.openstreetmap.org/user/season3) | [Chetan_Gowda](https://www.openstreetmap.org/user/Chetan_Gowda) |
@@ -104,7 +104,7 @@ Below is a list of the team members supporting the mapping projects.
 | [mumblin](https://www.openstreetmap.org/user/mumblin) | [Amonite1025](https://www.openstreetmap.org/user/Amonite1025) |
 | [Drakensberg](https://www.openstreetmap.org/user/Drakensberg) | [Zugspitze92](https://www.openstreetmap.org/user/Zugspitze92) |
 | [pinky_16](https://www.openstreetmap.org/user/pinky_16) | [animalkingdom](https://www.openstreetmap.org/user/animalkingdom) |
-| [SuchDance](https://www.openstreetmap.org/user/SuchDance) | [mapmagician](https://www.openstreetmap.org/user/mapmagician) |
+| [SuchDance](https://www.openstreetmap.org/user/SuchDance) | [BigPastaDinner](https://www.openstreetmap.org/user/BigPastaDinner) |
 | [popnlock](https://www.openstreetmap.org/user/popnlock) | [BatsmanMapsman](https://www.openstreetmap.org/user/BatsmanMapsman) |
 | [platformer](https://www.openstreetmap.org/user/platformer) | [bunty_6](https://www.openstreetmap.org/user/bunty_6) |
 | [top_spin](https://www.openstreetmap.org/user/top_spin) | [voyagerRB](https://www.openstreetmap.org/user/voyagerRB) |
@@ -117,7 +117,7 @@ Below is a list of the team members supporting the mapping projects.
 | [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
 | [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
 | [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
-| [SpuytenDuyvil](https://www.openstreetmap.org/user/SpuytenDuyvil) | [Taxila](https://www.openstreetmap.org/user/Taxila) |
+| [Roolet](https://www.openstreetmap.org/user/Roolet) | [Taxila](https://www.openstreetmap.org/user/Taxila) |
 | [EllsworthLand](https://www.openstreetmap.org/user/EllsworthLand) | [Tusculum](https://www.openstreetmap.org/user/Tusculum) |
 | [Trastevere](https://www.openstreetmap.org/user/Trastevere) | [Tellico53](https://www.openstreetmap.org/user/Tellico53) |
 | [Sequim](https://www.openstreetmap.org/user/Sequim) | [Chinook23](https://www.openstreetmap.org/user/Chinook23) |
@@ -139,8 +139,9 @@ Below is a list of the team members supporting the mapping projects.
 | [Simcoe](https://www.openstreetmap.org/user/Simcoe) | [ClingmansDome](https://www.openstreetmap.org/user/ClingmansDome) |
 | [RossSea](https://www.openstreetmap.org/user/RossSea) | [b_lingineni](https://www.openstreetmap.org/user/b_lingineni) |
 | [Fryleaf](https://www.openstreetmap.org/user/Fryleaf) | [Araucaria_araucana](https://www.openstreetmap.org/user/Araucaria_araucana) |
-| [Nastrodamus](https://www.openstreetmap.org/user/Nastrodamus) | [Roolet](https://www.openstreetmap.org/user/Roolet) |
-| [BigPastaDinner](https://www.openstreetmap.org/user/BigPastaDinner) |  |
+| [Nastrodamus](https://www.openstreetmap.org/user/Nastrodamus) |  |
+
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
+ 
