@@ -138,8 +138,9 @@ Below is a list of the team members supporting the mapping projects.
 | [SutroTower](https://www.openstreetmap.org/user/SutroTower) | [Penobscot](https://www.openstreetmap.org/user/Penobscot) |
 | [Simcoe](https://www.openstreetmap.org/user/Simcoe) | [ClingmansDome](https://www.openstreetmap.org/user/ClingmansDome) |
 | [RossSea](https://www.openstreetmap.org/user/RossSea) | [b_lingineni](https://www.openstreetmap.org/user/b_lingineni) |
-
+| [Fryleaf](https://www.openstreetmap.org/user/Fryleaf) | [Araucaria_araucana](https://www.openstreetmap.org/user/Araucaria_araucana) |
+| [Nastrodamus](https://www.openstreetmap.org/user/Nastrodamus) | [Roolet](https://www.openstreetmap.org/user/Roolet) |
+| [BigPastaDinner](https://www.openstreetmap.org/user/BigPastaDinner) |  |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
- 
