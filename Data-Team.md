@@ -1,5 +1,6 @@
 Below is a list of the team members supporting the mapping projects. 
 
+
 | Name              | Name |
 | ---------------- | ---------------- |
 | [MikeDrop](https://www.openstreetmap.org/user/MikeDrop)         | [feta2](http://www.openstreetmap.org/user/feta2)             |
@@ -28,14 +29,14 @@ Below is a list of the team members supporting the mapping projects.
 | [pgp_explores](https://www.openstreetmap.org/user/pgp_explores) | [rocky_Rockz](https://www.openstreetmap.org/user/rocky_Rockz) |
 | [matNJ](https://www.openstreetmap.org/user/matNJ) | [verafutbol](https://www.openstreetmap.org/user/verafutbol) 
 | [sushBee](https://www.openstreetmap.org/user/sushBee) | [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
-| [happyPy](https://www.openstreetmap.org/user/happyPy) | [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
+| [b_lingineni](https://www.openstreetmap.org/user/b_lingineni) | [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
 | [banglequeen](https://www.openstreetmap.org/user/banglequeen) | [round_the_world](https://www.openstreetmap.org/user/round_the_world) |
 | [pani_rani](https://www.openstreetmap.org/user/pani_rani) | [icecreamfan](https://www.openstreetmap.org/user/icecreamfan) |
 | [Pee_Dee](https://www.openstreetmap.org/user/Pee_Dee) | [photogswa](https://www.openstreetmap.org/user/photogswa) |
 | [g_art_k](https://www.openstreetmap.org/user/g_art_k) | [adventureG](https://www.openstreetmap.org/user/adventureG) |
 | [shymy95](https://www.openstreetmap.org/user/shymy95) | [ChadSi](https://www.openstreetmap.org/user/ChadSi) |
 | [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) | [trekB001](https://www.openstreetmap.org/user/trekB001) |
-| [ADKdances](https://www.openstreetmap.org/user/ADKdances) | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
+| [Nastrodamus](https://www.openstreetmap.org/user/Nastrodamus) | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
 | [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
 | [moviebuffAS](https://www.openstreetmap.org/user/moviebuffAS) | [gmeg_sings](https://www.openstreetmap.org/user/gmeg_sings) |
@@ -68,7 +69,7 @@ Below is a list of the team members supporting the mapping projects.
 | [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [Kattegat](https://www.openstreetmap.org/user/Kattegat) |
 | [Nickopotomus](https://www.openstreetmap.org/user/Nickopotomus) | [moon_walker](https://www.openstreetmap.org/user/moon_walker) |
 | [MargoKat](https://www.openstreetmap.org/user/MargoKat) | [koinguy](https://www.openstreetmap.org/user/koinguy) |
-| [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) | [MisterTravel](https://www.openstreetmap.org/user/MisterTravel) |
+| [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) | [Araucaria_araucana](https://www.openstreetmap.org/user/Araucaria_araucana) |
 | [jo_yo](https://www.openstreetmap.org/user/jo_yo) | [rosey100](https://www.openstreetmap.org/user/rosey100) |
 | [bikey2](https://www.openstreetmap.org/user/bikey2) | [knightkm](https://www.openstreetmap.org/user/knightkm) |
 | [kook24](https://www.openstreetmap.org/user/kook24) | [hypermee](https://www.openstreetmap.org/user/hypermee) |
@@ -78,7 +79,6 @@ Below is a list of the team members supporting the mapping projects.
 | [rightmate](https://www.openstreetmap.org/user/rightmate) | [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
 | [stand_it](https://www.openstreetmap.org/user/stand_it) | [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
 | [galileo_01](https://www.openstreetmap.org/user/galileo_01) | [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
-| [Man_San](https://www.openstreetmap.org/user/Man_San) | [melodyandmaps](https://www.openstreetmap.org/user/melodyandmaps) |
 | [SBJC](https://www.openstreetmap.org/user/SBJC) | [SewingCarto](https://www.openstreetmap.org/user/SewingCarto) |
 | [RichNodes](https://www.openstreetmap.org/user/RichNodes) | [knight_moves](https://www.openstreetmap.org/user/knight_moves) |
 | [serveandvolley](https://www.openstreetmap.org/user/serveandvolley) | [RGSwimmer](https://www.openstreetmap.org/user/RGSwimmer) |
@@ -116,7 +116,7 @@ Below is a list of the team members supporting the mapping projects.
 | [mazesncarto](https://www.openstreetmap.org/user/mazesncarto) | [SinsowNorth](https://www.openstreetmap.org/user/SinsowNorth) |
 | [fathomknight](https://www.openstreetmap.org/user/fathomknight) | [CueArc](https://www.openstreetmap.org/user/CueArc) |
 | [NorthArrow97](https://www.openstreetmap.org/user/NorthArrow97) | [MTruns](https://www.openstreetmap.org/user/MTruns) |
-| [sugarNT](https://www.openstreetmap.org/user/sugarNT) | [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
+| [Fryleaf](https://www.openstreetmap.org/user/Fryleaf) | [Monadnock](https://www.openstreetmap.org/user/Monadnock) |
 | [Roolet](https://www.openstreetmap.org/user/Roolet) | [Taxila](https://www.openstreetmap.org/user/Taxila) |
 | [EllsworthLand](https://www.openstreetmap.org/user/EllsworthLand) | [Tusculum](https://www.openstreetmap.org/user/Tusculum) |
 | [Trastevere](https://www.openstreetmap.org/user/Trastevere) | [Tellico53](https://www.openstreetmap.org/user/Tellico53) |
@@ -137,9 +137,8 @@ Below is a list of the team members supporting the mapping projects.
 | [Oconomowoc](https://www.openstreetmap.org/user/Oconomowoc) | [BdeMakaSka](https://www.openstreetmap.org/user/BdeMakaSka) |
 | [SutroTower](https://www.openstreetmap.org/user/SutroTower) | [Penobscot](https://www.openstreetmap.org/user/Penobscot) |
 | [Simcoe](https://www.openstreetmap.org/user/Simcoe) | [ClingmansDome](https://www.openstreetmap.org/user/ClingmansDome) |
-| [RossSea](https://www.openstreetmap.org/user/RossSea) | [b_lingineni](https://www.openstreetmap.org/user/b_lingineni) |
-| [Fryleaf](https://www.openstreetmap.org/user/Fryleaf) | [Araucaria_araucana](https://www.openstreetmap.org/user/Araucaria_araucana) |
-| [Nastrodamus](https://www.openstreetmap.org/user/Nastrodamus) |  |
+| [RossSea](https://www.openstreetmap.org/user/RossSea) |  |
+
 
 
 
