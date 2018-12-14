@@ -137,7 +137,19 @@ Below is a list of the team members supporting the mapping projects.
 | [Oconomowoc](https://www.openstreetmap.org/user/Oconomowoc) | [BdeMakaSka](https://www.openstreetmap.org/user/BdeMakaSka) |
 | [SutroTower](https://www.openstreetmap.org/user/SutroTower) | [Penobscot](https://www.openstreetmap.org/user/Penobscot) |
 | [Simcoe](https://www.openstreetmap.org/user/Simcoe) | [ClingmansDome](https://www.openstreetmap.org/user/ClingmansDome) |
-| [RossSea](https://www.openstreetmap.org/user/RossSea) |  |
+| [RossSea](https://www.openstreetmap.org/user/RossSea) | [PicoDoFogo](https://www.openstreetmap.org/user/PicoDoFogo) |
+| [Kanchenjunga](https://www.openstreetmap.org/user/Kanchenjunga) | [LaMosquitia](https://www.openstreetmap.org/user/LaMosquitia) |
+| [Dogpatch](https://www.openstreetmap.org/user/Dogpatch) | [CrocusHill](https://www.openstreetmap.org/user/CrocusHill) |
+| [CentralWestEnd](https://www.openstreetmap.org/user/CentralWestEnd) | [Roatan](https://www.openstreetmap.org/user/Roatan) |
+| [Vantajokull](https://www.openstreetmap.org/user/Vantajokull) | [ThalaySagar](https://www.openstreetmap.org/user/ThalaySagar) |
+| [Viti_Levu](https://www.openstreetmap.org/user/Viti_Levu) | [Olotele](https://www.openstreetmap.org/user/Olotele) |
+| [ClinchMountain](https://www.openstreetmap.org/user/ClinchMountain) | [Hallstatt](https://www.openstreetmap.org/user/Hallstatt) |
+| [Sognefjord](https://www.openstreetmap.org/user/Sognefjord) | [Texelrama](https://www.openstreetmap.org/user/Texelrama) |
+| [LeftBank](https://www.openstreetmap.org/user/LeftBank) | [Oltrarno](https://www.openstreetmap.org/user/Oltrarno) |
+| [PlazaBaquedano](https://www.openstreetmap.org/user/PlazaBaquedano) | [MtRainier](https://www.openstreetmap.org/user/MtRainier) |
+| [BalconesEscarpment](https://www.openstreetmap.org/user/BalconesEscarpment) | [Skokomish](https://www.openstreetmap.org/user/Skokomish) |
+| [RasDashen](https://www.openstreetmap.org/user/RasDashen) | [KohIBaba](https://www.openstreetmap.org/user/KohIBaba) |
+| [Gowanda](https://www.openstreetmap.org/user/Gowanda) | [GlacierPeak](https://www.openstreetmap.org/user/GlacierPeak) |
 
 
 
