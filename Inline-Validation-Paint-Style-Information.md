@@ -124,4 +124,4 @@ With the setting active, it is possible to identify the continuous road:
 ![](https://raw.githubusercontent.com/osmlab/appledata/paint_style_images/images/continu-road-1.png)
 
 ## Additional Information
-For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/Marion%20Barry).
+For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
