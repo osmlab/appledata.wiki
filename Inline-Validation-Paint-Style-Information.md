@@ -42,6 +42,9 @@ This style is not a replacement for JOSM Validation Checks and is intended to su
 - Large Building Check
 - Waterway Connected To Bridge
 - Continuous Roads Check
+- Building Crossing Building
+- Floating Roads
+- Dead-End Oneways
 
 
 #### Roundabout-Link Check
@@ -122,6 +125,21 @@ This setting styles highways in a specific way to look for 'run-on' roads. For e
 With the setting active, it is possible to identify the continuous road:
 
 ![](https://raw.githubusercontent.com/osmlab/appledata/paint_style_images/images/continu-road-1.png)
+
+#### Building Crossing Building
+This check will flag buildings which cross other building features, displaying a text warning in the center of each building and highlighting the outline red.
+
+![](https://raw.githubusercontent.com/osmlab/appledata/paint_style_images/images/crossing_buildings.png)
+
+#### Floating Roads
+This check will flag highways which don't share a connection to any other highway. These highways have to be within your downloaded area and already exist as features (not something you have just drawn).
+
+![](https://raw.githubusercontent.com/osmlab/appledata/paint_style_images/images/floating_highways.png)
+
+#### Dead-End Oneways
+This check will flag oneway roads which do not connect to any other road on either end of the highway. Roads which are either impossible to get in, or out of.
+
+![](https://raw.githubusercontent.com/osmlab/appledata/paint_style_images/images/dead_end_oneways.png)
 
 ## Additional Information
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
