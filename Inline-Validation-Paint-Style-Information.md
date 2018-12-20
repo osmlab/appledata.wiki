@@ -24,7 +24,7 @@ Type a name like Inline Validation or whatever you'd like, and put `https://gith
 
 #### Note If You Already Use This Paint Style
 
-If you're already using this paint style in JOSM, it was updated Dec. 18, 2018. You may need to clear JOSM's cache for the new features to appear. To do that, go to Preferences in JOSM, scroll to the bottom, click "Expert mode" and then scrolling to the very bottom and selecting "Advanced Preferences." Then change `mirror.maxtime` to 10 and the paint style will update. Once it updates, change `mirror.maxtime` back to the original value (usually 24000.)
+If you're already using this paint style in JOSM, it was updated Dec. 18, 2018. You may need to clear JOSM's cache for the new checks to appear. To do that, go to Preferences in JOSM, scroll to the bottom, click the `Expert mode` box and then scroll to the very bottom and select "Advanced Preferences." Then change `mirror.maxtime` to 10 and the paint style will update. Once it updates, change `mirror.maxtime` back to the original value (usually 24000.)
 
 ### How It Works
 
