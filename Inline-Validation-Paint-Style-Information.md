@@ -22,6 +22,8 @@ Click the plus sign at upper right to add a new one.
 
 Type a name like Inline Validation or whatever you'd like, and put `https://github.com/osmlab/appledata/archive/josm_paint_inline_validation.zip` in the URL field, and the paint style will appear in your Map Paint Styles window.
 
+Note: If you're already using this paint style in JOSM, it was updated Dec. 18, 2018. You may need to clear JOSM's cache for the new features to appear. To do that, go to Preferences in JOSM, scroll to the bottom, click "Expert mode" and then scrolling to the very bottom and selecting "Advanced Preferences." Then change `mirror.maxtime` to 10 and the paint style will update. Once it updates, change `mirror.maxtime` back to the original value (usually 24000.)
+
 ### How It Works
 
 This paint style uses [MapCSS](http://wiki.openstreetmap.org/wiki/MapCSS) to flag a variety of data situations for review. Proactively flagging for incorrect tag combinations, missing tags, or suspicious data can help identify errors much faster than reviewing each feature.
