@@ -150,7 +150,18 @@ Below is a list of the team members supporting the mapping projects.
 | [BalconesEscarpment](https://www.openstreetmap.org/user/BalconesEscarpment) | [Skokomish](https://www.openstreetmap.org/user/Skokomish) |
 | [RasDashen](https://www.openstreetmap.org/user/RasDashen) | [KohIBaba](https://www.openstreetmap.org/user/KohIBaba) |
 | [Gowanda](https://www.openstreetmap.org/user/Gowanda) | [GlacierPeak](https://www.openstreetmap.org/user/GlacierPeak) |
-
+| [Nacogdoches](https://www.openstreetmap.org/user/Nacogdoches) | [Shibuya18](https://www.openstreetmap.org/user/Shibuya18) |
+| [Annapurna3](https://www.openstreetmap.org/user/Annapurna3) | [OriginalNorthwood](https://www.openstreetmap.org/user/OriginalNorthwood) |
+| [DarlingRiver](https://www.openstreetmap.org/user/DarlingRiver) | [Okavango77](https://www.openstreetmap.org/user/Okavango77) |
+| [Chilliwack](https://www.openstreetmap.org/user/Chilliwack) | [FaubourgMarigny](https://www.openstreetmap.org/user/FaubourgMarigny) |
+| [Fitzroy50](https://www.openstreetmap.org/user/Fitzroy50) | [Taulliraju](https://www.openstreetmap.org/user/Taulliraju) |
+| [Tchoupitoulas](https://www.openstreetmap.org/user/Tchoupitoulas) | [TierraDelFuego](https://www.openstreetmap.org/user/TierraDelFuego) |
+| [Uluru22533](https://www.openstreetmap.org/user/Uluru22533) | [Navarin0](https://www.openstreetmap.org/user/Navarin0) |
+| [BeagleChannel](https://www.openstreetmap.org/user/BeagleChannel) | [Eixample](https://www.openstreetmap.org/user/Eixample) |
+| [Hadramaut](https://www.openstreetmap.org/user/Hadramaut) | [Hoyt_Schermerhorn](https://www.openstreetmap.org/user/Hoyt_Schermerhorn) |
+| [KhanTengri](https://www.openstreetmap.org/user/KhanTengri) | [LanusOeste](https://www.openstreetmap.org/user/LanusOeste) |
+| [ManasluSummit](https://www.openstreetmap.org/user/ManasluSummit) | [OwyhighLakes](https://www.openstreetmap.org/user/OwyhighLakes) |
+| [PicLaSelle](https://www.openstreetmap.org/user/PicLaSelle) | [TumukHumak](https://www.openstreetmap.org/user/TumukHumak) |
 
 
 
