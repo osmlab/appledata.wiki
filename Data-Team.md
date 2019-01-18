@@ -151,7 +151,9 @@ Below is a list of the team members supporting the mapping projects.
 | [BeagleChannel](https://www.openstreetmap.org/user/BeagleChannel) | [Eixample](https://www.openstreetmap.org/user/Eixample) |
 | [Hadramaut](https://www.openstreetmap.org/user/Hadramaut) | [Hoyt_Schermerhorn](https://www.openstreetmap.org/user/Hoyt_Schermerhorn) |
 | [TumukHumak](https://www.openstreetmap.org/user/TumukHumak) | [LanusOeste](https://www.openstreetmap.org/user/LanusOeste) |
-| [ManasluSummit](https://www.openstreetmap.org/user/ManasluSummit) |  |
+| [ManasluSummit](https://www.openstreetmap.org/user/ManasluSummit) | [beep_boop](https://www.openstreetmap.org/user/beep_boop) |
+| [optimusnacho](https://www.openstreetmap.org/user/optimusnacho) | [Burricane](https://www.openstreetmap.org/user/Burricane) |
+| [SpaceTracer](https://www.openstreetmap.org/user/SpaceTracer) |  |
 
 
 
