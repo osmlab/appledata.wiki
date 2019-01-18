@@ -3,15 +3,15 @@ Below is a list of the team members supporting the mapping projects.
 
 | Name              | Name |
 | ---------------- | ---------------- |
-| [MikeDrop](https://www.openstreetmap.org/user/MikeDrop)         | [feta2](http://www.openstreetmap.org/user/feta2)             |
-| [cartogram](https://www.openstreetmap.org/user/cartogram)      | [FlyTy](http://www.openstreetmap.org/user/FlyTy)            |  
-| [brittster](http://www.openstreetmap.org/user/brittster)            | [div5](http://www.openstreetmap.org/user/div5)            |
-| [katykiran](https://www.openstreetmap.org/user/katykiran) | [jaggededge](http://www.openstreetmap.org/user/jaggededge)            |
-| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) | [JadeHeart](http://www.openstreetmap.org/user/JadeHeart)            |
-| [Mapintosh](http://www.openstreetmap.org/user/Mapintosh)            | [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
+| [MikeDrop](https://www.openstreetmap.org/user/MikeDrop)         | [feta2](https://www.openstreetmap.org/user/feta2)             |
+| [cartogram](https://www.openstreetmap.org/user/cartogram)      | [FlyTy](https://www.openstreetmap.org/user/FlyTy)            |  
+| [brittster](https://www.openstreetmap.org/user/brittster)            | [div5](https://www.openstreetmap.org/user/div5)            |
+| [katykiran](https://www.openstreetmap.org/user/katykiran) | [jaggededge](https://www.openstreetmap.org/user/jaggededge)            |
+| [saranotsarah](https://www.openstreetmap.org/user/saranotsarah) | [JadeHeart](https://www.openstreetmap.org/user/JadeHeart)            |
+| [Mapintosh](https://www.openstreetmap.org/user/Mapintosh)            | [HillShade20](https://www.openstreetmap.org/user/HillShade20) |
 | [g_art_k](https://www.openstreetmap.org/user/g_art_k) | [bolalala](https://www.openstreetmap.org/user/bolalala) |
 | [mala16](https://www.openstreetmap.org/user/mala16) | [NushSaid](https://www.openstreetmap.org/user/NushSaid) |
-| [harharhar3](https://www.openstreetmap.org/user/harharhar3) | [DaMopeyMapper](http://www.openstreetmap.org/user/DaMopeyMapper) |
+| [harharhar3](https://www.openstreetmap.org/user/harharhar3) | [DaMopeyMapper](https://www.openstreetmap.org/user/DaMopeyMapper) |
 | [geo_roads](https://www.openstreetmap.org/user/geo_roads) | [Mapperson](https://www.openstreetmap.org/user/Mapperson) |
 | [karD89](https://www.openstreetmap.org/user/karD89) | [sieara21](https://www.openstreetmap.org/user/sieara21) |
 | [shuboom](https://www.openstreetmap.org/user/shuboom) | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
