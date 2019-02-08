@@ -25,5 +25,5 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
-* Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
-* Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
+
+For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
