@@ -25,5 +25,23 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
+* Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
+* Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
+* Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
+* Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
+* Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
+* Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
+* Ukraine road links: https://maproulette.org/mr3/challenge/3532
+
+Finish projects: 
+
+* Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
+* Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
+* Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
+* Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
+* South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
+* Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
+* Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
+* Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 
 For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
