@@ -6,42 +6,46 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
+* Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
+* Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
+* Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
+* Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
-* Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
 * Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
-* South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
-* South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/task/10257932
+* South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
-* Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
-* Peru road links: https://maproulette.org/mr3/challenge/3555/
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
-* Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
-* Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
-* Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
 * Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
-* Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
-* Ukraine road links: https://maproulette.org/mr3/challenge/3532
 
-Finish projects: 
+Finished projects: 
 
 * Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
 * Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
+* Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
+* Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
+* Peru road links: https://maproulette.org/mr3/challenge/3555/
+* Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
 * Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
+* South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
 * Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
+* Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
+* Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
+* Ukraine road links: https://maproulette.org/mr3/challenge/3532
+* Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 
 For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
