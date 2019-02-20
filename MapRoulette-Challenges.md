@@ -27,7 +27,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
 * Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
-* Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674/task/11502807
+* Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
 
