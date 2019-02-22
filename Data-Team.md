@@ -74,7 +74,6 @@ Below is a list of the team members supporting the mapping projects.
 | [rightmate](https://www.openstreetmap.org/user/rightmate) | [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
 | [stand_it](https://www.openstreetmap.org/user/stand_it) | [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
 | [galileo_01](https://www.openstreetmap.org/user/galileo_01) | [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
-|  |  |
 | [serveandvolley](https://www.openstreetmap.org/user/serveandvolley) | [knight_moves](https://www.openstreetmap.org/user/knight_moves) |
 | [CartonewsSVK](https://www.openstreetmap.org/user/CartonewsSVK) | [ghthegamer](https://www.openstreetmap.org/user/ghthegamer) |
 | [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) | [tony_hny](https://www.openstreetmap.org/user/tony_hny) |
@@ -167,7 +166,29 @@ Below is a list of the team members supporting the mapping projects.
 | [KalaalitNunaat](https://www.openstreetmap.org/user/KalaalitNunaat) | [Huascaran1](https://www.openstreetmap.org/user/Huascaran1) |
 | [JemaaElFna](https://www.openstreetmap.org/user/JemaaElFna) | [MzilikaziSquare](https://www.openstreetmap.org/user/MzilikaziSquare) |
 | [HindmarshSquare](https://www.openstreetmap.org/user/HindmarshSquare) | [Rautatientori](https://www.openstreetmap.org/user/Rautatientori) |
-| [Simbirsk](https://www.openstreetmap.org/user/Simbirsk) |  |
+| [Simbirsk](https://www.openstreetmap.org/user/Simbirsk) | [AltynEmel](https://www.openstreetmap.org/user/AltynEmel) |
+| [MoretonBay](https://www.openstreetmap.org/user/MoretonBay) | [LakeComo](https://www.openstreetmap.org/user/LakeComo) |
+| [Hualipayoc](https://www.openstreetmap.org/user/Hualipayoc) | [Mackinac](https://www.openstreetmap.org/user/Mackinac) |
+| [PenokeanRange](https://www.openstreetmap.org/user/PenokeanRange) | [Temescal](https://www.openstreetmap.org/user/Temescal) |
+| [MtSpickard](https://www.openstreetmap.org/user/MtSpickard) | [DaleOfAire](https://www.openstreetmap.org/user/DaleOfAire) |
+| [Comayagua](https://www.openstreetmap.org/user/Comayagua) | [CordilleraReal](https://www.openstreetmap.org/user/CordilleraReal) |
+| [LakeWakatipu](https://www.openstreetmap.org/user/LakeWakatipu) | [ElCapitan2](https://www.openstreetmap.org/user/ElCapitan2) |
+| [Skagit2](https://www.openstreetmap.org/user/Skagit2) | [Scioto](https://www.openstreetmap.org/user/Scioto) |
+| [MountKumotori](https://www.openstreetmap.org/user/MountKumotori) | [Olentangy](https://www.openstreetmap.org/user/Olentangy) |
+| [AltaiMountains](https://www.openstreetmap.org/user/AltaiMountains) | [Chiricahua](https://www.openstreetmap.org/user/Chiricahua) |
+| [Darwaza](https://www.openstreetmap.org/user/Darwaza) | [HavelockIsland](https://www.openstreetmap.org/user/HavelockIsland) |
+| [Holston](https://www.openstreetmap.org/user/Holston) | [Verwall](https://www.openstreetmap.org/user/Verwall) |
+| [Oxus](https://www.openstreetmap.org/user/Oxus) | [Omak2](https://www.openstreetmap.org/user/Omak2) |
+| [GobiDesert](https://www.openstreetmap.org/user/GobiDesert) | [Popolopen](https://www.openstreetmap.org/user/Popolopen) |
+| [MadelineIsland](https://www.openstreetmap.org/user/MadelineIsland) | [DarulAman](https://www.openstreetmap.org/user/DarulAman) |
+| [Liamuiga](https://www.openstreetmap.org/user/Liamuiga) | [RainbowReef](https://www.openstreetmap.org/user/RainbowReef) |
+| [Tubbataha](https://www.openstreetmap.org/user/Tubbataha) | [IslaContoy](https://www.openstreetmap.org/user/IslaContoy) |
+| [AmbergrisCaye](https://www.openstreetmap.org/user/AmbergrisCaye) | [CayosCochinos](https://www.openstreetmap.org/user/CayosCochinos) |
+| [AngriaBank](https://www.openstreetmap.org/user/AngriaBank) | [FarmFreshMaps](https://www.openstreetmap.org/user/FarmFreshMaps) |
+| [Cumin_bean](https://www.openstreetmap.org/user/Cumin_bean) | [Brent414](https://www.openstreetmap.org/user/Brent414) |
+| [birdlawyer](https://www.openstreetmap.org/user/birdlawyer) | [Bulls_eye](https://www.openstreetmap.org/user/Bulls_eye) |
+| [yellow_car47](https://www.openstreetmap.org/user/yellow_car47) | [Kastchei](https://www.openstreetmap.org/user/Kastchei) |
+| [JovianMapper](https://www.openstreetmap.org/user/JovianMapper) |  |
 
 
 
