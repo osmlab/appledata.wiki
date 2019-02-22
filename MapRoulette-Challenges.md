@@ -30,6 +30,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
+* Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
+* Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
+* Panama road links: https://maproulette.org/mr3/challenge/3671
+* Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
 
 Finished projects: 
 
@@ -50,5 +54,6 @@ Finished projects:
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
+* Bolivia road links: https://maproulette.org/mr3/challenge/3675
 
 For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
