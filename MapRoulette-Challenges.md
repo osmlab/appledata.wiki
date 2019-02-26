@@ -34,6 +34,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
+* Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
+* Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
+* Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 
 Finished projects: 
 
