@@ -18,7 +18,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
-* South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
