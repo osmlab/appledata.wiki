@@ -23,7 +23,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
-* Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
@@ -44,26 +43,27 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 Finished projects: 
 
-* Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
-* Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
-* Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
-* Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
-* Peru road links: https://maproulette.org/mr3/challenge/3555/
-* Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
-* Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
-* Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
-* South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
-* South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
 * Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
+* Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
+* Bolivia road links: https://maproulette.org/mr3/challenge/3675
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
 * Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
 * Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
+* Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
+* Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
+* Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
+* Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
+* Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
+* Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
+* Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
+* Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
+* Peru road links: https://maproulette.org/mr3/challenge/3555/
+* Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
+* South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
+* South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
-* Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
-* Bolivia road links: https://maproulette.org/mr3/challenge/3675
-* Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 
 For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
