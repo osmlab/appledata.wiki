@@ -11,7 +11,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
-* Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
@@ -53,6 +52,7 @@ Finished projects:
 * Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
+* Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
