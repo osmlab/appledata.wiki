@@ -10,7 +10,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
-* Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
@@ -28,7 +27,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
-* Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 * Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
@@ -53,9 +51,11 @@ Finished projects:
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
 * Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
+* Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 * Bolivia road links: https://maproulette.org/mr3/challenge/3675
+* Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 
 For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
