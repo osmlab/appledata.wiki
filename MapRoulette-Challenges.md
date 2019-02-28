@@ -4,32 +4,40 @@ The challenges include building-road intersections, overlapping ways, highway li
 
 In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, such as somewhere you are familiar with, you can click “more options” then “load tasks by proximity.” 
 
-* Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
-* Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
+
+* Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
+* Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
+* Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
+* Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
+* Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
+* Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
+* Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
+* Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
+* Chile road links: https://maproulette.org/mr3/challenge/3574
+* Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
+* Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
+* Ecuador road links: https://maproulette.org/mr3/challenge/3558/
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
-* Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
-* Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
-* Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
-* Chile road links: https://maproulette.org/mr3/challenge/3574
-* South Korea road links: https://maproulette.org/mr3/challenge/3422
-* South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
-* Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
-* Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
-* Ecuador road links: https://maproulette.org/mr3/challenge/3558/
-* Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
-* Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
-* Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
-* Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
-* Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
-* Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
-* Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
-* Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
+* Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
+* Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
+* Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
+* Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
+* South Korea road links: https://maproulette.org/mr3/challenge/3422
+* South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
+* Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
+* Sri Lanka road links: https://maproulette.org/mr3/challenge/3747
+* Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
+* Sri Lanka sharp road angles: https://maproulette.org/mr3/challenge/3746
+* Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
+* Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
+* Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
+* Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
 * Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
