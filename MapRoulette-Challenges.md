@@ -10,7 +10,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
-* Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Chile road links: https://maproulette.org/mr3/challenge/3574
@@ -47,6 +46,7 @@ Finished projects:
 * Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 * Bolivia road links: https://maproulette.org/mr3/challenge/3675
+* Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
 * Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
