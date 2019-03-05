@@ -16,6 +16,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
+* El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
+* El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
+* El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
+* El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
@@ -57,10 +61,6 @@ Finished projects:
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
-* El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
-* El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
-* El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
-* El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 * Peru road links: https://maproulette.org/mr3/challenge/3555/
