@@ -33,6 +33,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Sri Lanka road links: https://maproulette.org/mr3/challenge/3747
 * Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka sharp road angles: https://maproulette.org/mr3/challenge/3746
+* Tanzania building-road intersections: https://maproulette.org/challenge/3815
+* Tanzania overlapping ways: https://maproulette.org/challenge/3804
+* Tanzania sharp road angles: https://maproulette.org/challenge/3805
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
