@@ -18,6 +18,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
+* Hong Kong sharp road angles: https://maproulette.org/challenge/3908
+* Hong Kong crossing ways: https://maproulette.org/challenge/3906
+* Hong Kong building-road intersections: https://maproulette.org/challenge/3909
+* Hong Kong road connectivity check: https://maproulette.org/challenge/3905
+* Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
+* Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
