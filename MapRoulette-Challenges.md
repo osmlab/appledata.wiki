@@ -34,6 +34,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
+* Singapore crossing ways: https://maproulette.org/challenge/3913
+* Singapore sink islands: https://maproulette.org/challenge/3912
+* Singapore connectivity check: https://maproulette.org/challenge/3911
+* Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
+* Singapore building-road intersections: https://maproulette.org/challenge/3910
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka road links: https://maproulette.org/mr3/challenge/3747
