@@ -183,7 +183,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Cumin_bean](https://www.openstreetmap.org/user/Cumin_bean) | [Brent414](https://www.openstreetmap.org/user/Brent414) |
 | [birdlawyer](https://www.openstreetmap.org/user/birdlawyer) | [Bulls_eye](https://www.openstreetmap.org/user/Bulls_eye) |
 | [yellow_car47](https://www.openstreetmap.org/user/yellow_car47) | [Kastchei](https://www.openstreetmap.org/user/Kastchei) |
-| [JovianMapper](https://www.openstreetmap.org/user/JovianMapper) | [Chetan_Gowda](https://www.openstreetmap.org/user/Chetan_Gowda) |
+| [JovianMapper](https://www.openstreetmap.org/user/JovianMapper) | [Baraboo1](https://www.openstreetmap.org/user/Baraboo1) |
 | [BonanzaPeak](https://www.openstreetmap.org/user/BonanzaPeak) | [HanaumaBay](https://www.openstreetmap.org/user/HanaumaBay) |
 | [IleDeLaTortue](https://www.openstreetmap.org/user/IleDeLaTortue) | [SierraNevada](https://www.openstreetmap.org/user/SierraNevada) |
 | [JacksonWard](https://www.openstreetmap.org/user/JacksonWard) | [ArchesPark](https://www.openstreetmap.org/user/ArchesPark) |
@@ -202,7 +202,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Cooroora](https://www.openstreetmap.org/user/Cooroora) | [LakeBled](https://www.openstreetmap.org/user/LakeBled) |
 | [JonesFalls](https://www.openstreetmap.org/user/JonesFalls) | [Metaxourgeio](https://www.openstreetmap.org/user/Metaxourgeio) |
 | [PresidioHeights](https://www.openstreetmap.org/user/PresidioHeights) | [StraitofJuanDeFuca](https://www.openstreetmap.org/user/StraitofJuanDeFuca) |
-| [Baraboo1](https://www.openstreetmap.org/user/Baraboo1) | 
+
 
 
 
