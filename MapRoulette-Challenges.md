@@ -19,11 +19,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
-* El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
-* El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
-* Hong Kong sharp road angles: https://maproulette.org/challenge/3908
 * Hong Kong crossing ways: https://maproulette.org/challenge/3906
 * Hong Kong building-road intersections: https://maproulette.org/challenge/3909
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
@@ -31,23 +28,19 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
-* Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
 * Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
-* Panama road links: https://maproulette.org/mr3/challenge/3671
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * Singapore sink islands: https://maproulette.org/challenge/3912
 * Singapore connectivity check: https://maproulette.org/challenge/3911
-* Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * Singapore building-road intersections: https://maproulette.org/challenge/3910
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka road links: https://maproulette.org/mr3/challenge/3747
-* Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka sharp road angles: https://maproulette.org/mr3/challenge/3746
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
@@ -56,7 +49,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
 * Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
-* Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 
@@ -80,14 +72,23 @@ Finished projects:
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
+* El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
+* El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
+* Hong Kong sharp road angles: https://maproulette.org/challenge/3908
+* Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
+* Panama road links: https://maproulette.org/mr3/challenge/3671
 * Peru road links: https://maproulette.org/mr3/challenge/3555/
 * Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
+* Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
+* Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
+* Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
+
 
 For more information, please contact [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
