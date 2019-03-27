@@ -11,10 +11,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Brazil unmapped cities: https://maproulette.org/challenge/3867
-* Brazil Building-road intersection: https://maproulette.org/mr3/challenge/3669
-* Brazil Road links: https://maproulette.org/mr3/challenge/3667
-* Brazil Overlapping Ways: https://maproulette.org/mr3/challenge/3668
-* Brazil Sharp Angles: https://maproulette.org/mr3/challenge/3666
+* Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
+* Brazil road links: https://maproulette.org/mr3/challenge/3667
+* Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
+* Brazil sharp road angles: https://maproulette.org/challenge/3948
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
@@ -67,6 +67,7 @@ Finished projects:
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 * Bolivia road links: https://maproulette.org/mr3/challenge/3675
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
+* Brazil Sharp Angles: https://maproulette.org/mr3/challenge/3666
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
