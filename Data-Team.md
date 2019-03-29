@@ -62,7 +62,6 @@ Below is a list of the team members supporting the mapping projects.
 | [MargoKat](https://www.openstreetmap.org/user/MargoKat) | [dancingVJL](https://www.openstreetmap.org/user/dancingVJL) |
 | [maps_guy](https://www.openstreetmap.org/user/maps_guy) | [Atlasphere](https://www.openstreetmap.org/user/Atlasphere) |
 | [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [Kattegat](https://www.openstreetmap.org/user/Kattegat) |
-| [Nickopotomus](https://www.openstreetmap.org/user/Nickopotomus) | [moon_walker](https://www.openstreetmap.org/user/moon_walker) |
 | [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) | [Araucaria_araucana](https://www.openstreetmap.org/user/Araucaria_araucana) |
 | [jo_yo](https://www.openstreetmap.org/user/jo_yo) | [rosey100](https://www.openstreetmap.org/user/rosey100) |
 | [bikey2](https://www.openstreetmap.org/user/bikey2) | [hypermee](https://www.openstreetmap.org/user/hypermee) |
