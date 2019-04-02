@@ -57,6 +57,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
 * Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
+* Ukraine Sink Islands: https://maproulette.org/challenge/3986	
+* Ukraine Sharp Angle Roads #2: https://maproulette.org/challenge/3987	
+* Ukraine Incorrect or Mistagged Roundabout: https://maproulette.org/challenge/3989	
+* Ukraine Crossing Ways: https://maproulette.org/challenge/3990	
+* Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 
