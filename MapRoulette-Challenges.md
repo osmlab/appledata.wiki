@@ -4,8 +4,10 @@ The challenges include building-road intersections, overlapping ways, highway li
 
 In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, such as somewhere you are familiar with, you can click “more options” then “load tasks by proximity.” 
 
-
+* Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
+* Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
+* Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
