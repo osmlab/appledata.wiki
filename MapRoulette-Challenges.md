@@ -28,7 +28,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Malformed Roundabout: https://maproulette.org/challenge/3979	
 * Georgia Road Links: https://maproulette.org/challenge/3980	
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
-* Georgia Sink Islands: https://maproulette.org/challenge/3982	
+* Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982	
 * Hong Kong crossing ways: https://maproulette.org/challenge/3906
 * Hong Kong building-road intersections: https://maproulette.org/challenge/3909
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
