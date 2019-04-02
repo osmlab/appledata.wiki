@@ -34,6 +34,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
 * Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
+* Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
+* Macau Building Road Intersections: https://maproulette.org/challenge/3995	
+* Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
+* Macau Sink Islands and Impossible Routing: https://maproulette.org/challenge/3993
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
