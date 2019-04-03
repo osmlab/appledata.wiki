@@ -7,9 +7,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
+* Aruba Sink Islands and Impossible Routing: https://maproulette.org/challenge/4015
+* Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
+* Belize Sink Islands and Impossible Routing: https://maproulette.org/challenge/4017
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Brazil unmapped cities: https://maproulette.org/challenge/3867
@@ -20,6 +23,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
+* Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
@@ -30,12 +34,16 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Malformed Roundabout: https://maproulette.org/challenge/3979	
 * Georgia Road Links: https://maproulette.org/challenge/3980	
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
-* Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982	
+* Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
+* Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
+* Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
+* Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023	
 * Hong Kong crossing ways: https://maproulette.org/challenge/3906
 * Hong Kong building-road intersections: https://maproulette.org/challenge/3909
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
 * Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
+* Jamaica Sink Islands and Impossible Routing: https://maproulette.org/challenge/4021
 * Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
 * Macau Building Road Intersections: https://maproulette.org/challenge/3995	
 * Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
@@ -59,6 +67,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
 * Tanzania sharp road angles: https://maproulette.org/challenge/3805
+* Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
@@ -93,6 +102,7 @@ Finished projects:
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
 * El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
+* Jamaica Sharp Angle Roads: https://maproulette.org/challenge/4024
 * Hong Kong sharp road angles: https://maproulette.org/challenge/3908
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
