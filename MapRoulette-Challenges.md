@@ -1,8 +1,8 @@
-Apple has created a few MapRoulette challenges using our [Atlas](https://github.com/osmlab/atlas) data analysis tool. MapRoulette is a tool that lets you go through potential issues one by one and either correct them or indicate they are not a problem. In all cases we have messaged the local OSM communities about the challenges for feedback and suggestions.
+Apple has created some MapRoulette challenges using our [Atlas](https://github.com/osmlab/atlas) data analysis tool. MapRoulette is a tool that lets you go through potential issues one by one and either correct them or indicate they are not a problem. In all cases we have messaged the local OSM communities about the challenges for feedback and suggestions.
 
-The challenges include building-road intersections, overlapping ways, highway link roads that may not have the correct classifications, road angles that may be too sharp, and street names that are abbreviated but should be expanded (such as BLVD vs Boulevard). 
+The challenges include building-road intersections, overlapping ways, highway link roads that may not have the correct classifications, road angles that may be too sharp, routing issues and missing connections, street names that are abbreviated but should be expanded (such as BLVD vs Boulevard), and more. 
 
-In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, such as somewhere you are familiar with, you can click “more options” then “load tasks by proximity.” 
+In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, such as somewhere you are familiar with, you can click "Edit layout," "More options" then "Load tasks by proximity." 
 
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
