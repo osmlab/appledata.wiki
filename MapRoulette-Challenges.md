@@ -68,7 +68,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Sri Lanka sharp road angles: https://maproulette.org/mr3/challenge/3746
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
-* Tanzania sharp road angles: https://maproulette.org/challenge/3805
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
@@ -107,6 +106,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Jamaica Sharp Angle Roads: https://maproulette.org/challenge/4024
 * Hong Kong sharp road angles: https://maproulette.org/challenge/3908
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
+* Moldova Building-road intersection: https://maproulette.org/challenge/3806
+* Moldova Overlapping Ways: https://maproulette.org/challenge/3807	
+* Moldova Sharp Angles: https://maproulette.org/challenge/3808	
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 * Panama road links: https://maproulette.org/mr3/challenge/3671
@@ -117,6 +119,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
 * Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
+* Tanzania sharp road angles: https://maproulette.org/challenge/3805
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
