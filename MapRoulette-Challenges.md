@@ -35,6 +35,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Road Links: https://maproulette.org/challenge/3980	
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
+* Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
+* Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
 * Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023	
