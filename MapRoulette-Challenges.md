@@ -13,6 +13,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Belize Sink Islands and Impossible Routing: https://maproulette.org/challenge/4017
+* Bermuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/4080
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Brazil unmapped cities: https://maproulette.org/challenge/3867
@@ -37,6 +38,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
 * Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
 * Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
+* Grenada Impossible Routing and Sink Islands: https://maproulette.org/challenge/4079
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
 * Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023	
