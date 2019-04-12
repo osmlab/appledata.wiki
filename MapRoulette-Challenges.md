@@ -53,7 +53,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
 * Iceland Impossible Routing: https://maproulette.org/challenge/4072	
-* Iceland Connectivity Check: https://maproulette.org/challenge/4068
 * Iran Sharp Road Angles: https://maproulette.org/challenge/4055/
 * Iran Floating Ways: https://maproulette.org/challenge/4057
 * Iran Crossing Ways: https://maproulette.org/challenge/4058	
@@ -118,6 +117,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
 * Jamaica Sharp Angle Roads: https://maproulette.org/challenge/4024
 * Hong Kong sharp road angles: https://maproulette.org/challenge/3908
+* Iceland Connectivity Check: https://maproulette.org/challenge/4068
+* Iceland sharp angle roads: https://maproulette.org/challenge/4074
+* Iceland overlapping ways: https://maproulette.org/challenge/4075
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Moldova Building-road intersection: https://maproulette.org/challenge/3806
 * Moldova Overlapping Ways: https://maproulette.org/challenge/3807	
