@@ -21,10 +21,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil road links: https://maproulette.org/mr3/challenge/3667
 * Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
 * Brazil sharp road angles: https://maproulette.org/challenge/3948
+* British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
+* Denmark Connectivity Check: https://maproulette.org/challenge/4089	
+* Denmark Floating Edge Check: https://maproulette.org/challenge/4090	
+* Denmark Crossing Ways: https://maproulette.org/challenge/4091
+* Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088	
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
