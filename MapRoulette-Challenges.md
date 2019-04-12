@@ -6,6 +6,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 **Active challenges**
 
+* Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
+* Algeria Sharp Road Angles: https://maproulette.org/challenge/4095﻿
+* Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
+* Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
+* Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Aruba Sink Islands and Impossible Routing: https://maproulette.org/challenge/4015
 * Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
