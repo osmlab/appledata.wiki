@@ -198,9 +198,27 @@ Below is a list of the team members supporting the mapping projects.
 | [Cooroora](https://www.openstreetmap.org/user/Cooroora) | [LakeBled](https://www.openstreetmap.org/user/LakeBled) |
 | [JonesFalls](https://www.openstreetmap.org/user/JonesFalls) | [Metaxourgeio](https://www.openstreetmap.org/user/Metaxourgeio) |
 | [PresidioHeights](https://www.openstreetmap.org/user/PresidioHeights) | [StraitofJuanDeFuca](https://www.openstreetmap.org/user/StraitofJuanDeFuca) |
-[upupdowndown](https://www.openstreetmap.org/user/upupdowndown) |  |
-
-
+[upupdowndown](https://www.openstreetmap.org/user/upupdowndown) | [Dotonburi](https://www.openstreetmap.org/user/Dotonburi) |
+[YongeDundas](https://www.openstreetmap.org/user/YongeDundas) | [KensingtonMarket](https://www.openstreetmap.org/user/KensingtonMarket) |
+[Barataria2](https://www.openstreetmap.org/user/Barataria2) | [Vesterbro](https://www.openstreetmap.org/user/Vesterbro) |
+[Kreuzberg9](https://www.openstreetmap.org/user/Kreuzberg9) | [Chapinero](https://www.openstreetmap.org/user/Chapinero) |
+[Grunnerloka](https://www.openstreetmap.org/user/Grunnerloka) | [VillaCrespo](https://www.openstreetmap.org/user/VillaCrespo) |
+[Vauxhall8](https://www.openstreetmap.org/user/Vauxhall8) | [HighAtlas](https://www.openstreetmap.org/user/HighAtlas) |
+[Ollayantaytambo](https://www.openstreetmap.org/user/Ollayantaytambo) | [Piedmont22](https://www.openstreetmap.org/user/Piedmont22) |
+[OregonDistrict](https://www.openstreetmap.org/user/OregonDistrict) | [FivePoints55](https://www.openstreetmap.org/user/FivePoints55) |
+[ArnhemLand](https://www.openstreetmap.org/user/ArnhemLand) | [Tidewater35](https://www.openstreetmap.org/user/Tidewater35) |
+[Clapham](https://www.openstreetmap.org/user/Clapham) | [Condesa22](https://www.openstreetmap.org/user/Condesa22) |
+[PioneerSquare45](https://www.openstreetmap.org/user/PioneerSquare45) | [St_Kilda](https://www.openstreetmap.org/user/St_Kilda) |
+[Winnipesaukee](https://www.openstreetmap.org/user/Winnipesaukee) | [Sodermalm](https://www.openstreetmap.org/user/Sodermalm) |
+[BloorBathurst](https://www.openstreetmap.org/user/BloorBathurst) | [Kungstradgarden](https://www.openstreetmap.org/user/Kungstradgarden) |
+[Tyrifjorden](https://www.openstreetmap.org/user/Tyrifjorden) | [ShockoeBottom](https://www.openstreetmap.org/user/ShockoeBottom) |
+[Roanoke_Island](https://www.openstreetmap.org/user/Roanoke_Island) | [SanJuanRidge](https://www.openstreetmap.org/user/SanJuanRidge) |
+[PrincipeReal](https://www.openstreetmap.org/user/PrincipeReal) | [Wynwood](https://www.openstreetmap.org/user/Wynwood) |
+[Getse_mani](https://www.openstreetmap.org/user/Getse_mani) | [Maboneng](https://www.openstreetmap.org/user/Maboneng) |
+[Silver_Lake](https://www.openstreetmap.org/user/Silver_Lake) | [San_Telmo](https://www.openstreetmap.org/user/San_Telmo) |
+[Edge_wood](https://www.openstreetmap.org/user/Edge_wood) | [Eckington](https://www.openstreetmap.org/user/Eckington) |
+[Transoxiana](https://www.openstreetmap.org/user/Transoxiana) | [Parque93](https://www.openstreetmap.org/user/Parque93) |
+[Candelaria16](https://www.openstreetmap.org/user/Candelaria16) | |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
