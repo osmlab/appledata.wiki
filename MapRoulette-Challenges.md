@@ -62,6 +62,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Iran Floating Ways: https://maproulette.org/challenge/4057
 * Iran Crossing Ways: https://maproulette.org/challenge/4058	
 * Jamaica Sink Islands and Impossible Routing: https://maproulette.org/challenge/4021
+* Kuwait Crossing Ways: https://maproulette.org/challenge/4107
+* Kuwait Impossible Routing and Sink Islands: https://maproulette.org/challenge/4108﻿
+* Kuwait Connectivity Check: https://maproulette.org/challenge/4109
+* Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
 * Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
 * Macau Building Road Intersections: https://maproulette.org/challenge/3995	
 * Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
