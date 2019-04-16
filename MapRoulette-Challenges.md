@@ -98,7 +98,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine Incorrect or Mistagged Roundabout: https://maproulette.org/challenge/3989	
 * Ukraine Crossing Ways: https://maproulette.org/challenge/3990	
 * Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
-* Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 * Uruguay Impossible Routing and Sink Islands: https://maproulette.org/challenge/4102﻿
 * Uruguay Floating Ways: https://maproulette.org/challenge/4103﻿
 * Uruguay Crossing Ways: https://maproulette.org/challenge/4104﻿
@@ -162,6 +161,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Ukraine Sharp Angle Roads #2: https://maproulette.org/challenge/3987	
 * Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
+* Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 
 
