@@ -42,6 +42,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Denmark Crossing Ways: https://maproulette.org/challenge/4091
 * Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088	
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
+* French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
