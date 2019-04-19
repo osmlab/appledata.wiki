@@ -2,7 +2,7 @@ Apple has created some MapRoulette challenges using our [Atlas](https://github.c
 
 The challenges include building-road intersections, overlapping ways, highway link roads that may not have the correct classifications, road angles that may be too sharp, routing issues and missing connections, street names that are abbreviated but should be expanded (such as BLVD vs Boulevard), and more. 
 
-In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, such as somewhere you are familiar with, you can click "Edit layout," "More options" then "Load tasks by proximity." 
+In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, pick one, complete it, then after the "Please Confirm" menu comes up, choose the option for "Next Task: Nearby"
 
 **Active challenges**
 
