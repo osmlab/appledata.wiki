@@ -79,8 +79,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
-* Moldova Crossing Ways: https://maproulette.org/challenge/4052
-* Moldova Floating Way Check: https://maproulette.org/challenge/4054/
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
@@ -152,6 +150,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Moldova Building-road intersection: https://maproulette.org/challenge/3806
 * Moldova Overlapping Ways: https://maproulette.org/challenge/3807	
 * Moldova Sharp Angles: https://maproulette.org/challenge/3808	
+* Moldova Crossing Ways: https://maproulette.org/challenge/4052
+* Moldova Floating Way Check: https://maproulette.org/challenge/4054/
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
