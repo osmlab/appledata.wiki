@@ -53,6 +53,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
 * Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
 * Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
+* Greece Sharp Road Angles: https://maproulette.org/challenge/4190﻿
+* Greece Crossing Ways: https://maproulette.org/challenge/4191﻿
+* Greece Floating and Disconnected Roads: https://maproulette.org/challenge/4192﻿
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
 * Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023	
 * Hong Kong crossing ways: https://maproulette.org/challenge/3906
@@ -85,6 +88,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore sink islands: https://maproulette.org/challenge/3912
 * Singapore connectivity check: https://maproulette.org/challenge/3911
 * Singapore building-road intersections: https://maproulette.org/challenge/3910
+* South Africa Sharp Road Angles: https://maproulette.org/challenge/4187﻿
+* South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
+* South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
