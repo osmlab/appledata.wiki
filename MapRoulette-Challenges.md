@@ -63,6 +63,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
 * Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
+* Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
 * Iran Sharp Road Angles: https://maproulette.org/challenge/4055/
 * Iran Floating Ways: https://maproulette.org/challenge/4057
 * Iran Crossing Ways: https://maproulette.org/challenge/4058	
