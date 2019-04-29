@@ -79,7 +79,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
-* Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
@@ -105,7 +104,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine Sink Islands: https://maproulette.org/challenge/3986	
 * Ukraine Incorrect or Mistagged Roundabout: https://maproulette.org/challenge/3989	
 * Ukraine Crossing Ways: https://maproulette.org/challenge/3990	
-* Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
 * Uruguay Impossible Routing and Sink Islands: https://maproulette.org/challenge/4102﻿
 * Uruguay Floating Ways: https://maproulette.org/challenge/4103﻿
 * Uruguay Crossing Ways: https://maproulette.org/challenge/4104﻿
@@ -153,6 +151,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Moldova Sharp Angles: https://maproulette.org/challenge/3808	
 * Moldova Crossing Ways: https://maproulette.org/challenge/4052
 * Moldova Floating Way Check: https://maproulette.org/challenge/4054/
+* Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
@@ -171,6 +170,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Ukraine Sharp Angle Roads #2: https://maproulette.org/challenge/3987	
+* Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
 * Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
