@@ -76,6 +76,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Macau Building Road Intersections: https://maproulette.org/challenge/3995	
 * Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
 * Macau Sink Islands and Impossible Routing: https://maproulette.org/challenge/3993
+* Malaysia Sink Islands and Impossible Routing: https://maproulette.org/challenge/4218
+* Malaysia Sharp Angle Roads: https://maproulette.org/challenge/4219
+* ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220	
+* Malaysia Crossing Roads: https://maproulette.org/challenge/4221﻿
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
