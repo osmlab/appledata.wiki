@@ -91,6 +91,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
+* Taiwan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4211﻿
+* Taiwan Sharp Angle Roads: https://maproulette.org/challenge/4212﻿
+* Taiwan Floating Ways: https://maproulette.org/challenge/4213
+* Taiwan Crossing Ways: https://maproulette.org/challenge/4214
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
 * Tanzania Impossible Routing and Sink Islands: https://maproulette.org/challenge/4112
