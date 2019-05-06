@@ -113,6 +113,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uruguay Floating Ways: https://maproulette.org/challenge/4103﻿
 * Uruguay Crossing Ways: https://maproulette.org/challenge/4104﻿
 * Uruguay Connectivity Check: https://maproulette.org/challenge/4106
+* Uzbekistan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4232
+* Uzbekistan Sharp Angle Roads: https://maproulette.org/challenge/4231
+* Uzbekistan Floating Roads: https://maproulette.org/challenge/4233﻿
+* Uzbekistan Crossing Roads: https://maproulette.org/challenge/4234﻿
+* Uzbekistan Connectivity Check: https://maproulette.org/challenge/4235﻿
 
 **Completed challenges**
 
