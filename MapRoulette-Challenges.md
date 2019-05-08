@@ -122,6 +122,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uzbekistan Floating Roads: https://maproulette.org/challenge/4233﻿
 * Uzbekistan Crossing Roads: https://maproulette.org/challenge/4234﻿
 * Uzbekistan Connectivity Check: https://maproulette.org/challenge/4235﻿
+* Vietnam Sink Islands and Impossible Routing: https://maproulette.org/challenge/7985
+* Vietnam Sharp Angle Roads: https://maproulette.org/challenge/7986﻿﻿﻿
+* Vietnam Crossing Roads: https://maproulette.org/challenge/7987﻿﻿
+* Vietnam Floating Roads: https://maproulette.org/challenge/7988
 
 **Completed challenges**
 
