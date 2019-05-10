@@ -218,7 +218,12 @@ Below is a list of the team members supporting the mapping projects.
 [Silver_Lake](https://www.openstreetmap.org/user/Silver_Lake) | [San_Telmo](https://www.openstreetmap.org/user/San_Telmo) |
 [Edge_wood](https://www.openstreetmap.org/user/Edge_wood) | [Eckington](https://www.openstreetmap.org/user/Eckington) |
 [Transoxiana](https://www.openstreetmap.org/user/Transoxiana) | [Parque93](https://www.openstreetmap.org/user/Parque93) |
-[Candelaria16](https://www.openstreetmap.org/user/Candelaria16) | |
+[Candelaria16](https://www.openstreetmap.org/user/Candelaria16) | [Carto_Ferret](https://www.openstreetmap.org/user/Carto_Ferret) |
+[MadMapsMax](https://www.openstreetmap.org/user/MadMapsMax) | [MapsterBlaster](https://www.openstreetmap.org/user/MapsterBlaster) |
+[sasQuach](https://www.openstreetmap.org/user/sasQuach) |  |
+
+
+
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
