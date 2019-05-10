@@ -220,7 +220,17 @@ Below is a list of the team members supporting the mapping projects.
 [Transoxiana](https://www.openstreetmap.org/user/Transoxiana) | [Parque93](https://www.openstreetmap.org/user/Parque93) |
 [Candelaria16](https://www.openstreetmap.org/user/Candelaria16) | [Carto_Ferret](https://www.openstreetmap.org/user/Carto_Ferret) |
 [MadMapsMax](https://www.openstreetmap.org/user/MadMapsMax) | [MapsterBlaster](https://www.openstreetmap.org/user/MapsterBlaster) |
-[sasQuach](https://www.openstreetmap.org/user/sasQuach) |  |
+[sasQuach](https://www.openstreetmap.org/user/sasQuach) | [Takadanobaba](https://www.openstreetmap.org/user/Takadanobaba) |
+[Guadiana](https://www.openstreetmap.org/user/Guadiana) | [Nockamixon](https://www.openstreetmap.org/user/Nockamixon) |
+[Shamokin](https://www.openstreetmap.org/user/Shamokin) | [Taunus1](https://www.openstreetmap.org/user/Taunus1) |
+[Skogafoss](https://www.openstreetmap.org/user/Skogafoss) | [Escalante1](https://www.openstreetmap.org/user/Escalante1) |
+[KingstonPike](https://www.openstreetmap.org/user/KingstonPike) | [MultnomahFalls](https://www.openstreetmap.org/user/MultnomahFalls) |
+[NewDorp](https://www.openstreetmap.org/user/NewDorp) | [RajaAmpat](https://www.openstreetmap.org/user/RajaAmpat) |
+[TheDalles](https://www.openstreetmap.org/user/TheDalles) | [NihombashiRiver](https://www.openstreetmap.org/user/NihombashiRiver) |
+[Wiskachani](https://www.openstreetmap.org/user/Wiskachani) | [Storfjorden](https://www.openstreetmap.org/user/Storfjorden) |
+[WakatobiPark](https://www.openstreetmap.org/user/WakatobiPark) | [RockCreekPark](https://www.openstreetmap.org/user/RockCreekPark) |
+[Vortsjarv](https://www.openstreetmap.org/user/Vortsjarv) | [FirstCreek](https://www.openstreetmap.org/user/FirstCreek) |
+[Akihabara1](https://www.openstreetmap.org/user/Akihabara1) | [FanDistrict](https://www.openstreetmap.org/user/FanDistrict) |
 
 
 
