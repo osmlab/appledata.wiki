@@ -44,7 +44,7 @@ Below is a list of the team members supporting the mapping projects.
 | [toonz](https://www.openstreetmap.org/user/toonz) | [venni](https://www.openstreetmap.org/user/venni) |
 | [BeautyWithBrains](https://www.openstreetmap.org/user/BeautyWithBrains) | [geodesserts](https://www.openstreetmap.org/user/geodesserts) |
 | [chan_man](https://www.openstreetmap.org/user/chan_man) | [ola_hola](https://www.openstreetmap.org/user/ola_hola) |
-| [milky_way23](https://www.openstreetmap.org/user/milky_way23) | [yusha5](https://www.openstreetmap.org/user/yusha5) |
+|  | [yusha5](https://www.openstreetmap.org/user/yusha5) |
 | [kan_kan](https://www.openstreetmap.org/user/kan_kan) | [L1nny](https://www.openstreetmap.org/user/L1nny) |
 | [chao_wow](https://www.openstreetmap.org/user/chao_wow) | [jula_june](https://www.openstreetmap.org/user/jula_june) |
 | [VeeBee23](https://www.openstreetmap.org/user/VeeBee23) | [Tauntaun](https://www.openstreetmap.org/user/Tauntaun) |
