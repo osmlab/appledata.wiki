@@ -63,7 +63,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
 * Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
-* Indonesia Sharp Angle Roads: https://maproulette.org/challenge/7797
+* Indonesia Sharp Angle Roads: https://maproulette.org/challenge/7977
 * Indonesia Floating Roads: https://maproulette.org/challenge/7978
 * Indonesia Crossing Roads: https://maproulette.org/challenge/7979
 * Indonesia Sink Islands and Impossible Routing: https://maproulette.org/challenge/7980
@@ -80,7 +80,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
 * Malaysia Sink Islands and Impossible Routing: https://maproulette.org/challenge/4218
-* ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
@@ -123,7 +122,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uzbekistan Connectivity Check: https://maproulette.org/challenge/4235﻿
 * Vietnam Sink Islands and Impossible Routing: https://maproulette.org/challenge/7985
 * Vietnam Sharp Angle Roads: https://maproulette.org/challenge/7986﻿﻿﻿
-* Vietnam Crossing Roads: https://maproulette.org/challenge/7987﻿﻿
 * Vietnam Floating Roads: https://maproulette.org/challenge/7988
 
 **Completed challenges**
@@ -167,6 +165,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Jamaica Sink Islands and Impossible Routing: https://maproulette.org/challenge/4021
 * Kuwait Crossing Ways: https://maproulette.org/challenge/4107
 * Madagascar Sharp Angle Roads: https://maproulette.org/challenge/8058﻿
+* ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220
 * Malaysia Sharp Angle Roads: https://maproulette.org/challenge/4219	
 * Malaysia Crossing Roads: https://maproulette.org/challenge/4221﻿
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
@@ -204,6 +203,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uzbekistan Sharp Angle Roads: https://maproulette.org/challenge/4231
+* Vietnam Crossing Roads: https://maproulette.org/challenge/7987﻿﻿
+
 
 
 
