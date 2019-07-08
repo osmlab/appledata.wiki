@@ -23,7 +23,7 @@ Below is a list of the team members supporting the mapping projects.
 | [ballaris](https://www.openstreetmap.org/user/ballaris) | [puzzlefan](https://www.openstreetmap.org/user/puzzlefan) |
 | [Maddy66](https://www.openstreetmap.org/user/Maddy66) | [historicalYas](https://www.openstreetmap.org/user/historicalYas) |
 | [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) | [WingardiumMapiosa](https://www.openstreetmap.org/user/WingardiumMapiosa) |
-| [berms](https://www.openstreetmap.org/user/berms) | [ruggs](https://www.openstreetmap.org/user/ruggs) |
+| [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) | [ruggs](https://www.openstreetmap.org/user/ruggs) |
 | [mala16](https://www.openstreetmap.org/user/mala16) | [rocky_Rockz](https://www.openstreetmap.org/user/rocky_Rockz) |
 | [sushBee](https://www.openstreetmap.org/user/sushBee) | [raneba_22](https://www.openstreetmap.org/user/raneba_22) |
 | [Monhegan](https://www.openstreetmap.org/user/Monhegan)  | [kooky_toky](https://www.openstreetmap.org/user/kooky_toky) |
@@ -44,7 +44,6 @@ Below is a list of the team members supporting the mapping projects.
 | [VeeBee23](https://www.openstreetmap.org/user/VeeBee23) | [Tauntaun](https://www.openstreetmap.org/user/Tauntaun) |
 | [lucky_33](https://www.openstreetmap.org/user/lucky_33) | [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
 | [Itsalex](https://www.openstreetmap.org/user/Itsalex) | [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
-| [JDoesMaps](https://www.openstreetmap.org/user/JDoesMaps) | [Anacostan](https://www.openstreetmap.org/user/Anacostan) |
 | [season3](https://www.openstreetmap.org/user/season3) | [gottim_LA](https://www.openstreetmap.org/user/gottim_LA) |
 | [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) | [Neesa](https://www.openstreetmap.org/user/Neesa) |
 | [Palolo](https://www.openstreetmap.org/user/Palolo) | [KS_RS](https://www.openstreetmap.org/user/KS_RS) |
@@ -238,7 +237,7 @@ Below is a list of the team members supporting the mapping projects.
 [hayes9](https://www.openstreetmap.org/user/hayes9) | [Tri_Hugger](https://www.openstreetmap.org/user/Tri_Hugger) |
 [Sunislife10](https://www.openstreetmap.org/user/Sunislife10) | [NorrisLake](https://www.openstreetmap.org/user/NorrisLake) |
 [OudWest](https://www.openstreetmap.org/user/OudWest) | [CaveRock](https://www.openstreetmap.org/user/CaveRock) |
-
+[Anacostan](https://www.openstreetmap.org/user/Anacostan)
 
 
 
