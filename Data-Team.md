@@ -237,8 +237,19 @@ Below is a list of the team members supporting the mapping projects.
 [hayes9](https://www.openstreetmap.org/user/hayes9) | [Tri_Hugger](https://www.openstreetmap.org/user/Tri_Hugger) |
 [Sunislife10](https://www.openstreetmap.org/user/Sunislife10) | [NorrisLake](https://www.openstreetmap.org/user/NorrisLake) |
 [OudWest](https://www.openstreetmap.org/user/OudWest) | [CaveRock](https://www.openstreetmap.org/user/CaveRock) |
-[Anacostan](https://www.openstreetmap.org/user/Anacostan)
-
+[Anacostan](https://www.openstreetmap.org/user/Anacostan) | [Anoka4](https://www.openstreetmap.org/user/Anoka4) |
+[StackofPaper](https://www.openstreetmap.org/user/StackofPaper) | [HurricaneGator](https://www.openstreetmap.org/user/HurricaneGator) |
+[Kurodactyl](https://www.openstreetmap.org/user/Kurodactyl) | [TrueWeast](https://www.openstreetmap.org/user/TrueWeast) |
+[HenryFjord](https://www.openstreetmap.org/user/HenryFjord) | [Flatirons](https://www.openstreetmap.org/user/Flatirons) |
+[Matterhorn25](https://www.openstreetmap.org/user/Matterhorn25) | [BlueMountains](https://www.openstreetmap.org/user/BlueMountains) |
+[CanalStMartin](https://www.openstreetmap.org/user/CanalStMartin) | [PlayaEncuentro](https://www.openstreetmap.org/user/PlayaEncuentro) |
+[LakeVouliagmeni](https://www.openstreetmap.org/user/LakeVouliagmeni) | [CannonBeach](https://www.openstreetmap.org/user/CannonBeach) |
+[ErzsebetTer](https://www.openstreetmap.org/user/ErzsebetTer) | [Hardangervidda](https://www.openstreetmap.org/user/Hardangervidda) | 
+[Laugavegur35](https://www.openstreetmap.org/user/Laugavegur35) | [MountKatahdin](https://www.openstreetmap.org/user/MountKatahdin) |
+[LittleSi](https://www.openstreetmap.org/user/LittleSi) | [Pellissippi](https://www.openstreetmap.org/user/Pellissippi) | 
+[HoosierPrairie](https://www.openstreetmap.org/user/HoosierPrairie) | [SummitLake](https://www.openstreetmap.org/user/SummitLake) |
+[Vesturbaer](https://www.openstreetmap.org/user/Vesturbaer) | [CanalBelt](https://www.openstreetmap.org/user/CanalBelt) | 
+[TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [Lackawaxen](https://www.openstreetmap.org/user/Lackawaxen) |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
