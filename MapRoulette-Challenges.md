@@ -16,6 +16,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Floating Ways: https://maproulette.org/challenge/4118﻿	
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
+* Argentina Coastline Check: https://maproulette.org/challenge/8252
 * Aruba Sink Islands and Impossible Routing: https://maproulette.org/challenge/4015
 * Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
@@ -29,8 +30,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil road links: https://maproulette.org/mr3/challenge/3667
 * Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
 * Brazil sharp road angles: https://maproulette.org/challenge/3948
+* Brazil Coastline Check: https://maproulette.org/challenge/8267
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
+* Chile Coastline Check: https://maproulette.org/challenge/8259
+* Colombia Coastline Check: https://maproulette.org/challenge/8251
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
 * Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
@@ -41,7 +45,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Denmark Crossing Ways: https://maproulette.org/challenge/4091
 * Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088	
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
+* Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
+* French Guiana Coastline Check: https://maproulette.org/challenge/8262	
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
@@ -55,6 +61,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Greece Sharp Road Angles: https://maproulette.org/challenge/4190﻿
 * Greece Crossing Ways: https://maproulette.org/challenge/4191﻿
 * Greece Floating and Disconnected Roads: https://maproulette.org/challenge/4192﻿
+* Guyana Coastline Check: https://maproulette.org/challenge/8264
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
 * Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023	
 * Hong Kong crossing ways: https://maproulette.org/challenge/3906
@@ -92,6 +99,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
+* Suriname Coastline Check: https://maproulette.org/challenge/8266
 * Taiwan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4211﻿
 * Taiwan Sharp Angle Roads: https://maproulette.org/challenge/4212﻿
 * Taiwan Floating Ways: https://maproulette.org/challenge/4213
@@ -116,10 +124,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uruguay Floating Ways: https://maproulette.org/challenge/4103﻿
 * Uruguay Crossing Ways: https://maproulette.org/challenge/4104﻿
 * Uruguay Connectivity Check: https://maproulette.org/challenge/4106
+* Uruguay Coastline Check: https://maproulette.org/challenge/8261
 * Uzbekistan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4232
 * Uzbekistan Floating Roads: https://maproulette.org/challenge/4233﻿
 * Uzbekistan Crossing Roads: https://maproulette.org/challenge/4234﻿
 * Uzbekistan Connectivity Check: https://maproulette.org/challenge/4235﻿
+* Venezuela Coastline Check: https://maproulette.org/challenge/8265
 * Vietnam Sink Islands and Impossible Routing: https://maproulette.org/challenge/7985
 * Vietnam Sharp Angle Roads: https://maproulette.org/challenge/7986﻿﻿﻿
 * Vietnam Floating Roads: https://maproulette.org/challenge/7988
