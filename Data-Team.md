@@ -39,14 +39,12 @@ Below is a list of the team members supporting the mapping projects.
 | [k_honey](https://www.openstreetmap.org/user/k_honey) | [sportyAT](https://www.openstreetmap.org/user/sportyAT) |
 | [gsspaints](https://www.openstreetmap.org/user/gsspaints) | [geodesserts](https://www.openstreetmap.org/user/geodesserts) |
 | [chan_man](https://www.openstreetmap.org/user/chan_man) | [ola_hola](https://www.openstreetmap.org/user/ola_hola) |
-| [kan_kan](https://www.openstreetmap.org/user/kan_kan) | [L1nny](https://www.openstreetmap.org/user/L1nny) |
 | [chao_wow](https://www.openstreetmap.org/user/chao_wow) | [jula_june](https://www.openstreetmap.org/user/jula_june) |
 | [VeeBee23](https://www.openstreetmap.org/user/VeeBee23) | [Tauntaun](https://www.openstreetmap.org/user/Tauntaun) |
-| [lucky_33](https://www.openstreetmap.org/user/lucky_33) | [marvelfan](https://www.openstreetmap.org/user/marvelfan) |
+| [lucky_33](https://www.openstreetmap.org/user/lucky_33) | [kan_kan](https://www.openstreetmap.org/user/kan_kan) |
 | [Itsalex](https://www.openstreetmap.org/user/Itsalex) | [sky_hi](https://www.openstreetmap.org/user/sky_hi) |
 | [season3](https://www.openstreetmap.org/user/season3) | [gottim_LA](https://www.openstreetmap.org/user/gottim_LA) |
 | [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) | [Neesa](https://www.openstreetmap.org/user/Neesa) |
-| [Palolo](https://www.openstreetmap.org/user/Palolo) | [KS_RS](https://www.openstreetmap.org/user/KS_RS) |
 | [Musicpen](https://www.openstreetmap.org/user/Musicpen) | [Superria](https://www.openstreetmap.org/user/Superria) |
 | [eg_ggts](https://www.openstreetmap.org/user/eg_ggts) | [SpaceTracer](https://www.openstreetmap.org/user/SpaceTracer) |
 | [MargoKat](https://www.openstreetmap.org/user/MargoKat) | [hypermee](https://www.openstreetmap.org/user/hypermee) |
@@ -236,7 +234,7 @@ Below is a list of the team members supporting the mapping projects.
 [Afnui12](https://www.openstreetmap.org/user/Afnui12) | [Epheo](https://www.openstreetmap.org/user/Epheo) |
 [hayes9](https://www.openstreetmap.org/user/hayes9) | [Tri_Hugger](https://www.openstreetmap.org/user/Tri_Hugger) |
 [Sunislife10](https://www.openstreetmap.org/user/Sunislife10) | [NorrisLake](https://www.openstreetmap.org/user/NorrisLake) |
-[OudWest](https://www.openstreetmap.org/user/OudWest) | [CaveRock](https://www.openstreetmap.org/user/CaveRock) |
+[Lackawaxen](https://www.openstreetmap.org/user/Lackawaxen) | [CaveRock](https://www.openstreetmap.org/user/CaveRock) |
 [Anacostan](https://www.openstreetmap.org/user/Anacostan) | [Anoka4](https://www.openstreetmap.org/user/Anoka4) |
 [StackofPaper](https://www.openstreetmap.org/user/StackofPaper) | [HurricaneGator](https://www.openstreetmap.org/user/HurricaneGator) |
 [Kurodactyl](https://www.openstreetmap.org/user/Kurodactyl) | [TrueWeast](https://www.openstreetmap.org/user/TrueWeast) |
@@ -249,7 +247,7 @@ Below is a list of the team members supporting the mapping projects.
 [LittleSi](https://www.openstreetmap.org/user/LittleSi) | [Pellissippi](https://www.openstreetmap.org/user/Pellissippi) | 
 [HoosierPrairie](https://www.openstreetmap.org/user/HoosierPrairie) | [SummitLake](https://www.openstreetmap.org/user/SummitLake) |
 [Vesturbaer](https://www.openstreetmap.org/user/Vesturbaer) | [CanalBelt](https://www.openstreetmap.org/user/CanalBelt) | 
-[TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [Lackawaxen](https://www.openstreetmap.org/user/Lackawaxen) |
+[TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [Palolo](https://www.openstreetmap.org/user/Palolo) |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
