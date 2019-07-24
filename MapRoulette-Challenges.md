@@ -10,7 +10,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
-* Angola Connectivity Check: https://maproulette.org/challenge/4115﻿
 * Angola Impossible Routing and Sink Islands: https://maproulette.org/challenge/4116﻿
 * Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿	
 * Angola Floating Ways: https://maproulette.org/challenge/4118﻿	
@@ -101,7 +100,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
 * Suriname Coastline Check: https://maproulette.org/challenge/8266
 * Taiwan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4211﻿
-* Taiwan Sharp Angle Roads: https://maproulette.org/challenge/4212﻿
 * Taiwan Floating Ways: https://maproulette.org/challenge/4213
 * Taiwan Crossing Ways: https://maproulette.org/challenge/4214
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
@@ -137,6 +135,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 **Completed challenges**
 
 * Algeria Sharp Road Angles: https://maproulette.org/challenge/4095﻿
+* Angola Connectivity Check: https://maproulette.org/challenge/4115﻿
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
@@ -203,6 +202,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka sharp road angles: https://maproulette.org/mr3/challenge/3746
 * Sri Lanka road links: https://maproulette.org/mr3/challenge/3747
+* Taiwan Sharp Angle Roads: https://maproulette.org/challenge/4212﻿
 * Tanzania sharp road angles: https://maproulette.org/challenge/3805
 * Togo Sharp Angle Roads: https://maproulette.org/challenge/8051
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
