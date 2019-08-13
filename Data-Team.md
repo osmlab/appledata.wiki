@@ -263,6 +263,10 @@ Below is a list of the team members supporting the mapping projects.
 [Tunkhannock](https://www.openstreetmap.org/user/Tunkhannock) | [Trestles](https://www.openstreetmap.org/user/Trestles) |
 [Coolbaugh](https://www.openstreetmap.org/user/Coolbaugh) | [WabashReef](https://www.openstreetmap.org/user/WabashReef) |
 [VerdonGorge](https://www.openstreetmap.org/user/VerdonGorge) | [TwoOceans](https://www.openstreetmap.org/user/TwoOceans) |
+[Afnui12](https://www.openstreetmap.org/user/Afnui12) | [Epheo](https://www.openstreetmap.org/user/Epheo) |
+[hayes9](https://www.openstreetmap.org/user/hayes9) | [Tri_Hugger](https://www.openstreetmap.org/user/Tri_Hugger) |
+[Sunislife10](https://www.openstreetmap.org/user/Sunislife10) |  |
+
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
