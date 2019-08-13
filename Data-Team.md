@@ -248,7 +248,21 @@ Below is a list of the team members supporting the mapping projects.
 [HoosierPrairie](https://www.openstreetmap.org/user/HoosierPrairie) | [SummitLake](https://www.openstreetmap.org/user/SummitLake) |
 [Vesturbaer](https://www.openstreetmap.org/user/Vesturbaer) | [CanalBelt](https://www.openstreetmap.org/user/CanalBelt) | 
 [TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [Palolo](https://www.openstreetmap.org/user/Palolo) |
-
+[Juneautown](https://www.openstreetmap.org/user/Juneautown) | [Embajadores](https://www.openstreetmap.org/user/Embajadores) |
+[EuljiRo](https://www.openstreetmap.org/user/EuljiRo) | [Prawirotaman](https://www.openstreetmap.org/user/Prawirotaman) |
+[DamansaraHeights](https://www.openstreetmap.org/user/DamansaraHeights) | [Podil](https://www.openstreetmap.org/user/Podil) |
+[GaziBaba](https://www.openstreetmap.org/user/GaziBaba) | [KiselaVoda](https://www.openstreetmap.org/user/KiselaVoda) |
+[Skendeija](https://www.openstreetmap.org/user/Skendeija) | [Lipscani](https://www.openstreetmap.org/user/Lipscani) |
+[Norrebro](https://www.openstreetmap.org/user/Norrebro) | [BayRidge](https://www.openstreetmap.org/user/BayRidge) |
+[ZoarValley](https://www.openstreetmap.org/user/ZoarValley) | [Aletschhorn](https://www.openstreetmap.org/user/Aletschhorn) |
+[ZugIsland](https://www.openstreetmap.org/user/ZugIsland) | [Yosemitey](https://www.openstreetmap.org/user/Yosemitey) |
+[MonteGeneroso](https://www.openstreetmap.org/user/MonteGeneroso) | [TigerMountain](https://www.openstreetmap.org/user/TigerMountain) |
+[WizardIsland](https://www.openstreetmap.org/user/WizardIsland) | [Vindhallow](https://www.openstreetmap.org/user/Vindhallow) |
+[Kaferberg](https://www.openstreetmap.org/user/Kaferberg) | [VaikeEmajogi](https://www.openstreetmap.org/user/VaikeEmajogi) |
+[TuscanHills](https://www.openstreetmap.org/user/TuscanHills) | [VashonVashoff](https://www.openstreetmap.org/user/VashonVashoff) |
+[Tunkhannock](https://www.openstreetmap.org/user/Tunkhannock) | [Trestles](https://www.openstreetmap.org/user/Trestles) |
+[Coolbaugh](https://www.openstreetmap.org/user/Coolbaugh) | [WabashReef](https://www.openstreetmap.org/user/WabashReef) |
+[VerdonGorge](https://www.openstreetmap.org/user/VerdonGorge) | [TwoOceans](https://www.openstreetmap.org/user/TwoOceans) |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
