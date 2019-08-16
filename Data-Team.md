@@ -268,7 +268,7 @@ Below is a list of the team members supporting the mapping projects.
 [Sunislife10](https://www.openstreetmap.org/user/Sunislife10) | [SergiNavas16](https://www.openstreetmap.org/user/SergiNavas16) |
 [EarlEBird](https://www.openstreetmap.org/user/EarlEBird) | [Tzene19](https://www.openstreetmap.org/user/Tzene19) |
 [mapatite](https://www.openstreetmap.org/user/mapatite) | [MaddMapper](https://www.openstreetmap.org/user/MaddMapper) |
-[Chois545](https://www.openstreetmap.org/user/Chois545) | [GISJae16К](https://www.openstreetmap.org/user/GISJae16К) |
+[Chois545](https://www.openstreetmap.org/user/Chois545) | [GISJae16](https://www.openstreetmap.org/user/GISJae16) |
 [Mappuccino](https://www.openstreetmap.org/user/Mappuccino) |  |
 
 
