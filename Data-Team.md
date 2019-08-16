@@ -265,7 +265,11 @@ Below is a list of the team members supporting the mapping projects.
 [VerdonGorge](https://www.openstreetmap.org/user/VerdonGorge) | [TwoOceans](https://www.openstreetmap.org/user/TwoOceans) |
 [Afnui12](https://www.openstreetmap.org/user/Afnui12) | [Epheo](https://www.openstreetmap.org/user/Epheo) |
 [hayes9](https://www.openstreetmap.org/user/hayes9) | [Tri_Hugger](https://www.openstreetmap.org/user/Tri_Hugger) |
-[Sunislife10](https://www.openstreetmap.org/user/Sunislife10) |  |
+[Sunislife10](https://www.openstreetmap.org/user/Sunislife10) | [SergiNavas16](https://www.openstreetmap.org/user/SergiNavas16) |
+[EarlEBird](https://www.openstreetmap.org/user/EarlEBird) | [Tzene19](https://www.openstreetmap.org/user/Tzene19) |
+[mapatite](https://www.openstreetmap.org/user/mapatite) | [MaddMapper](https://www.openstreetmap.org/user/MaddMapper) |
+[Chois545](https://www.openstreetmap.org/user/Chois545) | [GISJae16К](https://www.openstreetmap.org/user/GISJae16К) |
+[Mappuccino](https://www.openstreetmap.org/user/Mappuccino) |  |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
