@@ -48,8 +48,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Musicpen](https://www.openstreetmap.org/user/Musicpen) | [Superria](https://www.openstreetmap.org/user/Superria) |
 | [eg_ggts](https://www.openstreetmap.org/user/eg_ggts) | [SpaceTracer](https://www.openstreetmap.org/user/SpaceTracer) |
 | [MargoKat](https://www.openstreetmap.org/user/MargoKat) | [hypermee](https://www.openstreetmap.org/user/hypermee) |
-| [maps_guy](https://www.openstreetmap.org/user/maps_guy) | [Atlasphere](https://www.openstreetmap.org/user/Atlasphere) |
-| [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
+| [maps_guy](https://www.openstreetmap.org/user/maps_guy) | [GeoidDude](https://www.openstreetmap.org/user/GeoidDude) | [tangomapper](https://www.openstreetmap.org/user/tangomapper) |
 | [dhoniFan](https://www.openstreetmap.org/user/dhoniFan) | [Araucaria_araucana](https://www.openstreetmap.org/user/Araucaria_araucana) |
 | [movie_fan_sal](https://www.openstreetmap.org/user/movie_fan_sal) | [JPDrives](https://www.openstreetmap.org/user/JPDrives) |
 | [catymaty](https://www.openstreetmap.org/user/catymaty) | [DantheMovieMan](https://www.openstreetmap.org/user/DantheMovieMan) |
