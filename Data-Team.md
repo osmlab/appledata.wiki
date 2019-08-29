@@ -33,7 +33,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) | [trekB001](https://www.openstreetmap.org/user/trekB001) |
 | [venni](https://www.openstreetmap.org/user/venni) | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
-| [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
 | [moviebuffAS](https://www.openstreetmap.org/user/moviebuffAS) | [gmeg_sings](https://www.openstreetmap.org/user/gmeg_sings) |
 | [shinnyS](https://www.openstreetmap.org/user/shinnyS) | [crazy_mathi](https://www.openstreetmap.org/user/crazy_mathi) |
 | [k_honey](https://www.openstreetmap.org/user/k_honey) | [sportyAT](https://www.openstreetmap.org/user/sportyAT) |
@@ -268,7 +267,7 @@ Below is a list of the team members supporting the mapping projects.
 [EarlEBird](https://www.openstreetmap.org/user/EarlEBird) | [Tzene19](https://www.openstreetmap.org/user/Tzene19) |
 [mapatite](https://www.openstreetmap.org/user/mapatite) | [MaddMapper](https://www.openstreetmap.org/user/MaddMapper) |
 [Chois545](https://www.openstreetmap.org/user/Chois545) | [GISJae16](https://www.openstreetmap.org/user/GISJae16) |
-[Mappuccino](https://www.openstreetmap.org/user/Mappuccino) |  |
+[Mappuccino](https://www.openstreetmap.org/user/Mappuccino) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
