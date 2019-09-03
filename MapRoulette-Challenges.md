@@ -22,11 +22,17 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
+* Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
+* Brazil Sharp road angles: https://maproulette.org/browse/challenges/8652 
+* Brazil Invalid turn restrictions: https://maproulette.org/browse/challenges/8660 
+* Brazil Disconnected or floating roads: https://maproulette.org/browse/challenges/8649 
+* Brazil Crossing roads: https://maproulette.org/browse/challenges/8659 
+* Brazil Connectivity check: https://maproulette.org/browse/challenges/8657 
+* Brazil Road link check: https://maproulette.org/browse/challenges/8654 
+* Brazil Malformed roundabouts: https://maproulette.org/browse/challenges/8650 
 * Brazil unmapped cities: https://maproulette.org/challenge/3867
 * Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
-* Brazil road links: https://maproulette.org/mr3/challenge/3667
 * Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
-* Brazil sharp road angles: https://maproulette.org/challenge/3948
 * Brazil Coastline Check: https://maproulette.org/challenge/8267
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
@@ -145,6 +151,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia road links: https://maproulette.org/mr3/challenge/3675
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
 * Brazil Sharp Angles: https://maproulette.org/mr3/challenge/3666
+* Brazil road links: https://maproulette.org/mr3/challenge/3667
+* Brazil sharp road angles 2: https://maproulette.org/challenge/3948
 * British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
