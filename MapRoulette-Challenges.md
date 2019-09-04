@@ -6,6 +6,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 **Active challenges**
 
+* Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
+* Albania Impossible routing: https://maproulette.org/browse/challenges/8630
+* Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
+* Albania Roads that cross but aren’t connected: https://maproulette.org/browse/challenges/8633
+* Albania Roads that are close to others but aren’t connected: https://maproulette.org/browse/challenges/8635
+* Albania Malformed roundabouts: https://maproulette.org/browse/challenges/8631
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
@@ -22,6 +28,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
+* Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
+* Bosnia and Herzegovina Road connectivity check: https://maproulette.org/browse/challenges/8662
+* Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
+* Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
+* Bosnia and Herzegovina Invalid turn restrictions: https://maproulette.org/browse/challenges/8673
+* Bosnia and Herzegovina Invalid lane numbers: https://maproulette.org/browse/challenges/8674
+* Bosnia and Herzegovina Highway links: https://maproulette.org/browse/challenges/8667
+* Bosnia and Herzegovina Malformed roundabouts: https://maproulette.org/browse/challenges/8670
 * Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
 * Brazil Sharp road angles: https://maproulette.org/browse/challenges/8652 
 * Brazil Invalid turn restrictions: https://maproulette.org/browse/challenges/8660 
@@ -79,6 +93,19 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Indonesia Sink Islands and Impossible Routing: https://maproulette.org/challenge/7980
 * Iran Floating Ways: https://maproulette.org/challenge/4057
 * Iran Crossing Ways: https://maproulette.org/challenge/4058	
+* Kenya impossible routing: https://maproulette.org/browse/challenges/8734
+* Kenya floating and disconnected roads: https://maproulette.org/browse/challenges/8735
+* Kenya sharp road angles: https://maproulette.org/browse/challenges/8737
+* Kenya crossing roads: https://maproulette.org/browse/challenges/8740
+* Kenya connectivity check: https://maproulette.org/browse/challenges/8741
+* Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
+* Kosovo impossible routing: https://maproulette.org/browse/challenges/8937
+* Kosovo floating and disconnected roads: https://maproulette.org/browse/challenges/8933
+* Kosovo sharp road angles: https://maproulette.org/browse/challenges/8737
+* Kosovo crossing roads: https://maproulette.org/browse/challenges/8934
+* Kosovo connectivity check: https://maproulette.org/browse/challenges/8932
+* Kosovo invalid turn restrictions: https://maproulette.org/browse/challenges/8930
+* Kosovo malformed roundabouts: https://maproulette.org/browse/challenges/8931
 * Kuwait Impossible Routing and Sink Islands: https://maproulette.org/challenge/4108﻿
 * Kuwait Connectivity Check: https://maproulette.org/challenge/4109
 * Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
@@ -90,10 +117,24 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
 * Malaysia Sink Islands and Impossible Routing: https://maproulette.org/challenge/4218
+* Mexico Crossing roads: https://maproulette.org/browse/challenges/8565
+* Mexico Impossible routing: https://maproulette.org/browse/challenges/8568
+* Mexico Sharp angles: https://maproulette.org/browse/challenges/8570
+* Mexico Road connectivity check: https://maproulette.org/browse/challenges/8566
+* Mexico Floating and disconnected roads:  https://maproulette.org/browse/challenges/8567
+* Mexico Invalid turn restrictions: https://maproulette.org/browse/challenges/8576
+* Mexico Malformed roundabouts: https://maproulette.org/browse/challenges/8572
+* Mexico Road link check: https://maproulette.org/browse/challenges/8573
+* Mexico Invalid lanes: https://maproulette.org/browse/challenges/8575
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
+* North Macedonia impossible routing: https://maproulette.org/browse/challenges/8765
+* North Macedonia sharp road angles: https://maproulette.org/browse/challenges/8762
+* North Macedonia crossing roads: https://maproulette.org/browse/challenges/8768
+* North Macedonia connectivity check: https://maproulette.org/browse/challenges/8769
+* North Macedonia invalid turn restrictions: https://maproulette.org/browse/challenges/8764
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
 * Singapore sink islands: https://maproulette.org/challenge/3912
 * Singapore connectivity check: https://maproulette.org/challenge/3911
