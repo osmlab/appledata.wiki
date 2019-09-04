@@ -9,8 +9,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
 * Albania Impossible routing: https://maproulette.org/browse/challenges/8630
 * Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
-* Albania Roads that cross but aren’t connected: https://maproulette.org/browse/challenges/8633
-* Albania Roads that are close to others but aren’t connected: https://maproulette.org/browse/challenges/8635
+* Albania crossing roads: https://maproulette.org/browse/challenges/8633
+* Albania Road connectivity: https://maproulette.org/browse/challenges/8635
 * Albania Malformed roundabouts: https://maproulette.org/browse/challenges/8631
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
