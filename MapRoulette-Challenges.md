@@ -125,7 +125,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Madagascar Crossing Roads: https://maproulette.org/challenge/8060﻿
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
-* Malaysia Sink Islands and Impossible Routing: https://maproulette.org/challenge/4218
+* Malaysia Crossing roads: https://maproulette.org/browse/challenges/8558
+* Malaysia Impossible routing areas: https://maproulette.org/browse/challenges/8560
+* Malaysia Floating & disconnected ways: https://maproulette.org/browse/challenges/8553
+* Malaysia Road connectivity check: https://maproulette.org/browse/challenges/8555
+* Malaysia Invalid turn restrictions: https://maproulette.org/browse/challenges/8564
+* Malaysia Roundabout check: https://maproulette.org/browse/challenges/8556
+* Malaysia Sharp road angles: https://maproulette.org/browse/challenges/8557
+* Malaysia Road link check: https://maproulette.org/browse/challenges/8554
 * Mexico Crossing roads: https://maproulette.org/browse/challenges/8565
 * Mexico Impossible routing: https://maproulette.org/browse/challenges/8568
 * Mexico Sharp angles: https://maproulette.org/browse/challenges/8570
@@ -235,6 +242,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220
 * Malaysia Sharp Angle Roads: https://maproulette.org/challenge/4219	
 * Malaysia Crossing Roads: https://maproulette.org/challenge/4221﻿
+* Malaysia Sink Islands and Impossible Routing: https://maproulette.org/challenge/4218
 * Mexico road links: https://maproulette.org/mr3/browse/challenges/3632
 * Mexico sharp road angles: https://maproulette.org/mr3/browse/challenges/3630
 * Moldova Building-road intersection: https://maproulette.org/challenge/3806
