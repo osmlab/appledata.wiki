@@ -155,8 +155,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore sink islands: https://maproulette.org/challenge/3912
 * Singapore connectivity check: https://maproulette.org/challenge/3911
 * Singapore building-road intersections: https://maproulette.org/challenge/3910
-* South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
-* South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
+* South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
+* South Africa Routing problems: https://maproulette.org/browse/challenges/8855
+* South Africa Floating and disconnected roads: https://maproulette.org/browse/challenges/8852
+* South Africa Road connectivity check: https://maproulette.org/browse/challenges/8861
+* South Africa Invalid lanes: https://maproulette.org/browse/challenges/8860
+* South Africa Invalid turn restriction: https://maproulette.org/browse/challenges/8862
+* South Africa Malformed roundabouts: https://maproulette.org/browse/challenges/8859
+* South Africa Road links: https://maproulette.org/browse/challenges/8853
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
 * Suriname Coastline Check: https://maproulette.org/challenge/8266
@@ -262,6 +268,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * South Africa Sharp Road Angles: https://maproulette.org/challenge/4187﻿
+* South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
+* South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
