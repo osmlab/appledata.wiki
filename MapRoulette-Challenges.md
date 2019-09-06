@@ -180,6 +180,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
+* Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
+* Uganda Routing problems: https://maproulette.org/browse/challenges/8892
+* Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
+* Uganda Road connectivity check: https://maproulette.org/browse/challenges/8897
+* Uganda Invalid lanes: https://maproulette.org/browse/challenges/8896
+* Uganda Invalid turn restriction: https://maproulette.org/browse/challenges/8901
+* Uganda Malformed roundabouts: https://maproulette.org/browse/challenges/8899
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
 * Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
 * Ukraine Sink Islands: https://maproulette.org/challenge/3986	
