@@ -16,9 +16,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
-* Angola Impossible Routing and Sink Islands: https://maproulette.org/challenge/4116﻿
-* Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿	
-* Angola Floating Ways: https://maproulette.org/challenge/4118﻿	
+* Angola Routing problems: https://maproulette.org/browse/challenges/8399
+* Angola Floating and disconnected roads: https://maproulette.org/browse/challenges/8398
+* Angola Road connectivity check: https://maproulette.org/browse/challenges/8402
+* Angola Invalid turn restriction: https://maproulette.org/browse/challenges/8397
+* Angola Malformed roundabouts: https://maproulette.org/browse/challenges/8401
+* Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Argentina Coastline Check: https://maproulette.org/challenge/8252
@@ -63,6 +66,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088	
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
+* Egypt Impossible routing: https://maproulette.org/browse/challenges/8686
+* Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
+* Egypt Connectivity problems: https://maproulette.org/browse/challenges/8692
+* Egypt Malformed roundabouts: https://maproulette.org/browse/challenges/8690
+* Egypt Turn restriction problems: https://maproulette.org/browse/challenges/8693
+* Egypt Road links: https://maproulette.org/browse/challenges/8687
+* Egypt Crossing roads: https://maproulette.org/browse/challenges/8694
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
@@ -152,6 +162,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * North Macedonia connectivity check: https://maproulette.org/browse/challenges/8769
 * North Macedonia invalid turn restrictions: https://maproulette.org/browse/challenges/8764
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
+* Rwanda Crossing roads: https://maproulette.org/browse/challenges/8850
+* Rwanda Routing problems: https://maproulette.org/browse/challenges/8847
+* Rwanda Floating and disconnected roads: https://maproulette.org/browse/challenges/8843
+* Rwanda Road connectivity check: https://maproulette.org/browse/challenges/8848
+* Rwanda Invalid turn restriction: https://maproulette.org/browse/challenges/8845
 * Singapore sink islands: https://maproulette.org/challenge/3912
 * Singapore connectivity check: https://maproulette.org/challenge/3911
 * Singapore building-road intersections: https://maproulette.org/challenge/3910
@@ -178,6 +193,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Togo Floating Roads: https://maproulette.org/challenge/8050﻿
 * Togo Sink Islands and Impossible Routing: https://maproulette.org/challenge/8048
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
+* Tunisia Impossible routing: https://maproulette.org/browse/challenges/8880
+* Tunisia Connectivity problems: https://maproulette.org/browse/challenges/8887
+* Tunisia Malformed roundabouts: https://maproulette.org/browse/challenges/8889
+* Tunisia Turn restriction problems: https://maproulette.org/browse/challenges/8884
+* Tunisia Road links: https://maproulette.org/browse/challenges/8881
+* Tunisia Crossing roads: https://maproulette.org/browse/challenges/8888
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
@@ -210,6 +231,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 * Algeria Sharp Road Angles: https://maproulette.org/challenge/4095﻿
 * Angola Connectivity Check: https://maproulette.org/challenge/4115﻿
+* Angola Impossible Routing and Sink Islands: https://maproulette.org/challenge/4116﻿
+* Angola Floating Ways: https://maproulette.org/challenge/4118﻿	
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
