@@ -162,6 +162,19 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * North Macedonia connectivity check: https://maproulette.org/browse/challenges/8769
 * North Macedonia invalid turn restrictions: https://maproulette.org/browse/challenges/8764
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
+* Philippines Crossing roads: https://maproulette.org/browse/challenges/8807
+* Philippines Routing problems: https://maproulette.org/browse/challenges/8804
+* Philippines Floating and disconnected roads: https://maproulette.org/browse/challenges/8810
+* Philippines Sharp angles: https://maproulette.org/browse/challenges/8808
+* Philippines Road connectivity check: https://maproulette.org/browse/challenges/8806
+* Philippines Invalid lanes: https://maproulette.org/browse/challenges/8814
+* Philippines Invalid turn restriction: https://maproulette.org/browse/challenges/8815
+* Philippines Malformed roundabouts: https://maproulette.org/browse/challenges/8809
+* Philippines Road links: https://maproulette.org/browse/challenges/8813
+* Romania Routing problems: https://maproulette.org/browse/challenges/8829
+* Romania Invalid lanes: https://maproulette.org/browse/challenges/8836
+* Romania Invalid turn restriction: https://maproulette.org/browse/challenges/8838
+* Romania Malformed roundabouts: https://maproulette.org/browse/challenges/8837
 * Rwanda Crossing roads: https://maproulette.org/browse/challenges/8850
 * Rwanda Routing problems: https://maproulette.org/browse/challenges/8847
 * Rwanda Floating and disconnected roads: https://maproulette.org/browse/challenges/8843
@@ -295,6 +308,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Peru road links: https://maproulette.org/mr3/challenge/3555/
 * Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
+* Romania Crossing roads: https://maproulette.org/browse/challenges/8831
+* Romania Floating and disconnected roads: https://maproulette.org/browse/challenges/8840
+* Romania Sharp angles: https://maproulette.org/browse/challenges/8834
+* Romania Road connectivity check: https://maproulette.org/browse/challenges/8832
+* Romania Road links: https://maproulette.org/browse/challenges/8835
 * Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * South Africa Sharp Road Angles: https://maproulette.org/challenge/4187﻿
