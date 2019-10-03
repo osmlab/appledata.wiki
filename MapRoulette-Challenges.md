@@ -19,7 +19,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Argentina Coastline Check: https://maproulette.org/challenge/8252
-* Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
@@ -251,6 +250,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
 * Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
 * Aruba Sink Islands and Impossible Routing: https://maproulette.org/challenge/4015
+* Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 * Belize Sink Islands and Impossible Routing: https://maproulette.org/challenge/4017
 * Bermuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/4080
