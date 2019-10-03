@@ -11,7 +11,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
 * Albania crossing roads: https://maproulette.org/browse/challenges/8633
 * Albania Road connectivity: https://maproulette.org/browse/challenges/8635
-* Albania Malformed roundabouts: https://maproulette.org/browse/challenges/8631
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
@@ -242,6 +241,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 **Completed challenges**
 
+* Albania Malformed roundabouts: https://maproulette.org/browse/challenges/8631
 * Algeria Sharp Road Angles: https://maproulette.org/challenge/4095﻿
 * Angola Connectivity Check: https://maproulette.org/challenge/4115﻿
 * Angola Impossible Routing and Sink Islands: https://maproulette.org/challenge/4116﻿
