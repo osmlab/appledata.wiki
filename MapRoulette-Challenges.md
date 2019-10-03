@@ -16,7 +16,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
-* Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Argentina Coastline Check: https://maproulette.org/challenge/8252
@@ -246,6 +245,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Floating and disconnected roads: https://maproulette.org/browse/challenges/8398
 * Angola Malformed roundabouts: https://maproulette.org/browse/challenges/8401
 * Angola Road connectivity check: https://maproulette.org/browse/challenges/8402
+* Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
