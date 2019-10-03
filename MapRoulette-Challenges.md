@@ -23,15 +23,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
-* Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
 * Bosnia and Herzegovina Road connectivity check: https://maproulette.org/browse/challenges/8662
 * Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
 * Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
-* Bosnia and Herzegovina Invalid turn restrictions: https://maproulette.org/browse/challenges/8673
-* Bosnia and Herzegovina Invalid lane numbers: https://maproulette.org/browse/challenges/8674
-* Bosnia and Herzegovina Highway links: https://maproulette.org/browse/challenges/8667
-* Bosnia and Herzegovina Malformed roundabouts: https://maproulette.org/browse/challenges/8670
 * Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
 * Brazil Sharp road angles: https://maproulette.org/browse/challenges/8652 
 * Brazil Invalid turn restrictions: https://maproulette.org/browse/challenges/8660 
@@ -255,7 +250,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belize Sink Islands and Impossible Routing: https://maproulette.org/challenge/4017
 * Bermuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/4080
 * Bolivia road links: https://maproulette.org/mr3/challenge/3675
+* Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
+* Bosnia and Herzegovina Invalid turn restrictions: https://maproulette.org/browse/challenges/8673
+* Bosnia and Herzegovina Invalid lane numbers: https://maproulette.org/browse/challenges/8674
+* Bosnia and Herzegovina Highway links: https://maproulette.org/browse/challenges/8667
+* Bosnia and Herzegovina Malformed roundabouts: https://maproulette.org/browse/challenges/8670
 * Brazil Sharp Angles: https://maproulette.org/mr3/challenge/3666
 * Brazil road links: https://maproulette.org/mr3/challenge/3667
 * Brazil sharp road angles 2: https://maproulette.org/challenge/3948
