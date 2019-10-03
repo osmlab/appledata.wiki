@@ -46,7 +46,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
 * Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
-* Cyprus Crossing Ways: https://maproulette.org/challenge/4134	
 * Cyprus Connectivity Check: https://maproulette.org/challenge/4145	
 * Denmark Connectivity Check: https://maproulette.org/challenge/4089	
 * Denmark Floating Edge Check: https://maproulette.org/challenge/4090	
@@ -267,6 +266,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
 * Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
 * Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
+* Cyprus Crossing Ways: https://maproulette.org/challenge/4134	
 * Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
