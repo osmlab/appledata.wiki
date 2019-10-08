@@ -17,8 +17,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
+* Anguilla Impossible Routing: https://maproulette.org/challenge/9210
+* Antigua & Barbuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/9220
+* Antigua & Barbuda Road Connectivity: https://maproulette.org/challenge/9221
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Argentina Coastline Check: https://maproulette.org/challenge/8252
+* Aruba Sharp Road Angles: https://maproulette.org/challenge/9207
+* Aruba Connectivity Check: https://maproulette.org/challenge/9208
+* Aruba Impossible Routing: https://maproulette.org/challenge/9209
+* Aruba Invalid Turn Restrictions: https://maproulette.org/challenge/9206
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
