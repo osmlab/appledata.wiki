@@ -77,12 +77,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Greece Floating and Disconnected Roads: https://maproulette.org/challenge/4192﻿
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
-* Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023	
-* Hong Kong crossing ways: https://maproulette.org/challenge/3906
+* Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023
+* Hong Kong Crossing roads: https://maproulette.org/browse/challenges/9274
+* Hong Kong Routing problems: https://maproulette.org/browse/challenges/9270
+* Hong Kong Floating and disconnected roads: https://maproulette.org/browse/challenges/9269
+* Hong Kong Road connectivity check: https://maproulette.org/browse/challenges/9275
+* Hong Kong Invalid lanes: https://maproulette.org/browse/challenges/9273
+* Hong Kong Invalid turn restriction: https://maproulette.org/browse/challenges/9271
+* Hong Kong Malformed roundabouts: https://maproulette.org/browse/challenges/9272	
 * Hong Kong building-road intersections: https://maproulette.org/challenge/3909
-* Hong Kong road connectivity check: https://maproulette.org/challenge/3905
-* Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
-* Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
 * Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
 * Indonesia Floating and disconnected roads: https://maproulette.org/browse/challenges/8700
 * Indonesia Impossible routing: https://maproulette.org/browse/challenges/8696
@@ -279,6 +282,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Grenada Impossible Routing and Sink Islands: https://maproulette.org/challenge/4079
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
 * Hong Kong sharp road angles: https://maproulette.org/challenge/3908
+* Hong Kong crossing ways: https://maproulette.org/challenge/3906
+* Hong Kong road connectivity check: https://maproulette.org/challenge/3905
+* Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
+* Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
 * Iceland Impossible Routing: https://maproulette.org/challenge/4072	
 * Iceland Connectivity Check: https://maproulette.org/challenge/4068
 * Iceland sharp angle roads: https://maproulette.org/challenge/4074
