@@ -4,7 +4,7 @@ The challenges include building-road intersections, overlapping ways, highway li
 
 In MapRoulette you can either pick a random task to fix or click on a specific one. If you want to do tasks around a certain location, pick one, complete it, then after the "Please Confirm" menu comes up, choose the option for "Next Task: Nearby"
 
-**Active challenges**
+## Active challenges
 
 * Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
 * Albania Impossible routing: https://maproulette.org/browse/challenges/8630
@@ -270,7 +270,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Vietnam Sharp Angle Roads: https://maproulette.org/challenge/7986﻿﻿﻿
 * Vietnam Floating Roads: https://maproulette.org/challenge/7988
 
-**Completed or old challenges**
+## Completed and old challenges
 
 * Albania Malformed roundabouts: https://maproulette.org/browse/challenges/8631
 * Algeria Sharp Road Angles: https://maproulette.org/challenge/4095﻿
