@@ -16,6 +16,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 <a name="africa"/>
 ### Africa
+
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
