@@ -49,11 +49,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kenya Road Link Check: https://maproulette.org/challenge/9642
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
-* Rwanda Crossing roads: https://maproulette.org/browse/challenges/8850
-* Rwanda Routing problems: https://maproulette.org/browse/challenges/8847
-* Rwanda Floating and disconnected roads: https://maproulette.org/browse/challenges/8843
-* Rwanda Road connectivity check: https://maproulette.org/browse/challenges/8848
-* Rwanda Invalid turn restriction: https://maproulette.org/browse/challenges/8845
+* Rwanda Crossing Roads: https://maproulette.org/challenge/9764
+* Rwanda Connectivity Check: https://maproulette.org/challenge/9763
+* Rwanda Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9759
+* Rwanda Overlapping Lines: https://maproulette.org/challenge/9765
+* Rwanda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9762
+* Rwanda Building-Road Intersections: https://maproulette.org/challenge/9761
+* Rwanda Invalid Turn Restrictions: https://maproulette.org/challenge/9760
 * South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
 * South Africa Routing problems: https://maproulette.org/browse/challenges/8855
 * South Africa Floating and disconnected roads: https://maproulette.org/browse/challenges/8852
