@@ -10,10 +10,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 [Asia](#asia)  
 [Europe](#europe)  
 [Latin America & Caribbean](#lac)  
-    
-<a name="headers"/>
-
-## Headers
 
 <a name="africa"/>
 
@@ -82,6 +78,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uganda Malformed roundabouts: https://maproulette.org/browse/challenges/8899
 
 <a name="asia"/>
+
 ### Asia
 
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
@@ -158,6 +155,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Vietnam Floating Roads: https://maproulette.org/challenge/7988
 
 <a name="europe"/>
+
 ### Europe
 
 * Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
@@ -215,6 +213,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine Crossing Ways: https://maproulette.org/challenge/3990	
 
 <a name="lac"/>
+
 ### Latin America & Caribbean
 
 * Anguilla Connectivity Check: https://maproulette.org/challenge/9211
