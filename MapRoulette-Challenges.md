@@ -12,9 +12,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 [Latin America & Caribbean](#lac)  
     
 <a name="headers"/>
+
 ## Headers
 
 <a name="africa"/>
+
 ### Africa
 
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
