@@ -26,20 +26,27 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Overlapping Lines: https://maproulette.org/challenge/9439
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
-* Egypt Impossible routing: https://maproulette.org/browse/challenges/8686
 * Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
-* Egypt Connectivity problems: https://maproulette.org/browse/challenges/8692
-* Egypt Malformed roundabouts: https://maproulette.org/browse/challenges/8690
-* Egypt Turn restriction problems: https://maproulette.org/browse/challenges/8693
-* Egypt Road links: https://maproulette.org/browse/challenges/8687
-* Egypt Crossing roads: https://maproulette.org/browse/challenges/8694
-* Kenya impossible routing: https://maproulette.org/browse/challenges/8734
-* Kenya floating and disconnected roads: https://maproulette.org/browse/challenges/8735
+* Egypt Building-Road Intersections: https://maproulette.org/challenge/9566
+* Egypt Connectivity Check: https://maproulette.org/challenge/9559
+* Egypt Crossing Roads: https://maproulette.org/challenge/9558
+* Egypt Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9557
+* Egypt Invalid Turn Restrictions: https://maproulette.org/challenge/9565
+* Egypt Malformed Roundabouts: https://maproulette.org/challenge/9564
+* Egypt MalformedPolyLineCheck: https://maproulette.org/challenge/9561
+* Egypt Overlapping Lines: https://maproulette.org/challenge/9560
+* Egypt Road Link Check: https://maproulette.org/challenge/9563
+* Egypt Sink Islands & Impossible Routing: https://maproulette.org/challenge/9556
 * Kenya sharp road angles: https://maproulette.org/browse/challenges/8737
-* Kenya crossing roads: https://maproulette.org/browse/challenges/8740
-* Kenya connectivity check: https://maproulette.org/browse/challenges/8741
-* Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
-* Madagascar Crossing Roads: https://maproulette.org/challenge/8060﻿
+* Kenya impossible routing: https://maproulette.org/browse/challenges/8734
+* Kenya Connectivity Check: https://maproulette.org/challenge/9640
+* Kenya Crossing Roads: https://maproulette.org/challenge/9638
+* Kenya Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9634
+* Kenya Invalid Turn Restrictions: https://maproulette.org/challenge/9641
+* Kenya Malformed Roundabouts: https://maproulette.org/challenge/9643
+* Kenya Overlapping Lines: https://maproulette.org/challenge/9639
+* Kenya Building-Road Intersections: https://maproulette.org/challenge/9637
+* Kenya Road Link Check: https://maproulette.org/challenge/9642
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
 * Rwanda Crossing roads: https://maproulette.org/browse/challenges/8850
@@ -350,6 +357,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
+* Egypt Impossible routing: https://maproulette.org/browse/challenges/8686
+* Egypt Connectivity problems: https://maproulette.org/browse/challenges/8692
+* Egypt Malformed roundabouts: https://maproulette.org/browse/challenges/8690
+* Egypt Turn restriction problems: https://maproulette.org/browse/challenges/8693
+* Egypt Road links: https://maproulette.org/browse/challenges/8687
+* Egypt Crossing roads: https://maproulette.org/browse/challenges/8694
 * El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
@@ -368,8 +381,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Iran Sharp Road Angles: https://maproulette.org/challenge/4055/
 * Jamaica Sharp Angle Roads: https://maproulette.org/challenge/4024
 * Jamaica Sink Islands and Impossible Routing: https://maproulette.org/challenge/4021
+* Kenya crossing roads: https://maproulette.org/browse/challenges/8740
+* Kenya connectivity check: https://maproulette.org/browse/challenges/8741
+* Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
 * Kuwait Crossing Ways: https://maproulette.org/challenge/4107
 * Madagascar Sharp Angle Roads: https://maproulette.org/challenge/8058﻿
+* Madagascar Crossing Roads: https://maproulette.org/challenge/8060﻿
 * ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220
 * Malaysia Sharp Angle Roads: https://maproulette.org/challenge/4219	
 * Malaysia Crossing Roads: https://maproulette.org/challenge/4221﻿
