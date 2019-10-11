@@ -312,7 +312,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Cayman Islands Connectivity Check: https://maproulette.org/challenge/9243
 * Cayman Islands Sink Islands & Impossible Routing: https://maproulette.org/challenge/9244
 * Chile Building-Road Intersections: https://maproulette.org/challenge/9521
-
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Chile Coastline Check: https://maproulette.org/challenge/8259
 * Colombia Coastline Check: https://maproulette.org/challenge/8251
