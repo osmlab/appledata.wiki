@@ -19,7 +19,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
-* Angola Building-Road Intersections: https://maproulette.org/challenge/9437
 * Angola Connectivity Check: https://maproulette.org/challenge/9436
 * Angola Invalid Turn Restrictions: https://maproulette.org/challenge/9435
 * Angola Malformed Roundabouts: https://maproulette.org/challenge/9434
@@ -27,7 +26,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
-* Egypt Building-Road Intersections: https://maproulette.org/challenge/9566
 * Egypt Connectivity Check: https://maproulette.org/challenge/9559
 * Egypt Crossing Roads: https://maproulette.org/challenge/9558
 * Egypt Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9557
@@ -45,7 +43,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kenya Invalid Turn Restrictions: https://maproulette.org/challenge/9641
 * Kenya Malformed Roundabouts: https://maproulette.org/challenge/9643
 * Kenya Overlapping Lines: https://maproulette.org/challenge/9639
-* Kenya Building-Road Intersections: https://maproulette.org/challenge/9637
 * Kenya Road Link Check: https://maproulette.org/challenge/9642
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
@@ -54,16 +51,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Rwanda Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9759
 * Rwanda Overlapping Lines: https://maproulette.org/challenge/9765
 * Rwanda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9762
-* Rwanda Building-Road Intersections: https://maproulette.org/challenge/9761
 * Rwanda Invalid Turn Restrictions: https://maproulette.org/challenge/9760
 * South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
 * South Africa Routing problems: https://maproulette.org/browse/challenges/8855
-* South Africa Floating and disconnected roads: https://maproulette.org/browse/challenges/8852
+* South Africa Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9841
 * South Africa Road connectivity check: https://maproulette.org/browse/challenges/8861
-* South Africa Invalid lanes: https://maproulette.org/browse/challenges/8860
-* South Africa Invalid turn restriction: https://maproulette.org/browse/challenges/8862
-* South Africa Malformed roundabouts: https://maproulette.org/browse/challenges/8859
-* South Africa Road links: https://maproulette.org/browse/challenges/8853
+* South Africa Invalid Turn Restrictions: https://maproulette.org/challenge/9846
+* South Africa Malformed Roundabouts: https://maproulette.org/challenge/9845
+* South Africa Road Link Check: https://maproulette.org/challenge/9844
+* South Africa Overlapping Lines: https://maproulette.org/challenge/9842
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
 * Tanzania Impossible Routing and Sink Islands: https://maproulette.org/challenge/4112
@@ -72,19 +68,24 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
 * Togo Floating Roads: https://maproulette.org/challenge/8050﻿
 * Togo Sink Islands and Impossible Routing: https://maproulette.org/challenge/8048
-* Tunisia Impossible routing: https://maproulette.org/browse/challenges/8880
-* Tunisia Connectivity problems: https://maproulette.org/browse/challenges/8887
-* Tunisia Malformed roundabouts: https://maproulette.org/browse/challenges/8889
-* Tunisia Turn restriction problems: https://maproulette.org/browse/challenges/8884
-* Tunisia Road links: https://maproulette.org/browse/challenges/8881
-* Tunisia Crossing roads: https://maproulette.org/browse/challenges/8888
-* Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
-* Uganda Routing problems: https://maproulette.org/browse/challenges/8892
-* Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
-* Uganda Road connectivity check: https://maproulette.org/browse/challenges/8897
-* Uganda Invalid lanes: https://maproulette.org/browse/challenges/8896
+* Tunisia Connectivity Check: https://maproulette.org/challenge/9802
+* Tunisia Crossing Roads: https://maproulette.org/challenge/9803
+* Tunisia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9795
+* Tunisia Invalid Turn Restrictions: https://maproulette.org/challenge/9800
+* Tunisia Malformed Roundabouts: https://maproulette.org/challenge/9804
+* Tunisia Overlapping Lines: https://maproulette.org/challenge/9805
+* Tunisia Road Link Check: https://maproulette.org/challenge/9798
+* Tunisia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9797
+* Tunisia Invalid lanes: https://maproulette.org/browse/challenges/8885
 * Uganda Invalid turn restriction: https://maproulette.org/browse/challenges/8901
+* Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
+* Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
 * Uganda Malformed roundabouts: https://maproulette.org/browse/challenges/8899
+* Uganda Connectivity Check: https://maproulette.org/challenge/9808
+* Uganda Invalid Turn Restrictions: https://maproulette.org/challenge/9815
+* Uganda Malformed Roundabouts: https://maproulette.org/challenge/9813
+* Uganda Overlapping Lines: https://maproulette.org/challenge/9806
+* Uganda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9810
 
 <a name="asia"/>
 
