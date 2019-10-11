@@ -25,6 +25,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Overlapping Lines: https://maproulette.org/challenge/9439
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
+* Burundi Connectivity Check: https://maproulette.org/challenge/9088
+* Burundi Sharp Angle Roads: https://maproulette.org/challenge/9086
+* Burundi Crossing Roads: https://maproulette.org/challenge/9087
+* Burundi Sink Islands & Impossible Routing: https://maproulette.org/challenge/9085
+* Burundi Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9083
+* Burundi Invalid Lanes Tag: https://maproulette.org/challenge/9084
+* Burundi Overlapping Lines: https://maproulette.org/challenge/9089
 * Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
 * Egypt Connectivity Check: https://maproulette.org/challenge/9559
 * Egypt Crossing Roads: https://maproulette.org/challenge/9558
@@ -91,6 +98,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 ### Asia
 
+* Brunei Connectivity Check: https://maproulette.org/challenge/9514
+* Brunei Invalid Turn Restrictions: https://maproulette.org/challenge/9511
+* Brunei Road Link Check: https://maproulette.org/challenge/9509
+* Brunei Building-Road Intersections: https://maproulette.org/challenge/9513
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
@@ -168,11 +179,24 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 ### Europe
 
+* Albania Connectivity Check: https://maproulette.org/challenge/9474
+* Albania Malformed Roundabouts: https://maproulette.org/challenge/9472
+* Albania Overlapping Lines: https://maproulette.org/challenge/9476
+* Albania Road Link Check: https://maproulette.org/challenge/9473
 * Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
 * Albania Impossible routing: https://maproulette.org/browse/challenges/8630
 * Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
 * Albania crossing roads: https://maproulette.org/browse/challenges/8633
 * Albania Road connectivity: https://maproulette.org/browse/challenges/8635
+* Azores/Madeira Connectivity Check: https://maproulette.org/challenge/9109
+* Azores/Madeira Crossing Roads: https://maproulette.org/challenge/9108
+* Azores/Madeira Floating Ways / Disconnected Roads: https://maproulette.org/challenge/9110
+* Azores/Madeira Invalid Turn Restrictions: https://maproulette.org/challenge/9107
+* Azores/Madeira Malformed Roundabouts: https://maproulette.org/challenge/9112
+* Azores/Madeira Overlapping Lines: https://maproulette.org/challenge/9114
+* Azores/Madeira Road Link Check: https://maproulette.org/challenge/9111
+* Azores/Madeira Sharp Angle Roads: https://maproulette.org/challenge/9106
+* Azores/Madeira Sink Islands & Impossible Routing: https://maproulette.org/challenge/9113
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
@@ -180,6 +204,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bosnia and Herzegovina Overlapping Lines: https://maproulette.org/challenge/9486
 * Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
 * Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
+* Bulgaria Sharp Angle Roads: https://maproulette.org/challenge/9091
+* Bulgaria Sink Islands & Impossible Routing: https://maproulette.org/challenge/9095
+* Bulgaria Crossing Roads: https://maproulette.org/challenge/9098
+* Bulgaria Connectivity Check: https://maproulette.org/challenge/9092
+* Bulgaria Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9090
+* Bulgaria Invalid Turn Restrictions: https://maproulette.org/challenge/9093
+* Bulgaria Malformed Roundabouts: https://maproulette.org/challenge/9094
+* Bulgaria Overlapping Lines: https://maproulette.org/challenge/9097
+* Bulgaria Road Link Check: https://maproulette.org/challenge/9096
 * Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
 * Cyprus Connectivity Check: https://maproulette.org/challenge/4145	
 * Denmark Connectivity Check: https://maproulette.org/challenge/4089	
@@ -276,7 +309,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
 * Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
 * Brazil Coastline Check: https://maproulette.org/challenge/8267
-* Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
+* Cayman Islands Connectivity Check: https://maproulette.org/challenge/9243
+* Cayman Islands Sink Islands & Impossible Routing: https://maproulette.org/challenge/9244
+* Chile Building-Road Intersections: https://maproulette.org/challenge/9521
+
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Chile Coastline Check: https://maproulette.org/challenge/8259
 * Colombia Coastline Check: https://maproulette.org/challenge/8251
@@ -348,6 +384,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil Sharp road angles: https://maproulette.org/browse/challenges/8652
 * British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
 * Chile road links: https://maproulette.org/mr3/challenge/3574
+* Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
 * Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
