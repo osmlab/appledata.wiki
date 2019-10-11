@@ -204,6 +204,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bosnia and Herzegovina Overlapping Lines: https://maproulette.org/challenge/9486
 * Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
 * Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
+* Bosnia and Herzegovina Connectivity Check: https://maproulette.org/challenge/9483
+* Bosnia and Herzegovina Invalid Turn Restrictions: https://maproulette.org/challenge/9480
+* Bosnia and Herzegovina Malformed Roundabouts: https://maproulette.org/challenge/9481
+* Bosnia and Herzegovina Road Link Check: https://maproulette.org/challenge/9478
 * Bulgaria Sharp Angle Roads: https://maproulette.org/challenge/9091
 * Bulgaria Sink Islands & Impossible Routing: https://maproulette.org/challenge/9095
 * Bulgaria Crossing Roads: https://maproulette.org/challenge/9098
@@ -297,18 +301,18 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia Road Link Check: https://maproulette.org/challenge/9495
 * Bolivia Sharp Angle Roads: https://maproulette.org/challenge/9489
 * Bolivia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9490
-* Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
+* Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
+* Brazil Connectivity Check: https://maproulette.org/challenge/9500
+* Brazil Invalid Turn Restrictions: https://maproulette.org/challenge/9506
+* Brazil Malformed Roundabouts: https://maproulette.org/challenge/9505
+* Brazil Overlapping Lines: https://maproulette.org/challenge/9499
+* Brazil Road Link Check: https://maproulette.org/challenge/9507
 * Brazil Sharp Angle Roads: https://maproulette.org/challenge/9508
-* Brazil Invalid turn restrictions: https://maproulette.org/browse/challenges/8660 
+* Brazil Sink Islands & Impossible Routing: https://maproulette.org/challenge/9501
+* Brazil unmapped cities: https://maproulette.org/challenge/3867
+* Brazil Coastline Check: https://maproulette.org/challenge/8267
 * Brazil Disconnected or floating roads: https://maproulette.org/browse/challenges/8649 
 * Brazil Crossing roads: https://maproulette.org/browse/challenges/8659 
-* Brazil Connectivity check: https://maproulette.org/browse/challenges/8657 
-* Brazil Road link check: https://maproulette.org/browse/challenges/8654 
-* Brazil Malformed roundabouts: https://maproulette.org/browse/challenges/8650 
-* Brazil unmapped cities: https://maproulette.org/challenge/3867
-* Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
-* Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
-* Brazil Coastline Check: https://maproulette.org/challenge/8267
 * Cayman Islands Connectivity Check: https://maproulette.org/challenge/9243
 * Cayman Islands Sink Islands & Impossible Routing: https://maproulette.org/challenge/9244
 * Chile Building-Road Intersections: https://maproulette.org/challenge/9521
@@ -381,6 +385,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil road links: https://maproulette.org/mr3/challenge/3667
 * Brazil sharp road angles 2: https://maproulette.org/challenge/3948
 * Brazil Sharp road angles: https://maproulette.org/browse/challenges/8652
+* Brazil Road link check: https://maproulette.org/browse/challenges/8654 
+* Brazil Malformed roundabouts: https://maproulette.org/browse/challenges/8650 
+* Brazil Connectivity check: https://maproulette.org/browse/challenges/8657 
+* Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
+* Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
+* Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
 * British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
