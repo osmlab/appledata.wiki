@@ -217,12 +217,26 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bulgaria Malformed Roundabouts: https://maproulette.org/challenge/9094
 * Bulgaria Overlapping Lines: https://maproulette.org/challenge/9097
 * Bulgaria Road Link Check: https://maproulette.org/challenge/9096
-* Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
-* Cyprus Connectivity Check: https://maproulette.org/challenge/4145	
-* Denmark Connectivity Check: https://maproulette.org/challenge/4089	
+* Cyprus Connectivity Check: https://maproulette.org/challenge/9248
+* Cyprus Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9246
+* Cyprus Invalid Lanes Tag: https://maproulette.org/challenge/9249
+* Cyprus Invalid Turn Restrictions: https://maproulette.org/challenge/9247
+* Cyprus Malformed Roundabouts: https://maproulette.org/challenge/9250
+* Cyprus Sharp Angle Roads: https://maproulette.org/challenge/9251
+* Cyprus Sink Islands & Impossible Routing: https://maproulette.org/challenge/9245
+* Denmark Connectivity Check: https://maproulette.org/challenge/9540
+* Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
+* Denmark Malformed Roundabouts: https://maproulette.org/challenge/9537
 * Denmark Floating Edge Check: https://maproulette.org/challenge/4090	
 * Denmark Crossing Ways: https://maproulette.org/challenge/4091
 * Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088	
+* Finland Connectivity Check: https://maproulette.org/challenge/9569
+* Finland Invalid Turn Restrictions: https://maproulette.org/challenge/9577
+* Finland Malformed Roundabouts: https://maproulette.org/challenge/9575
+* Finland Overlapping Lines: https://maproulette.org/challenge/9568
+* Finland Road Link Check: https://maproulette.org/challenge/9574
+* Finland Sink Islands & Impossible Routing: https://maproulette.org/challenge/9570
+* Finland Building-Road Intersections: https://maproulette.org/challenge/9567
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
@@ -316,12 +330,52 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Cayman Islands Connectivity Check: https://maproulette.org/challenge/9243
 * Cayman Islands Sink Islands & Impossible Routing: https://maproulette.org/challenge/9244
 * Chile Building-Road Intersections: https://maproulette.org/challenge/9521
+* Chile Sharp Angle Roads: https://maproulette.org/challenge/9520
+* Chile Connectivity Check: https://maproulette.org/challenge/9525
+* Chile Sink Islands & Impossible Routing: https://maproulette.org/challenge/9515
+* Chile Invalid Turn Restrictions: https://maproulette.org/challenge/9522
+* Chile Malformed Roundabouts: https://maproulette.org/challenge/9519
+* Chile Road Link Check: https://maproulette.org/challenge/9518
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Chile Coastline Check: https://maproulette.org/challenge/8259
+* Colombia Crossing Roads: https://maproulette.org/challenge/9526
+* Colombia Sharp Angle Roads: https://maproulette.org/challenge/9534
+* Colombia Connectivity Check: https://maproulette.org/challenge/9527
+* Colombia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9531
+* Colombia Invalid Turn Restrictions: https://maproulette.org/challenge/9536
+* Colombia Malformed Roundabouts: https://maproulette.org/challenge/9535
+* Colombia Overlapping Lines: https://maproulette.org/challenge/9530
+* Colombia Road Link Check: https://maproulette.org/challenge/9533
+* Colombia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9529
+* Colombia Building-Road Intersections: https://maproulette.org/challenge/9528
 * Colombia Coastline Check: https://maproulette.org/challenge/8251
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
-* Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
-* Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
+* Cuba Sharp Angle Roads: https://maproulette.org/challenge/9237
+* Cuba Sink Islands & Impossible Routing: https://maproulette.org/challenge/9239
+* Cuba Crossing Roads: https://maproulette.org/challenge/9241
+* Cuba Connectivity Check: https://maproulette.org/challenge/9235
+* Cuba Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9236
+* Cuba Invalid Lanes Tag: https://maproulette.org/challenge/9240
+* Cuba Invalid Turn Restrictions: https://maproulette.org/challenge/9238
+* Cuba Malformed Roundabouts: https://maproulette.org/challenge/9242
+* Dominica Invalid Turn Restrictions: https://maproulette.org/challenge/9252
+* Dominica Malformed Roundabouts: https://maproulette.org/challenge/9253
+* Dominican Republic Sharp Angle Roads: https://maproulette.org/challenge/9254
+* Dominican Republic Crossing Roads: https://maproulette.org/challenge/9261
+* Dominican Republic Sink Islands & Impossible Routing: https://maproulette.org/challenge/9258
+* Dominican Republic Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9255
+* Dominican Republic Invalid Lanes Tag: https://maproulette.org/challenge/9257
+* Dominican Republic Invalid Turn Restrictions: https://maproulette.org/challenge/9256
+* Dominican Republic Malformed Roundabouts: https://maproulette.org/challenge/9259
+* Dominican Republic Connectivity Check: https://maproulette.org/challenge/9260
+* Ecuador Crossing Roads: https://maproulette.org/challenge/9553
+* Ecuador Overlapping Lines: https://maproulette.org/challenge/9555
+* Ecuador Connectivity Check: https://maproulette.org/challenge/9552
+* Ecuador Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9546
+* Ecuador Invalid Turn Restrictions: https://maproulette.org/challenge/9551
+* Ecuador Malformed Roundabouts: https://maproulette.org/challenge/9549
+* Ecuador Sink Islands & Impossible Routing: https://maproulette.org/challenge/9545
+* Ecuador Building-Road Intersections: https://maproulette.org/challenge/9548
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
@@ -400,18 +454,17 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
 * Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
 * Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
+* Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
 * Cyprus Crossing Ways: https://maproulette.org/challenge/4134	
+* Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
+* Cyprus Connectivity Check: https://maproulette.org/challenge/4145
 * Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
+* Denmark Connectivity Check: https://maproulette.org/challenge/4089	
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
-* Egypt Impossible routing: https://maproulette.org/browse/challenges/8686
-* Egypt Connectivity problems: https://maproulette.org/browse/challenges/8692
-* Egypt Malformed roundabouts: https://maproulette.org/browse/challenges/8690
-* Egypt Turn restriction problems: https://maproulette.org/browse/challenges/8693
-* Egypt Road links: https://maproulette.org/browse/challenges/8687
-* Egypt Crossing roads: https://maproulette.org/browse/challenges/8694
+* Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
