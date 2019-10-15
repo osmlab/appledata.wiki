@@ -118,21 +118,34 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong Invalid turn restriction: https://maproulette.org/browse/challenges/9271
 * Hong Kong Malformed roundabouts: https://maproulette.org/browse/challenges/9272	
 * Hong Kong building-road intersections: https://maproulette.org/challenge/3909
-* Indonesia Floating and disconnected roads: https://maproulette.org/browse/challenges/8700
-* Indonesia Impossible routing: https://maproulette.org/browse/challenges/8696
-* Indonesia Connectivity check: https://maproulette.org/browse/challenges/8697
-* Indonesia Invalid lanes: https://maproulette.org/browse/challenges/8702
-* Indonesia Invalid turn restrictions: https://maproulette.org/browse/challenges/8703
-* Indonesia Crossing roads: https://maproulette.org/browse/challenges/8698
-* Indonesia Sharp angle roads: https://maproulette.org/browse/challenges/8699
-* Indonesia Malformed roundabouts: https://maproulette.org/browse/challenges/8704
-* Indonesia Road link check: https://maproulette.org/browse/challenges/8706
-* Indonesia Sharp Angle Roads: https://maproulette.org/challenge/7977
-* Indonesia Floating Roads: https://maproulette.org/challenge/7978
-* Indonesia Crossing Roads: https://maproulette.org/challenge/7979
-* Indonesia Sink Islands and Impossible Routing: https://maproulette.org/challenge/7980
-* Iran Floating Ways: https://maproulette.org/challenge/4057
-* Iran Crossing Ways: https://maproulette.org/challenge/4058	
+* Indonesia Building-Road Intersections: https://maproulette.org/challenge/9593
+* Indonesia Connectivity Check: https://maproulette.org/challenge/9591
+* Indonesia Crossing Roads: https://maproulette.org/challenge/9592
+* Indonesia Invalid Turn Restrictions: https://maproulette.org/challenge/9599
+* Indonesia Malformed Roundabouts: https://maproulette.org/challenge/9595
+* Indonesia Overlapping Lines: https://maproulette.org/challenge/9590
+* Indonesia Road Link Check: https://maproulette.org/challenge/9598
+* Indonesia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9589
+* Iran Sharp Angle Roads: https://maproulette.org/challenge/9619
+* Iran Sink Islands & Impossible Routing: https://maproulette.org/challenge/9612
+* Iran Connectivity Check: https://maproulette.org/challenge/9613
+* Iran Crossing Roads: https://maproulette.org/challenge/9611
+* Iran Overlapping Lines: https://maproulette.org/challenge/9614
+* Iran Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9617
+* Iran Invalid Turn Restrictions: https://maproulette.org/challenge/9621
+* Iran Malformed Roundabouts: https://maproulette.org/challenge/9620
+* Iran Road Link Check: https://maproulette.org/challenge/9615
+* Iran Building-Road Intersections: https://maproulette.org/challenge/9616
+* Jordan Sharp Angle Roads: https://maproulette.org/challenge/9622
+* Jordan Sink Islands & Impossible Routing: https://maproulette.org/challenge/9626
+* Jordan Connectivity Check: https://maproulette.org/challenge/9630
+* Jordan Crossing Roads: https://maproulette.org/challenge/9631
+* Jordan Overlapping Lines: https://maproulette.org/challenge/9629
+* Jordan Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9624
+* Jordan Invalid Turn Restrictions: https://maproulette.org/challenge/9632
+* Jordan Malformed Roundabouts: https://maproulette.org/challenge/9627
+* Jordan Road Link Check: https://maproulette.org/challenge/9623
+* Jordan Building-Road Intersections: https://maproulette.org/challenge/9628
 * Kuwait Impossible Routing and Sink Islands: https://maproulette.org/challenge/4108﻿
 * Kuwait Connectivity Check: https://maproulette.org/challenge/4109
 * Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
@@ -245,11 +258,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Road Links: https://maproulette.org/challenge/3980	
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
-* Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
-* Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
+* Greece Connectivity Check: https://maproulette.org/challenge/9583
+* Greece Crossing Roads: https://maproulette.org/challenge/9585
+* Greece Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9579
+* Greece Building-Road Intersections: https://maproulette.org/challenge/9582
+* Greece Invalid Turn Restrictions: https://maproulette.org/challenge/9580
 * Greece Sharp Road Angles: https://maproulette.org/challenge/4190﻿
-* Greece Crossing Ways: https://maproulette.org/challenge/4191﻿
-* Greece Floating and Disconnected Roads: https://maproulette.org/challenge/4192﻿
+* Greece Malformed Roundabouts: https://maproulette.org/challenge/9584
 * Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
 * Kosovo impossible routing: https://maproulette.org/browse/challenges/8937
 * Kosovo floating and disconnected roads: https://maproulette.org/browse/challenges/8933
@@ -379,9 +394,25 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
+* Guadeloupe Connectivity Check: https://maproulette.org/challenge/9264
+* Guadeloupe Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9262
+* Guadeloupe Invalid Turn Restrictions: https://maproulette.org/challenge/9265
+* Guadeloupe Malformed Roundabouts: https://maproulette.org/challenge/9263
+* Guadeloupe Sink Islands & Impossible Routing: https://maproulette.org/challenge/9266
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
-* Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
-* Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023
+* Haiti Connectivity Check: https://maproulette.org/challenge/9278
+* Haiti Sharp Angle Roads Update: https://maproulette.org/challenge/9277
+* Haiti Sink Islands & Impossible Routing: https://maproulette.org/challenge/9282
+* Haiti Crossing Roads: https://maproulette.org/challenge/9280
+* Haiti Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9276
+* Haiti Invalid Lanes Tag: https://maproulette.org/challenge/9279
+* Haiti Invalid Turn Restrictions: https://maproulette.org/challenge/9283
+* Haiti Malformed Roundabouts: https://maproulette.org/challenge/9281
+* Jamaica Connectivity Check: https://maproulette.org/challenge/9298
+* Jamaica Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9294
+* Jamaica Invalid Turn Restrictions: https://maproulette.org/challenge/9293
+* Jamaica Malformed Roundabouts: https://maproulette.org/challenge/9296
+* Jamaica Sink Islands & Impossible Routing: https://maproulette.org/challenge/9297
 * Mexico Crossing roads: https://maproulette.org/browse/challenges/8565
 * Mexico Impossible routing: https://maproulette.org/browse/challenges/8568
 * Mexico Sharp angles: https://maproulette.org/browse/challenges/8570
@@ -469,8 +500,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
+* Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
+* Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
+* Greece Crossing Ways: https://maproulette.org/challenge/4191﻿
+* Greece Floating and Disconnected Roads: https://maproulette.org/challenge/4192﻿
 * Grenada Impossible Routing and Sink Islands: https://maproulette.org/challenge/4079
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
+* Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
+* Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023
 * Hong Kong sharp road angles: https://maproulette.org/challenge/3908
 * Hong Kong crossing ways: https://maproulette.org/challenge/3906
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
@@ -480,9 +517,20 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Iceland Connectivity Check: https://maproulette.org/challenge/4068
 * Iceland sharp angle roads: https://maproulette.org/challenge/4074
 * Iceland overlapping ways: https://maproulette.org/challenge/4075
+* Indonesia Sharp Angle Roads: https://maproulette.org/challenge/7977
+* Indonesia Floating and disconnected roads: https://maproulette.org/browse/challenges/8700
+* Indonesia Connectivity check: https://maproulette.org/browse/challenges/8697
+* Indonesia Invalid lanes: https://maproulette.org/browse/challenges/8702
+* Indonesia Malformed roundabouts: https://maproulette.org/browse/challenges/8704
+* Indonesia Floating Roads: https://maproulette.org/challenge/7978
+* Indonesia Crossing Roads: https://maproulette.org/challenge/7979
+* Indonesia Sink Islands and Impossible Routing: https://maproulette.org/challenge/7980
 * Iran Sharp Road Angles: https://maproulette.org/challenge/4055/
+* Iran Floating Ways: https://maproulette.org/challenge/4057
+* Iran Crossing Ways: https://maproulette.org/challenge/4058	
 * Jamaica Sharp Angle Roads: https://maproulette.org/challenge/4024
 * Jamaica Sink Islands and Impossible Routing: https://maproulette.org/challenge/4021
+* Jamaica Sharp Angle Roads Sep Update: https://maproulette.org/challenge/9295
 * Kenya crossing roads: https://maproulette.org/browse/challenges/8740
 * Kenya connectivity check: https://maproulette.org/browse/challenges/8741
 * Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
