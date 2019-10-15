@@ -146,9 +146,20 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Jordan Malformed Roundabouts: https://maproulette.org/challenge/9627
 * Jordan Road Link Check: https://maproulette.org/challenge/9623
 * Jordan Building-Road Intersections: https://maproulette.org/challenge/9628
-* Kuwait Impossible Routing and Sink Islands: https://maproulette.org/challenge/4108﻿
-* Kuwait Connectivity Check: https://maproulette.org/challenge/4109
-* Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
+* Kuwait Connectivity Check: https://maproulette.org/challenge/9306
+* Kuwait Crossing Roads: https://maproulette.org/challenge/9305
+* Kuwait Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9301
+* Kuwait Invalid Turn Restrictions: https://maproulette.org/challenge/9303
+* Kuwait Malformed Roundabouts: https://maproulette.org/challenge/9304
+* Kuwait Sink Islands & Impossible Routing: https://maproulette.org/challenge/9302
+* Lebanon Sharp Angle Roads: https://maproulette.org/challenge/9645
+* Lebanon Sink Islands & Impossible Routing: https://maproulette.org/challenge/9651
+* Lebanon Connectivity Check: https://maproulette.org/challenge/9650
+* Lebanon Invalid Turn Restrictions: https://maproulette.org/challenge/9648
+* Lebanon Malformed Roundabouts: https://maproulette.org/challenge/9647
+* Lebanon Overlapping Lines: https://maproulette.org/challenge/9653
+* Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
+* Lebanon Road Link Check: https://maproulette.org/challenge/9646
 * Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
 * Macau Building Road Intersections: https://maproulette.org/challenge/3995	
 * Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
@@ -535,6 +546,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kenya connectivity check: https://maproulette.org/browse/challenges/8741
 * Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
 * Kuwait Crossing Ways: https://maproulette.org/challenge/4107
+* Kuwait Impossible Routing and Sink Islands: https://maproulette.org/challenge/4108﻿
+* Kuwait Connectivity Check: https://maproulette.org/challenge/4109
+* Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
+* Lebanon Crossing Roads: https://maproulette.org/challenge/9652
 * Madagascar Sharp Angle Roads: https://maproulette.org/challenge/8058﻿
 * Madagascar Crossing Roads: https://maproulette.org/challenge/8060﻿
 * ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220
