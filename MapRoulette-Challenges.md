@@ -160,10 +160,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Lebanon Overlapping Lines: https://maproulette.org/challenge/9653
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
 * Lebanon Road Link Check: https://maproulette.org/challenge/9646
-* Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
-* Macau Building Road Intersections: https://maproulette.org/challenge/3995	
-* Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
-* Macau Sink Islands and Impossible Routing: https://maproulette.org/challenge/3993
+* Macau Sink Islands & Impossible Routing: https://maproulette.org/challenge/9350
+* Macau Invalid Turn Restrictions: https://maproulette.org/challenge/9348
+* Macau Malformed Roundabouts: https://maproulette.org/challenge/9349
 * Malaysia Crossing roads: https://maproulette.org/browse/challenges/8558
 * Malaysia Impossible routing areas: https://maproulette.org/browse/challenges/8560
 * Malaysia Floating & disconnected ways: https://maproulette.org/browse/challenges/8553
@@ -284,11 +283,16 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kosovo connectivity check: https://maproulette.org/browse/challenges/8932
 * Kosovo invalid turn restrictions: https://maproulette.org/browse/challenges/8930
 * Kosovo malformed roundabouts: https://maproulette.org/browse/challenges/8931
-* North Macedonia impossible routing: https://maproulette.org/browse/challenges/8765
-* North Macedonia sharp road angles: https://maproulette.org/browse/challenges/8762
-* North Macedonia crossing roads: https://maproulette.org/browse/challenges/8768
-* North Macedonia connectivity check: https://maproulette.org/browse/challenges/8769
-* North Macedonia invalid turn restrictions: https://maproulette.org/browse/challenges/8764
+* North Macedonia Building-Road Intersections: https://maproulette.org/challenge/9688
+* North Macedonia Connectivity Check: https://maproulette.org/challenge/9693
+* North Macedonia Crossing Roads: https://maproulette.org/challenge/9695
+* North Macedonia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9691
+* North Macedonia Invalid Turn Restrictions: https://maproulette.org/challenge/9690
+* North Macedonia Malformed Roundabouts: https://maproulette.org/challenge/9692
+* North Macedonia MalformedPolyLineCheck: https://maproulette.org/challenge/9687
+* North Macedonia Overlapping Lines: https://maproulette.org/challenge/9696
+* North Macedonia Road Link Check: https://maproulette.org/challenge/9689
+* North Macedonia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9694
 * Romania Routing problems: https://maproulette.org/browse/challenges/8829
 * Romania Invalid lanes: https://maproulette.org/browse/challenges/8836
 * Romania Invalid turn restriction: https://maproulette.org/browse/challenges/8838
@@ -550,6 +554,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kuwait Connectivity Check: https://maproulette.org/challenge/4109
 * Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
 * Lebanon Crossing Roads: https://maproulette.org/challenge/9652
+* Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
+* Macau Building Road Intersections: https://maproulette.org/challenge/3995	
+* Macau Incorrect Roundabout: https://maproulette.org/challenge/3994	
+* Macau Sink Islands and Impossible Routing: https://maproulette.org/challenge/3993
 * Madagascar Sharp Angle Roads: https://maproulette.org/challenge/8058﻿
 * Madagascar Crossing Roads: https://maproulette.org/challenge/8060﻿
 * ﻿Malaysia Floating Roads: https://maproulette.org/challenge/4220
@@ -566,6 +574,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Moldova Floating Way Check: https://maproulette.org/challenge/4054/
 * Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
+* North Macedonia impossible routing: https://maproulette.org/browse/challenges/8765
+* North Macedonia sharp road angles: https://maproulette.org/browse/challenges/8762
+* North Macedonia crossing roads: https://maproulette.org/browse/challenges/8768
+* North Macedonia connectivity check: https://maproulette.org/browse/challenges/8769
+* North Macedonia invalid turn restrictions: https://maproulette.org/browse/challenges/8764
 * Panama sharp road angles: https://maproulette.org/mr3/challenge/3673
 * Panama overlapping ways: https://maproulette.org/mr3/challenge/3672
 * Panama building-road intersections: https://maproulette.org/mr3/challenge/3670
