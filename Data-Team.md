@@ -231,7 +231,7 @@ Below is a list of the team members supporting the mapping projects.
 [LittleSi](https://www.openstreetmap.org/user/LittleSi) | [Pellissippi](https://www.openstreetmap.org/user/Pellissippi) | 
 [HoosierPrairie](https://www.openstreetmap.org/user/HoosierPrairie) | [SummitLake](https://www.openstreetmap.org/user/SummitLake) |
 [Vesturbaer](https://www.openstreetmap.org/user/Vesturbaer) | [CanalBelt](https://www.openstreetmap.org/user/CanalBelt) | 
-[TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [Palolo](https://www.openstreetmap.org/user/Palolo) |
+[TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [DantheMovieMan](https://www.openstreetmap.org/user/DantheMovieMan) |
 [Juneautown](https://www.openstreetmap.org/user/Juneautown) | [Embajadores](https://www.openstreetmap.org/user/Embajadores) |
 [EuljiRo](https://www.openstreetmap.org/user/EuljiRo) | [Prawirotaman](https://www.openstreetmap.org/user/Prawirotaman) |
 [DamansaraHeights](https://www.openstreetmap.org/user/DamansaraHeights) | [Podil](https://www.openstreetmap.org/user/Podil) |
@@ -261,7 +261,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Oconomowoc](https://www.openstreetmap.org/user/Oconomowoc) | [BdeMakaSka](https://www.openstreetmap.org/user/BdeMakaSka) |
 | [historicalYas](https://www.openstreetmap.org/user/historicalYas) | [Maddy66](https://www.openstreetmap.org/user/Maddy66) |
 | [Cascade_Benji](https://www.openstreetmap.org/user/Cascade_Benji) | [season3](https://www.openstreetmap.org/user/season3) |
-| [DantheMovieMan](https://www.openstreetmap.org/user/DantheMovieMan) |
+| |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
