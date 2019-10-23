@@ -182,14 +182,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Macau Sink Islands & Impossible Routing: https://maproulette.org/challenge/9350
 * Macau Invalid Turn Restrictions: https://maproulette.org/challenge/9348
 * Macau Malformed Roundabouts: https://maproulette.org/challenge/9349
-* Malaysia Crossing roads: https://maproulette.org/browse/challenges/8558
-* Malaysia Impossible routing areas: https://maproulette.org/browse/challenges/8560
-* Malaysia Floating & disconnected ways: https://maproulette.org/browse/challenges/8553
-* Malaysia Road connectivity check: https://maproulette.org/browse/challenges/8555
-* Malaysia Invalid turn restrictions: https://maproulette.org/browse/challenges/8564
-* Malaysia Roundabout check: https://maproulette.org/browse/challenges/8556
-* Malaysia Sharp road angles: https://maproulette.org/browse/challenges/8557
-* Malaysia Road link check: https://maproulette.org/browse/challenges/8554
+* Malaysia Building-Road Intersections: https://maproulette.org/challenge/9711
+* Malaysia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9712
+* Malaysia Invalid Turn Restrictions: https://maproulette.org/challenge/9717
+* Malaysia Malformed Roundabouts: https://maproulette.org/challenge/9715
+* Malaysia Overlapping Lines: https://maproulette.org/challenge/9710
+* Malaysia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9708
 * Philippines Sharp angles: https://maproulette.org/browse/challenges/8808
 * Philippines Invalid Turn Restrictions: https://maproulette.org/challenge/9738
 * Philippines Malformed Roundabouts: https://maproulette.org/challenge/9734
