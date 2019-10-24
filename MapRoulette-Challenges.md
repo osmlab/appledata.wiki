@@ -274,7 +274,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
-* Bosnia and Herzegovina Road connectivity check: https://maproulette.org/browse/challenges/8662
 * Bosnia and Herzegovina Overlapping Lines: https://maproulette.org/challenge/9486
 * Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
 * Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
@@ -590,6 +589,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia overlapping ways: https://maproulette.org/mr3/challenge/3676
 * Bolivia sharp road angles: https://maproulette.org/mr3/challenge/3677
 * Bolivia building-road intersections: https://maproulette.org/mr3/challenge/3674
+* Bosnia and Herzegovina Road connectivity check: https://maproulette.org/browse/challenges/8662
 * Bosnia and Herzegovina Invalid turn restrictions: https://maproulette.org/browse/challenges/8673
 * Bosnia and Herzegovina Invalid lane numbers: https://maproulette.org/browse/challenges/8674
 * Bosnia and Herzegovina Highway links: https://maproulette.org/browse/challenges/8667
