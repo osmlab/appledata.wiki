@@ -82,7 +82,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Malformed Roundabouts: https://maproulette.org/challenge/9845
 * South Africa Overlapping Lines: https://maproulette.org/challenge/9842
 * South Africa Road Link Check: https://maproulette.org/challenge/9844
-* South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
 * South Africa Routing problems: https://maproulette.org/browse/challenges/8855
 * South Africa Road connectivity check: https://maproulette.org/browse/challenges/8861
 * South Africa Building-Road Intersections: https://maproulette.org/challenge/9838
@@ -723,6 +722,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Sharp Road Angles: https://maproulette.org/challenge/4187﻿
 * South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
+* South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
