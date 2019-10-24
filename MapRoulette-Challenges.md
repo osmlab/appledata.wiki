@@ -328,7 +328,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
 * Kosovo impossible routing: https://maproulette.org/browse/challenges/8937
 * Kosovo floating and disconnected roads: https://maproulette.org/browse/challenges/8933
-* Kosovo sharp road angles: https://maproulette.org/browse/challenges/8737
+* Kosovo sharp road angles: https://maproulette.org/browse/challenges/8937
 * Kosovo crossing roads: https://maproulette.org/browse/challenges/8934
 * Kosovo connectivity check: https://maproulette.org/browse/challenges/8932
 * Kosovo invalid turn restrictions: https://maproulette.org/browse/challenges/8930
