@@ -197,7 +197,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Philippines Building-Road Intersections: https://maproulette.org/challenge/9736
 * Philippines Road connectivity check: https://maproulette.org/browse/challenges/8806
 * Philippines Invalid lanes: https://maproulette.org/browse/challenges/8814
-* Philippines Invalid turn restriction: https://maproulette.org/browse/challenges/8815
 * Philippines Road links: https://maproulette.org/browse/challenges/8813
 * Singapore Invalid Turn Restrictions: https://maproulette.org/challenge/9768
 * Singapore Malformed Roundabouts: https://maproulette.org/challenge/9769
@@ -708,6 +707,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Peru road links: https://maproulette.org/mr3/challenge/3555/
 * Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
 * Philippines Malformed roundabouts: https://maproulette.org/browse/challenges/8809
+* Philippines Invalid turn restriction: https://maproulette.org/browse/challenges/8815
 * Romania Crossing roads: https://maproulette.org/browse/challenges/8831
 * Romania Floating and disconnected roads: https://maproulette.org/browse/challenges/8840
 * Romania Sharp angles: https://maproulette.org/browse/challenges/8834
