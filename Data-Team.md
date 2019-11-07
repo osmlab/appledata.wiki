@@ -1,6 +1,7 @@
 Below is a list of the team members supporting the mapping projects. 
 
-
+| Name              | Name |
+| ---------------- | ---------------- |
 | [MikeDrop](https://www.openstreetmap.org/user/MikeDrop) | [feta2](https://www.openstreetmap.org/user/feta2)             |
 | [cartogram](https://www.openstreetmap.org/user/cartogram) | [FlyTy](https://www.openstreetmap.org/user/FlyTy) |  
 | [brittster](https://www.openstreetmap.org/user/brittster) | [IWantToBelieve](https://www.openstreetmap.org/user/IWantToBelieve) |
