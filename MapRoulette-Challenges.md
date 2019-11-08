@@ -378,7 +378,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
 * Serbia Sharp Angle Roads - Sept 2019: https://maproulette.org/challenge/9121
 * Ukraine Building-Road Intersections: https://maproulette.org/challenge/9818
-* Ukraine Crossing Roads: https://maproulette.org/challenge/9820
 * Ukraine Invalid Turn Restrictions: https://maproulette.org/challenge/9825
 * Ukraine Malformed Roundabouts: https://maproulette.org/challenge/9824
 * Ukraine Overlapping Lines: https://maproulette.org/challenge/9816
@@ -744,6 +743,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine Sink Islands: https://maproulette.org/challenge/3986	
 * Ukraine Incorrect or Mistagged Roundabout: https://maproulette.org/challenge/3989	
 * Ukraine Crossing Ways: https://maproulette.org/challenge/3990	
+* Ukraine Crossing Roads: https://maproulette.org/challenge/9820
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uruguay Impossible Routing and Sink Islands: https://maproulette.org/challenge/4102﻿
