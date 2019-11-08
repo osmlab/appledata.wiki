@@ -553,7 +553,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Turks & Caicos Connectivity Check: https://maproulette.org/challenge/9326
 * Turks & Caicos Malformed Roundabouts: https://maproulette.org/challenge/9325
 * Uruguay Connectivity Check: https://maproulette.org/challenge/9338
-* Uruguay Crossing Roads: https://maproulette.org/challenge/9339
 * Uruguay Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9334
 * Uruguay Invalid Turn Restrictions: https://maproulette.org/challenge/9336
 * Uruguay Malformed Roundabouts: https://maproulette.org/challenge/9337
@@ -749,6 +748,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uruguay Impossible Routing and Sink Islands: https://maproulette.org/challenge/4102﻿
 * Uruguay Floating Ways: https://maproulette.org/challenge/4103﻿
 * Uruguay Crossing Ways: https://maproulette.org/challenge/4104﻿
+* Uruguay Crossing Roads: https://maproulette.org/challenge/9339
 * Uruguay Connectivity Check: https://maproulette.org/challenge/4106
 * Uzbekistan Sharp Angle Roads: https://maproulette.org/challenge/4231
 * Vietnam Crossing Roads: https://maproulette.org/challenge/7987﻿﻿
