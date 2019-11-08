@@ -361,7 +361,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania Invalid Turn Restrictions: https://maproulette.org/challenge/9757
 * Romania Malformed Roundabouts: https://maproulette.org/challenge/9756
 * Romania Overlapping Lines: https://maproulette.org/challenge/9751
-* Romania Invalid lanes: https://maproulette.org/browse/challenges/8836
 * Russia Connectivity Check: https://maproulette.org/challenge/9341
 * Russia Crossing Roads: https://maproulette.org/challenge/9346
 * Russia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9342
@@ -710,6 +709,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania Routing problems: https://maproulette.org/browse/challenges/8829
 * Romania Invalid turn restriction: https://maproulette.org/browse/challenges/8838
 * Romania Malformed roundabouts: https://maproulette.org/browse/challenges/8837
+* Romania Invalid lanes: https://maproulette.org/browse/challenges/8836
 * Serbia Floating and Disconnected Roads - Sept 2019: https://maproulette.org/challenge/9119
 * Serbia Impossible Routing and Sink Islands - Sept 2019: https://maproulette.org/challenge/9122
 * Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
