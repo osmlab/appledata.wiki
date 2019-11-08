@@ -373,8 +373,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Serbia Building-Road Intersections: https://maproulette.org/challenge/9777
 * Serbia Invalid Turn Restrictions: https://maproulette.org/challenge/9775
 * Serbia Overlapping Lines: https://maproulette.org/challenge/9783
-* Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
-* Serbia Sharp Angle Roads - Sept 2019: https://maproulette.org/challenge/9121
 * Ukraine Building-Road Intersections: https://maproulette.org/challenge/9818
 * Ukraine Invalid Turn Restrictions: https://maproulette.org/challenge/9825
 * Ukraine Malformed Roundabouts: https://maproulette.org/challenge/9824
@@ -714,6 +712,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania Malformed roundabouts: https://maproulette.org/browse/challenges/8837
 * Serbia Floating and Disconnected Roads - Sept 2019: https://maproulette.org/challenge/9119
 * Serbia Impossible Routing and Sink Islands - Sept 2019: https://maproulette.org/challenge/9122
+* Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
+* Serbia Sharp Angle Roads - Sept 2019: https://maproulette.org/challenge/9121
 * Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * Singapore sink islands: https://maproulette.org/challenge/3912
