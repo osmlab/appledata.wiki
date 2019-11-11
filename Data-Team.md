@@ -1,5 +1,6 @@
 Below is a list of the team members supporting the mapping projects. 
 
+
 | Name              | Name |
 | ---------------- | ---------------- |
 | [MikeDrop](https://www.openstreetmap.org/user/MikeDrop) | [feta2](https://www.openstreetmap.org/user/feta2)             |
@@ -31,7 +32,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Lars_TheViking](https://www.openstreetmap.org/user/Lars_TheViking) | [trekB001](https://www.openstreetmap.org/user/trekB001) |
 | [venni](https://www.openstreetmap.org/user/venni) | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) |
 | [Sassquatch](https://www.openstreetmap.org/user/Sassquatch) | [RiverBearings](https://www.openstreetmap.org/user/RiverBearings) |
-| [SurferDude1](https://www.openstreetmap.org/user/SurferDude1) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
+| [Plekhanov](https://www.openstreetmap.org/user/Plekhanov) | [geeceeChess](https://www.openstreetmap.org/user/geeceeChess) |
 | [moviebuffAS](https://www.openstreetmap.org/user/moviebuffAS) | [gmeg_sings](https://www.openstreetmap.org/user/gmeg_sings) |
 | [shinnyS](https://www.openstreetmap.org/user/shinnyS) | [crazy_mathi](https://www.openstreetmap.org/user/crazy_mathi) |
 | [k_honey](https://www.openstreetmap.org/user/k_honey) | [sportyAT](https://www.openstreetmap.org/user/sportyAT) |
@@ -306,7 +307,8 @@ Below is a list of the team members supporting the mapping projects.
 [Weisshorn](https://www.openstreetmap.org/user/Weisshorn) | [WestNeuk](https://www.openstreetmap.org/user/WestNeuk) |
 [CerroAlegre](https://www.openstreetmap.org/user/CerroAlegre) | [DotseroCrater](https://www.openstreetmap.org/user/DotseroCrater) |
 [MonoLake](https://www.openstreetmap.org/user/MonoLake) | [MontroseHarbor](https://www.openstreetmap.org/user/MontroseHarbor) |
-[PatioBonito](https://www.openstreetmap.org/user/PatioBonito) | [Plekhanov](https://www.openstreetmap.org/user/Plekhanov) |
+[PatioBonito](https://www.openstreetmap.org/user/PatioBonito) |  |
+ |  |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
