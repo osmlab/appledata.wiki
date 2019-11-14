@@ -27,13 +27,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Burundi Connectivity Check: https://maproulette.org/challenge/9088
-* Burundi Sharp Angle Roads: https://maproulette.org/challenge/9086
 * Burundi Crossing Roads: https://maproulette.org/challenge/9087
 * Burundi Sink Islands & Impossible Routing: https://maproulette.org/challenge/9085
 * Burundi Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9083
 * Burundi Invalid Lanes Tag: https://maproulette.org/challenge/9084
 * Burundi Overlapping Lines: https://maproulette.org/challenge/9089
-* Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
 * Egypt Connectivity Check: https://maproulette.org/challenge/9559
 * Egypt Crossing Roads: https://maproulette.org/challenge/9558
 * Egypt Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9557
@@ -42,7 +40,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Egypt Overlapping Lines: https://maproulette.org/challenge/9560
 * Egypt Road Link Check: https://maproulette.org/challenge/9563
 * Egypt Sink Islands & Impossible Routing: https://maproulette.org/challenge/9556
-* Kenya sharp road angles: https://maproulette.org/browse/challenges/8737
 * Kenya impossible routing: https://maproulette.org/browse/challenges/8734
 * Kenya Connectivity Check: https://maproulette.org/challenge/9640
 * Kenya Crossing Roads: https://maproulette.org/challenge/9638
@@ -63,7 +60,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Nigeria Invalid Lanes Tag: https://maproulette.org/challenge/9322
 * Nigeria Invalid Turn Restrictions: https://maproulette.org/challenge/9324
 * Nigeria Malformed Roundabouts: https://maproulette.org/challenge/9323
-* Nigeria Sharp Angle Roads: https://maproulette.org/challenge/9318
 * Nigeria Sink Islands & Impossible Routing: https://maproulette.org/challenge/9319
 * Reunion Connectivity Check: https://maproulette.org/challenge/9745
 * Reunion Crossing Roads: https://maproulette.org/challenge/9746
@@ -122,7 +118,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brunei Invalid Turn Restrictions: https://maproulette.org/challenge/9511
 * Brunei Road Link Check: https://maproulette.org/challenge/9509
 * Brunei Building-Road Intersections: https://maproulette.org/challenge/9513
-* Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
 * Georgia Floating Edge: https://maproulette.org/challenge/3978	
@@ -146,7 +141,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Indonesia Building-Road Intersections: https://maproulette.org/challenge/9593
 * Indonesia Road Link Check: https://maproulette.org/challenge/9598
 * Indonesia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9589
-* Iran Sharp Angle Roads: https://maproulette.org/challenge/9619
 * Iran Sink Islands & Impossible Routing: https://maproulette.org/challenge/9612
 * Iran Connectivity Check: https://maproulette.org/challenge/9613
 * Iran Crossing Roads: https://maproulette.org/challenge/9611
@@ -600,6 +594,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
 * Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
 * British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
+* Burundi Sharp Angle Roads: https://maproulette.org/challenge/9086
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
@@ -618,11 +613,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
+* Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
 * El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
+* Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981
 * Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
 * Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
 * Greece Crossing Ways: https://maproulette.org/challenge/4191﻿
@@ -651,10 +648,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Iran Sharp Road Angles: https://maproulette.org/challenge/4055/
 * Iran Floating Ways: https://maproulette.org/challenge/4057
 * Iran Crossing Ways: https://maproulette.org/challenge/4058	
+* Iran Sharp Angle Roads: https://maproulette.org/challenge/9619
 * Jamaica Sharp Angle Roads: https://maproulette.org/challenge/4024
 * Jamaica Sink Islands and Impossible Routing: https://maproulette.org/challenge/4021
 * Jamaica Sharp Angle Roads Sep Update: https://maproulette.org/challenge/9295
 * Kenya crossing roads: https://maproulette.org/browse/challenges/8740
+* Kenya sharp road angles: https://maproulette.org/browse/challenges/8737
 * Kenya connectivity check: https://maproulette.org/browse/challenges/8741
 * Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
 * Kuwait Crossing Ways: https://maproulette.org/challenge/4107
@@ -691,6 +690,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Moldova Floating Way Check: https://maproulette.org/challenge/4054/
 * Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
+* Nigeria Sharp Angle Roads: https://maproulette.org/challenge/9318
 * North Macedonia impossible routing: https://maproulette.org/browse/challenges/8765
 * North Macedonia sharp road angles: https://maproulette.org/browse/challenges/8762
 * North Macedonia crossing roads: https://maproulette.org/browse/challenges/8768
