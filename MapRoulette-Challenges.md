@@ -16,7 +16,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 ### Africa
 
 * Fixing protected area tagging in Africa: https://maproulette.org/browse/challenges/10847
-
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
 * Algeria Impossible Routing and Sink Islands: https://maproulette.org/challenge/4096
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
@@ -119,7 +118,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 ### Asia
 
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
-
 * Brunei Connectivity Check: https://maproulette.org/challenge/9514
 * Brunei Invalid Turn Restrictions: https://maproulette.org/challenge/9511
 * Brunei Road Link Check: https://maproulette.org/challenge/9509
@@ -386,7 +384,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 ### Latin America & Caribbean
 
 * Fixing protected area tagging in the Caribbean: https://maproulette.org/browse/challenges/10215
-
 * Anguilla Connectivity Check: https://maproulette.org/challenge/9211
 * Anguilla Impossible Routing: https://maproulette.org/challenge/9210
 * Antigua & Barbuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/9220
