@@ -252,11 +252,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Albania Malformed Roundabouts: https://maproulette.org/challenge/9472
 * Albania Overlapping Lines: https://maproulette.org/challenge/9476
 * Albania Road Link Check: https://maproulette.org/challenge/9473
-* Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
-* Albania Impossible routing: https://maproulette.org/browse/challenges/8630
-* Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
-* Albania crossing roads: https://maproulette.org/browse/challenges/8633
-* Albania Road connectivity: https://maproulette.org/browse/challenges/8635
 * Azores/Madeira Connectivity Check: https://maproulette.org/challenge/9109
 * Azores/Madeira Crossing Roads: https://maproulette.org/challenge/9108
 * Azores/Madeira Floating Ways / Disconnected Roads: https://maproulette.org/challenge/9110
@@ -556,6 +551,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 * Albania Malformed roundabouts: https://maproulette.org/browse/challenges/8631
 * Algeria Sharp Road Angles: https://maproulette.org/challenge/4095﻿
+* Albania Floating or disconnected roads: https://maproulette.org/browse/challenges/8625
+* Albania Impossible routing: https://maproulette.org/browse/challenges/8630
+* Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
+* Albania crossing roads: https://maproulette.org/browse/challenges/8633
+* Albania Road connectivity: https://maproulette.org/browse/challenges/8635
 * Angola Connectivity Check: https://maproulette.org/challenge/4115﻿
 * Angola Impossible Routing and Sink Islands: https://maproulette.org/challenge/4116﻿
 * Angola Floating Ways: https://maproulette.org/challenge/4118﻿	
