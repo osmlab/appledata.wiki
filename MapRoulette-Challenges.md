@@ -273,13 +273,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bosnia and Herzegovina Road Link Check: https://maproulette.org/challenge/9478
 * Bulgaria Sharp Angle Roads: https://maproulette.org/challenge/9091
 * Bulgaria Sink Islands & Impossible Routing: https://maproulette.org/challenge/9095
-* Bulgaria Crossing Roads: https://maproulette.org/challenge/9098
-* Bulgaria Connectivity Check: https://maproulette.org/challenge/9092
-* Bulgaria Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9090
-* Bulgaria Invalid Turn Restrictions: https://maproulette.org/challenge/9093
-* Bulgaria Malformed Roundabouts: https://maproulette.org/challenge/9094
-* Bulgaria Overlapping Lines: https://maproulette.org/challenge/9097
-* Bulgaria Road Link Check: https://maproulette.org/challenge/9096
+* Bulgaria Crossing Roads: https://maproulette.org/challenge/10294
+* Bulgaria Connectivity Check: https://maproulette.org/challenge/10286
+* Bulgaria Floating Ways & Disconnected Roads: https://maproulette.org/challenge/10290
+* Bulgaria Invalid Turn Restrictions: https://maproulette.org/challenge/10304
+* Bulgaria Malformed Roundabouts: https://maproulette.org/challenge/10284
+* Bulgaria Overlapping Lines: https://maproulette.org/challenge/10287
+* Bulgaria Road Link Check: https://maproulette.org/challenge/10303
 * Cyprus Connectivity Check: https://maproulette.org/challenge/9248
 * Cyprus Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9246
 * Cyprus Invalid Lanes Tag: https://maproulette.org/challenge/9249
