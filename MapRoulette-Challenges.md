@@ -377,14 +377,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Anguilla Impossible Routing: https://maproulette.org/challenge/9210
 * Antigua & Barbuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/9220
 * Antigua & Barbuda Road Connectivity: https://maproulette.org/challenge/9221
-* Argentina Crossing Roads: https://maproulette.org/challenge/9460
+* Argentina Crossing Roads: https://maproulette.org/challenge/10263
 * Argentina Floating Ways and Disconnected Roads: https://maproulette.org/challenge/9461
-* Argentina Invalid Turn Restrictions: https://maproulette.org/challenge/9466
+* Argentina Invalid Turn Restrictions: https://maproulette.org/challenge/10270
 * Argentina Malformed Roundabouts: https://maproulette.org/challenge/9464
 * Argentina Building-Road Intersections	https://maproulette.org/challenge/9465
 * Argentina Connectivity Check: https://maproulette.org/challenge/9459
-* Argentina Overlapping Lines: https://maproulette.org/challenge/9457
-* Argentina Sink Islands & Impossible Routing: https://maproulette.org/challenge/9458
+* Argentina Overlapping Lines: https://maproulette.org/challenge/10264
+* Argentina Sink Islands & Impossible Routing: https://maproulette.org/challenge/10259
 * Argentina Coastline Check: https://maproulette.org/challenge/8252
 * Aruba Sharp Road Angles: https://maproulette.org/challenge/9207
 * Aruba Connectivity Check: https://maproulette.org/challenge/9208
@@ -402,14 +402,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bermuda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9230
 * Bolivia Building-Road Intersections: https://maproulette.org/challenge/9493
 * Bolivia Connectivity Check: https://maproulette.org/challenge/9494
-* Bolivia Crossing Roads: https://maproulette.org/challenge/9497
-* Bolivia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9487
-* Bolivia Invalid Turn Restrictions: https://maproulette.org/challenge/9491
+* Bolivia Crossing Roads: https://maproulette.org/challenge/10360
+* Bolivia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/10358
+* Bolivia Invalid Turn Restrictions: https://maproulette.org/challenge/10366
 * Bolivia Malformed Roundabouts: https://maproulette.org/challenge/9492
-* Bolivia Overlapping Lines: https://maproulette.org/challenge/9496
-* Bolivia Road Link Check: https://maproulette.org/challenge/9495
+* Bolivia Overlapping Lines: https://maproulette.org/challenge/10359
+* Bolivia Road Link Check: https://maproulette.org/challenge/10356
 * Bolivia Sharp Angle Roads: https://maproulette.org/challenge/9489
-* Bolivia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9490
+* Bolivia Sink Islands & Impossible Routing: https://maproulette.org/challenge/10357
 * Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
 * Brazil Connectivity Check: https://maproulette.org/challenge/9500
 * Brazil Invalid Turn Restrictions: https://maproulette.org/challenge/9506
