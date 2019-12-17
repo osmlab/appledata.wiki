@@ -308,6 +308,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Road Links: https://maproulette.org/challenge/3980	
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
+* Greece -- latest challenges: https://maproulette.org/browse/projects/38853
 * Greece Connectivity Check: https://maproulette.org/challenge/9583
 * Greece Crossing Roads: https://maproulette.org/challenge/9585
 * Greece Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9579
@@ -348,7 +349,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * North Macedonia Overlapping Lines: https://maproulette.org/challenge/9696
 * North Macedonia Road Link Check: https://maproulette.org/challenge/9689
 * North Macedonia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9694
-* Romania Building-Road Intersections: https://maproulette.org/challenge/9749
+* Romania -- latest challenges: https://maproulette.org/browse/projects/38878
 * Romania Invalid Turn Restrictions: https://maproulette.org/challenge/9757
 * Romania Malformed Roundabouts: https://maproulette.org/challenge/9756
 * Romania Overlapping Lines: https://maproulette.org/challenge/9751
@@ -363,6 +364,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Serbia Building-Road Intersections: https://maproulette.org/challenge/9777
 * Serbia Invalid Turn Restrictions: https://maproulette.org/challenge/9775
 * Serbia Overlapping Lines: https://maproulette.org/challenge/9783
+* Ukraine -- latest challenges: https://maproulette.org/browse/projects/38879
 * Ukraine Building-Road Intersections: https://maproulette.org/challenge/9818
 * Ukraine Invalid Turn Restrictions: https://maproulette.org/challenge/9825
 * Ukraine Malformed Roundabouts: https://maproulette.org/challenge/9824
@@ -463,14 +465,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Dominican Republic Invalid Turn Restrictions: https://maproulette.org/challenge/9256
 * Dominican Republic Malformed Roundabouts: https://maproulette.org/challenge/9259
 * Dominican Republic Connectivity Check: https://maproulette.org/challenge/9260
-* Ecuador Crossing Roads: https://maproulette.org/challenge/9553
-* Ecuador Overlapping Lines: https://maproulette.org/challenge/9555
-* Ecuador Connectivity Check: https://maproulette.org/challenge/9552
+* Ecuador -- latest challenges: https://maproulette.org/browse/projects/38883
 * Ecuador Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9546
-* Ecuador Invalid Turn Restrictions: https://maproulette.org/challenge/9551
-* Ecuador Malformed Roundabouts: https://maproulette.org/challenge/9549
 * Ecuador Sink Islands & Impossible Routing: https://maproulette.org/challenge/9545
-* Ecuador Building-Road Intersections: https://maproulette.org/challenge/9548
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
@@ -499,7 +496,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Martinique Malformed Roundabouts: https://maproulette.org/challenge/9311
 * Martinique Sharp Angle Roads: https://maproulette.org/challenge/9313
 * Martinique Sink Islands & Impossible Routing: https://maproulette.org/challenge/9316
-* Mexico Building-Road Intersections: https://maproulette.org/challenge/9681
+* Mexico -- latest challenges: https://maproulette.org/browse/projects/38855
 * Mexico Connectivity Check: https://maproulette.org/challenge/9677
 * Mexico Crossing Roads: https://maproulette.org/challenge/9678
 * Mexico Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9684
@@ -513,6 +510,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
+* Panama -- latest challenges: https://maproulette.org/browse/projects/38877
+* Peru -- latest challenges: https://maproulette.org/browse/projects/38881
 * Peru Building-Road Intersections: https://maproulette.org/challenge/9719
 * Peru Connectivity Check: https://maproulette.org/challenge/9723
 * Peru Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9718
