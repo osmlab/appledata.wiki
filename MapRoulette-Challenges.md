@@ -262,14 +262,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia Overlapping Lines: https://maproulette.org/challenge/10359
 * Bolivia Road Link Check: https://maproulette.org/challenge/10356
 * Bolivia Sink Islands & Impossible Routing: https://maproulette.org/challenge/10357
-* Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
-* Brazil Invalid Turn Restrictions: https://maproulette.org/challenge/9506
+* Brazil - all active challenges: https://maproulette.org/browse/projects/38970
+* Brazil Disconnected or floating roads: https://maproulette.org/browse/challenges/8649 
+* Brazil Road Connectivity Problems: https://maproulette.org/browse/challenges/8657
+* Brazil Routing Problems: https://maproulette.org/browse/challenges/8655
 * Brazil Overlapping Lines: https://maproulette.org/challenge/9499
-* Brazil Sink Islands & Impossible Routing: https://maproulette.org/challenge/9501
 * Brazil unmapped cities: https://maproulette.org/challenge/3867
 * Brazil Coastline Check: https://maproulette.org/challenge/8267
-* Brazil Disconnected or floating roads: https://maproulette.org/browse/challenges/8649 
-* Brazil Crossing roads: https://maproulette.org/browse/challenges/8659 
+* Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
+* Brazil Invalid Turn Restrictions: https://maproulette.org/challenge/9506
 * Chile Building-Road Intersections: https://maproulette.org/challenge/9521
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
 * Chile Coastline Check: https://maproulette.org/challenge/8259
@@ -362,8 +363,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil overlapping ways: https://maproulette.org/mr3/challenge/3668
 * Brazil building-road intersection: https://maproulette.org/mr3/challenge/3669
 * Brazil Impossible routing areas: https://maproulette.org/browse/challenges/8655 
+* Brazil Sink Islands & Impossible Routing: https://maproulette.org/challenge/9501
 * British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
 * Burundi Sharp Angle Roads: https://maproulette.org/challenge/9086
+* Brazil Crossing roads: https://maproulette.org/browse/challenges/8659 
 * Chile road links: https://maproulette.org/mr3/challenge/3574
 * Chile building-road intersections: https://maproulette.org/mr3/challenge/3459
 * Colombia road link check: https://maproulette.org/mr3/browse/challenges/3355
