@@ -254,7 +254,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia Overlapping Lines: https://maproulette.org/challenge/10359
 * Bolivia Road Link Check: https://maproulette.org/challenge/10356
 * Bolivia Sink Islands & Impossible Routing: https://maproulette.org/challenge/10357
-* Brazil - all active challenges: https://maproulette.org/browse/projects/38970
+* Brazil -- all active challenges: https://maproulette.org/browse/projects/38970
 * Brazil Disconnected or floating roads: https://maproulette.org/browse/challenges/8649 
 * Brazil Road Connectivity Problems: https://maproulette.org/browse/challenges/8657
 * Brazil Routing Problems: https://maproulette.org/browse/challenges/8655
@@ -264,8 +264,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
 * Brazil Invalid Turn Restrictions: https://maproulette.org/challenge/9506
 * Chile -- latest challenges: https://maproulette.org/browse/projects/38876
-* Colombia Crossing Roads: https://maproulette.org/challenge/9526
-* Colombia Coastline Check: https://maproulette.org/challenge/8251
+* Colombia -- latest challenges: https://maproulette.org/browse/projects/38984
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Ecuador -- latest challenges: https://maproulette.org/browse/projects/38883
 * Ecuador Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9546
@@ -363,6 +362,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Colombia sharp road angles: https://maproulette.org/mr3/browse/challenges/3358
 * Colombia overlapping ways: https://maproulette.org/mr3/challenge/3506/
 * Colombia building-road intersections: https://maproulette.org/mr3/browse/challenges/3389
+* Colombia Coastline Check: https://maproulette.org/challenge/8251
+* Colombia Crossing Roads: https://maproulette.org/challenge/9526
 * Costa Rica overlapping ways: https://maproulette.org/mr3/challenge/3580
 * Costa Rica sharp road angles: https://maproulette.org/mr3/challenge/3579
 * Cuba Sink Islands and Impossible Routing https://maproulette.org/challenge/4018
