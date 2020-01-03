@@ -294,12 +294,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Panama -- all latest challenges: https://maproulette.org/browse/projects/38877
 * Peru -- all latest challenges: https://maproulette.org/browse/projects/38881
-* Peru Connectivity Check: https://maproulette.org/challenge/9723
-* Peru Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9718
-* Peru Invalid Turn Restrictions: https://maproulette.org/challenge/9727
-* Peru Malformed Roundabouts: https://maproulette.org/challenge/9728
-* Peru Overlapping Lines: https://maproulette.org/challenge/9721
-* Peru Road Link Check: https://maproulette.org/challenge/9726
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
 * Saint Lucia Connectivity Check: https://maproulette.org/challenge/9307
 * Suriname Coastline Check: https://maproulette.org/challenge/8266
@@ -473,6 +467,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Panama road links: https://maproulette.org/mr3/challenge/3671
 * Peru road links: https://maproulette.org/mr3/challenge/3555/
 * Peru sharp road angles: https://maproulette.org/mr3/challenge/3553
+* Peru Connectivity Check: https://maproulette.org/challenge/9723
+* Peru Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9718
+* Peru Invalid Turn Restrictions: https://maproulette.org/challenge/9727
+* Peru Malformed Roundabouts: https://maproulette.org/challenge/9728
+* Peru Overlapping Lines: https://maproulette.org/challenge/9721
+* Peru Road Link Check: https://maproulette.org/challenge/9726
 * Philippines Malformed roundabouts: https://maproulette.org/browse/challenges/8809
 * Philippines Invalid turn restriction: https://maproulette.org/browse/challenges/8815
 * Romania Crossing roads: https://maproulette.org/browse/challenges/8831
