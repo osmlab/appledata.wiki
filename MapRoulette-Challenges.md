@@ -154,8 +154,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Albania Malformed Roundabouts: https://maproulette.org/challenge/9472
 * Azores/Madeira Crossing Roads: https://maproulette.org/challenge/9108
 * Azores/Madeira Malformed Roundabouts: https://maproulette.org/challenge/9112
-* Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
-* Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
+* Belarus -- all active challenges: https://maproulette.org/browse/projects/38978
 * Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
 * Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
 * Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
@@ -277,6 +276,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
 * Guadeloupe Sink Islands & Impossible Routing: https://maproulette.org/challenge/9266
+* Guatemala -- all active challenges: https://maproulette.org/browse/projects/38977
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
 * Martinique Connectivity Check: https://maproulette.org/challenge/9312
 * Martinique Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9315
@@ -335,6 +335,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Aruba Sink Islands and Impossible Routing: https://maproulette.org/challenge/4015
 * Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
+* Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
+* Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
 * Belize Sink Islands and Impossible Routing: https://maproulette.org/challenge/4017
 * Bermuda Impossible Routing and Sink Islands: https://maproulette.org/challenge/4080
 * Bolivia road links: https://maproulette.org/mr3/challenge/3675
