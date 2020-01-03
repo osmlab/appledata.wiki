@@ -292,10 +292,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Mexico Sink Islands & Impossible Routing: https://maproulette.org/challenge/9676
 * Mexico overlapping ways: https://maproulette.org/mr3/browse/challenges/3631
 * Mexico building-road intersections: https://maproulette.org/mr3/browse/challenges/3633
+* Nicaragua -- all latest challenges: https://maproulette.org/browse/projects/38975
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
-* Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
-* Panama -- latest challenges: https://maproulette.org/browse/projects/38877
-* Peru -- latest challenges: https://maproulette.org/browse/projects/38881
+* Panama -- all latest challenges: https://maproulette.org/browse/projects/38877
+* Peru -- all latest challenges: https://maproulette.org/browse/projects/38881
 * Peru Connectivity Check: https://maproulette.org/challenge/9723
 * Peru Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9718
 * Peru Invalid Turn Restrictions: https://maproulette.org/challenge/9727
@@ -457,6 +457,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Moldova Floating Way Check: https://maproulette.org/challenge/4054/
 * Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
+* Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
 * Nigeria Sharp Angle Roads: https://maproulette.org/challenge/9318
 * North Macedonia impossible routing: https://maproulette.org/browse/challenges/8765
 * North Macedonia sharp road angles: https://maproulette.org/browse/challenges/8762
