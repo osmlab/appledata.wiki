@@ -59,12 +59,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Togo Sink Islands and Impossible Routing: https://maproulette.org/challenge/8048
 * Tunisia Malformed Roundabouts: https://maproulette.org/challenge/9804
 * Tunisia Invalid lanes: https://maproulette.org/browse/challenges/8885
-* Uganda Invalid turn restriction: https://maproulette.org/browse/challenges/8901
-* Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
-* Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
-* Uganda Malformed roundabouts: https://maproulette.org/browse/challenges/8899
-* Uganda Connectivity Check: https://maproulette.org/challenge/9808
-* Uganda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9810
+* Uganda -- all latest challenges: https://maproulette.org/browse/projects/38973
 
 <a name="asia"/>
 
@@ -219,7 +214,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania Malformed Roundabouts: https://maproulette.org/challenge/9756
 * Romania Overlapping Lines: https://maproulette.org/challenge/9751
 * Russia Crossing Roads: https://maproulette.org/challenge/9346
-* Russia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9342
 * Russia Invalid Lanes Tag: https://maproulette.org/challenge/9347
 * Russia Sharp Angle Roads: https://maproulette.org/challenge/9345
 * Russia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9340
@@ -379,6 +373,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
 * Cyprus Connectivity Check: https://maproulette.org/challenge/4145
 * Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
+* Denmark road link check: https://maproulette.org/mr3/browse/challenges/3426/
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
 * Denmark Connectivity Check: https://maproulette.org/challenge/4089	
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
@@ -480,11 +475,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania Floating and disconnected roads: https://maproulette.org/browse/challenges/8840
 * Romania Sharp angles: https://maproulette.org/browse/challenges/8834
 * Romania Road connectivity check: https://maproulette.org/browse/challenges/8832
+* Romania Road connectivity check: https://maproulette.org/browse/challenges/10821
 * Romania Road links: https://maproulette.org/browse/challenges/8835
 * Romania Routing problems: https://maproulette.org/browse/challenges/8829
 * Romania Invalid turn restriction: https://maproulette.org/browse/challenges/8838
 * Romania Malformed roundabouts: https://maproulette.org/browse/challenges/8837
 * Romania Invalid lanes: https://maproulette.org/browse/challenges/8836
+* Russia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9342
 * Serbia Floating and Disconnected Roads - Sept 2019: https://maproulette.org/challenge/9119
 * Serbia Impossible Routing and Sink Islands - Sept 2019: https://maproulette.org/challenge/9122
 * Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
@@ -508,6 +505,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Togo Sharp Angle Roads: https://maproulette.org/challenge/8051
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Tunisia Connectivity Check: https://maproulette.org/challenge/9802
+* Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
+* Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
+* Uganda Invalid turn restriction: https://maproulette.org/browse/challenges/8901
+* Uganda Malformed roundabouts: https://maproulette.org/browse/challenges/8899
+* Uganda Connectivity Check: https://maproulette.org/challenge/9808
+* Uganda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9810
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
