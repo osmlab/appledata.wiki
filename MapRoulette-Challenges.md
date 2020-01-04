@@ -200,6 +200,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Malta Malformed Roundabouts: https://maproulette.org/challenge/9102
 * Malta Overlapping Lines: https://maproulette.org/challenge/9104
 * Malta Sink Islands & Impossible Routing: https://maproulette.org/challenge/9101
+* Moldova -- all active challenges: https://maproulette.org/browse/projects/38995
 * Montenegro Connectivity Check: https://maproulette.org/challenge/9699
 * Montenegro Crossing Roads: https://maproulette.org/challenge/9704
 * Montenegro Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9701
