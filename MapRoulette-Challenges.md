@@ -248,13 +248,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bahamas Invalid Turn Restrictions: https://maproulette.org/challenge/9227
 * Bahamas Malformed Roundabouts: https://maproulette.org/challenge/9224
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
-* Bolivia Crossing Roads: https://maproulette.org/challenge/10360
-* Bolivia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/10358
-* Bolivia Invalid Turn Restrictions: https://maproulette.org/challenge/10366
-* Bolivia Malformed Roundabouts: https://maproulette.org/challenge/9492
-* Bolivia Overlapping Lines: https://maproulette.org/challenge/10359
-* Bolivia Road Link Check: https://maproulette.org/challenge/10356
-* Bolivia Sink Islands & Impossible Routing: https://maproulette.org/challenge/10357
+* Bolivia -- all active challenges: https://maproulette.org/browse/projects/38986
 * Brazil -- all active challenges: https://maproulette.org/browse/projects/38970
 * Brazil Disconnected or floating roads: https://maproulette.org/browse/challenges/8649 
 * Brazil Road Connectivity Problems: https://maproulette.org/browse/challenges/8657
