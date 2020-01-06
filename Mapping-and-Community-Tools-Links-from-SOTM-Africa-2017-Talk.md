@@ -37,6 +37,7 @@ At State of the Map Africa 2017, Apple presented a talk called "Advanced editing
 | [MapCSS Style Repository](https://josm.openstreetmap.de/wiki/Styles) | The JOSM stylesheet web page | |
 | [MapCSS Eval Statements](http://wiki.openstreetmap.org/wiki/MapCSS/0.2/eval) | Guide to eval statements, which let you do more in-depth queries of map data | |
 | [MapCSS 0.1](http://wiki.openstreetmap.org/wiki/MapCSS/0.1) | Guide to the initial version of MapCSS| |
+| [Apple's Validation Paint Style](https://github.com/osmlab/appledata/wiki/Inline-Validation-Paint-Style-Information) | A paint style created by Apple that you can use to find errors in OSM data quickly | |
 | **Road Networks:** | | |
 | [OSM Highway Tag Guide](http://wiki.openstreetmap.org/wiki/Key:highway) | OSM Highway tag usage and guidelines | |
 | [Africa Highway Tag Wiki](http://wiki.openstreetmap.org/wiki/Highway_Tag_Africa) | Highway tags as particular to Africa | |
