@@ -48,7 +48,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Road connectivity check: https://maproulette.org/browse/challenges/8861
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
 * Tanzania Impossible Routing and Sink Islands: https://maproulette.org/challenge/4112
-* Tanzania Crossing Ways: https://maproulette.org/challenge/4113﻿
 * Tanzania Connectivity Check: https://maproulette.org/challenge/4114﻿
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
@@ -502,6 +501,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Sri Lanka road links: https://maproulette.org/mr3/challenge/3747
 * Taiwan Sharp Angle Roads: https://maproulette.org/challenge/4212﻿
 * Tanzania sharp road angles: https://maproulette.org/challenge/3805
+* Tanzania Crossing Ways: https://maproulette.org/challenge/4113﻿
 * Togo Sharp Angle Roads: https://maproulette.org/challenge/8051
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Tunisia Connectivity Check: https://maproulette.org/challenge/9802
