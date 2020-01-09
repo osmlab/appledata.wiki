@@ -265,6 +265,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Guadeloupe Sink Islands & Impossible Routing: https://maproulette.org/challenge/9266
 * Guatemala -- all active challenges: https://maproulette.org/browse/projects/38977
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
+* Haiti -- all active challenges: https://maproulette.org/browse/projects/39078
 * Martinique Connectivity Check: https://maproulette.org/challenge/9312
 * Martinique Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9315
 * Mexico -- latest challenges: https://maproulette.org/browse/projects/38855
