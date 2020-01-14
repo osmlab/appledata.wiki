@@ -110,13 +110,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore connectivity check: https://maproulette.org/challenge/3911
 * Singapore building-road intersections: https://maproulette.org/challenge/3910
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
-* Sri Lanka Connectivity Check: https://maproulette.org/challenge/9658
-* Sri Lanka Crossing Roads: https://maproulette.org/challenge/9655
-* Sri Lanka Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9659
-* Sri Lanka Invalid Turn Restrictions: https://maproulette.org/challenge/9663
+* Sri Lanka -- all active challenges: https://maproulette.org/browse/projects/39135
 * Sri Lanka Malformed Roundabouts: https://maproulette.org/challenge/9662
-* Sri Lanka Road Link Check: https://maproulette.org/challenge/9664
-* Sri Lanka Sink Islands & Impossible Routing: https://maproulette.org/challenge/9654
 * Taiwan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4211﻿
 * Taiwan Floating Ways: https://maproulette.org/challenge/4213
 * Taiwan Crossing Ways: https://maproulette.org/challenge/4214
@@ -495,6 +490,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
+* Sri Lanka Connectivity Check: https://maproulette.org/challenge/9658
+* Sri Lanka Crossing Roads: https://maproulette.org/challenge/9655
+* Sri Lanka Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9659
+* Sri Lanka Invalid Turn Restrictions: https://maproulette.org/challenge/9663
+* Sri Lanka Road Link Check: https://maproulette.org/challenge/9664
+* Sri Lanka Sink Islands & Impossible Routing: https://maproulette.org/challenge/9654
 * Sri Lanka building-road intersections: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka overlapping ways: https://maproulette.org/mr3/challenge/3748
 * Sri Lanka sharp road angles: https://maproulette.org/mr3/challenge/3746
