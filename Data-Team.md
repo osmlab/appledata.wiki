@@ -207,7 +207,7 @@ Below is a list of the team members supporting the mapping projects.
 [Matterhorn25](https://www.openstreetmap.org/user/Matterhorn25) | [BlueMountains](https://www.openstreetmap.org/user/BlueMountains) |
 [LakeVouliagmeni](https://www.openstreetmap.org/user/LakeVouliagmeni) | [CannonBeach](https://www.openstreetmap.org/user/CannonBeach) |
 [Laugavegur35](https://www.openstreetmap.org/user/Laugavegur35) | [MountKatahdin](https://www.openstreetmap.org/user/MountKatahdin) |
-[LittleSi](https://www.openstreetmap.org/user/LittleSi) | [Pellissippi](https://www.openstreetmap.org/user/Pellissippi) | 
+[LittleSi](https://www.openstreetmap.org/user/LittleSi) | [ZilkerPark](https://www.openstreetmap.org/user/ZilkerPark) | 
 [HoosierPrairie](https://www.openstreetmap.org/user/HoosierPrairie) | [SummitLake](https://www.openstreetmap.org/user/SummitLake) |
 [Vesturbaer](https://www.openstreetmap.org/user/Vesturbaer) | [CanalBelt](https://www.openstreetmap.org/user/CanalBelt) | 
 [TeahupoO1](https://www.openstreetmap.org/user/TeahupoO1) | [AlumRock](https://www.openstreetmap.org/user/AlumRock) |
