@@ -171,12 +171,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
 * Greece -- latest challenges: https://maproulette.org/browse/projects/38853
-* Greece Connectivity Check: https://maproulette.org/challenge/9583
-* Greece Crossing Roads: https://maproulette.org/challenge/9585
-* Greece Building-Road Intersections: https://maproulette.org/challenge/9582
-* Greece Invalid Turn Restrictions: https://maproulette.org/challenge/9580
-* Greece Sharp Road Angles: https://maproulette.org/challenge/4190﻿
-* Greece Malformed Roundabouts: https://maproulette.org/challenge/9584
 * Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
 * Kosovo impossible routing: https://maproulette.org/browse/challenges/8937
 * Kosovo crossing roads: https://maproulette.org/browse/challenges/8934
@@ -359,6 +353,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
 * Greece Crossing Ways: https://maproulette.org/challenge/4191﻿
 * Greece Floating and Disconnected Roads: https://maproulette.org/challenge/4192﻿
+* Greece Connectivity Check: https://maproulette.org/challenge/9583
+* Greece Crossing Roads: https://maproulette.org/challenge/9585
+* Greece Building-Road Intersections: https://maproulette.org/challenge/9582
+* Greece Invalid Turn Restrictions: https://maproulette.org/challenge/9580
+* Greece Sharp Road Angles: https://maproulette.org/challenge/4190﻿
+* Greece Malformed Roundabouts: https://maproulette.org/challenge/9584
 * Grenada Impossible Routing and Sink Islands: https://maproulette.org/challenge/4079
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
