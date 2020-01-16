@@ -243,6 +243,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9546
 * Ecuador Sink Islands & Impossible Routing: https://maproulette.org/challenge/9545
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
+* El Salvador -- all active challenges https://maproulette.org/browse/projects/38985 
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
 * Guadeloupe Sink Islands & Impossible Routing: https://maproulette.org/challenge/9266
