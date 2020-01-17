@@ -147,15 +147,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
 * Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
 * Bosnia and Herzegovina Road Link Check: https://maproulette.org/challenge/9478
-* Bulgaria Sharp Angle Roads: https://maproulette.org/challenge/9091
-* Bulgaria Sink Islands & Impossible Routing: https://maproulette.org/challenge/9095
-* Bulgaria Crossing Roads: https://maproulette.org/challenge/10294
-* Bulgaria Connectivity Check: https://maproulette.org/challenge/10286
-* Bulgaria Floating Ways & Disconnected Roads: https://maproulette.org/challenge/10290
-* Bulgaria Invalid Turn Restrictions: https://maproulette.org/challenge/10304
-* Bulgaria Malformed Roundabouts: https://maproulette.org/challenge/10284
-* Bulgaria Overlapping Lines: https://maproulette.org/challenge/10287
-* Bulgaria Road Link Check: https://maproulette.org/challenge/10303
+* Bulgaria -- all active challenges: https://maproulette.org/browse/projects/39165
 * Cyprus Connectivity Check: https://maproulette.org/challenge/9248
 * Denmark Connectivity Check: https://maproulette.org/challenge/9540
 * Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
@@ -318,6 +310,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil Sink Islands & Impossible Routing: https://maproulette.org/challenge/9501
 * British Virgin Islands: Impossible Routing and Sink Islands: https://maproulette.org/challenge/4087
 * Burundi Sharp Angle Roads: https://maproulette.org/challenge/9086
+* Bulgaria Sink Islands & Impossible Routing: https://maproulette.org/challenge/9095
+* Bulgaria Crossing Roads: https://maproulette.org/challenge/10294
+* Bulgaria Connectivity Check: https://maproulette.org/challenge/10286
+* Bulgaria Floating Ways & Disconnected Roads: https://maproulette.org/challenge/10290
+* Bulgaria Invalid Turn Restrictions: https://maproulette.org/challenge/10304
+* Bulgaria Malformed Roundabouts: https://maproulette.org/challenge/10284
+* Bulgaria Overlapping Lines: https://maproulette.org/challenge/10287
+* Bulgaria Sharp Angle Roads: https://maproulette.org/challenge/9091
+* Bulgaria Road Link Check: https://maproulette.org/challenge/10303
 * Brazil Crossing roads: https://maproulette.org/browse/challenges/8659 
 * Chile Building-Road Intersections: https://maproulette.org/challenge/9521
 * Chile sharp road angles: https://maproulette.org/mr3/challenge/3573/
