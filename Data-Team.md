@@ -46,7 +46,6 @@ Below is a list of the team members supporting the mapping projects.
 | [movie_fan_sal](https://www.openstreetmap.org/user/movie_fan_sal) | [JPDrives](https://www.openstreetmap.org/user/JPDrives) |
 | [yaya_B](https://www.openstreetmap.org/user/yaya_B) | [guzzle123](https://www.openstreetmap.org/user/guzzle123) |
 | [stand_it](https://www.openstreetmap.org/user/stand_it) | [Mr_Atlas](https://www.openstreetmap.org/user/Mr_Atlas) |
-| [galileo_01](https://www.openstreetmap.org/user/galileo_01) | [Goatosm](https://www.openstreetmap.org/user/Goatosm) |
 | [GazEddyr](https://www.openstreetmap.org/user/GazEddyr) | [knight_moves](https://www.openstreetmap.org/user/knight_moves) |
 | [CR_cooks](https://www.openstreetmap.org/user/CR_cooks) | [tony_hny](https://www.openstreetmap.org/user/tony_hny) |
 | [rajeevMaps](https://www.openstreetmap.org/user/rajeevMaps) | [PaintItRed](https://www.openstreetmap.org/user/PaintItRed) |
@@ -330,6 +329,7 @@ Below is a list of the team members supporting the mapping projects.
 [Dorsoduro](https://www.openstreetmap.org/user/Dorsoduro) | [IsleofSkye9](https://www.openstreetmap.org/user/IsleofSkye9) |
 [ObRiver](https://www.openstreetmap.org/user/ObRiver) | [DrakePassage](https://www.openstreetmap.org/user/DrakePassage) |
 [Holosiivskyi](https://www.openstreetmap.org/user/Holosiivskyi) | [JebelJais](https://www.openstreetmap.org/user/JebelJais) |
+| [galileo_01](https://www.openstreetmap.org/user/galileo_01) |  |
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
