@@ -64,14 +64,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong Invalid lanes: https://maproulette.org/browse/challenges/9273
 * Hong Kong Invalid turn restriction: https://maproulette.org/browse/challenges/9271
 * Hong Kong building-road intersections: https://maproulette.org/challenge/3909
-* Indonesia Connectivity Check: https://maproulette.org/challenge/9591
-* Indonesia Crossing Roads: https://maproulette.org/challenge/9592
-* Indonesia Invalid Turn Restrictions: https://maproulette.org/challenge/9599
-* Indonesia Malformed Roundabouts: https://maproulette.org/challenge/9595
-* Indonesia Overlapping Lines: https://maproulette.org/challenge/9590
-* Indonesia Building-Road Intersections: https://maproulette.org/challenge/9593
-* Indonesia Road Link Check: https://maproulette.org/challenge/9598
-* Indonesia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9589
+* Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
 * Iran Connectivity Check: https://maproulette.org/challenge/9613
 * Iran Crossing Roads: https://maproulette.org/challenge/9611
 * Iran Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9617
@@ -79,6 +72,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Iran Road Link Check: https://maproulette.org/challenge/9615
 * Iran Building-Road Intersections: https://maproulette.org/challenge/9616
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
+* Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
 * Malaysia Building-Road Intersections: https://maproulette.org/challenge/9711
 * Malaysia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9712
 * Malaysia Invalid Turn Restrictions: https://maproulette.org/challenge/9717
@@ -193,15 +187,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 * Fixing protected area tagging in the Caribbean: https://maproulette.org/browse/challenges/10215
 * Anguilla Connectivity Check: https://maproulette.org/challenge/9211
-* Argentina Crossing Roads: https://maproulette.org/challenge/10263
-* Argentina Floating Ways and Disconnected Roads: https://maproulette.org/challenge/9461
-* Argentina Invalid Turn Restrictions: https://maproulette.org/challenge/10270
-* Argentina Malformed Roundabouts: https://maproulette.org/challenge/9464
-* Argentina Building-Road Intersections	https://maproulette.org/challenge/9465
-* Argentina Connectivity Check: https://maproulette.org/challenge/9459
-* Argentina Overlapping Lines: https://maproulette.org/challenge/10264
-* Argentina Sink Islands & Impossible Routing: https://maproulette.org/challenge/10259
-* Argentina Coastline Check: https://maproulette.org/challenge/8252
+* Argentina -- all active challenges https://maproulette.org/browse/projects/39170
 * Aruba Sharp Road Angles: https://maproulette.org/challenge/9207
 * Aruba Invalid Turn Restrictions: https://maproulette.org/challenge/9206
 * Bahamas Crossing Roads: https://maproulette.org/challenge/9225
