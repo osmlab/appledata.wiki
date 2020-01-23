@@ -39,14 +39,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Reunion Overlapping Lines: https://maproulette.org/challenge/9748
 * Reunion Building-Road Intersections: https://maproulette.org/challenge/9743
 * Rwanda Crossing Roads: https://maproulette.org/challenge/9764
-* South Africa Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9841
-* South Africa Invalid Turn Restrictions: https://maproulette.org/challenge/9846
-* South Africa Malformed Roundabouts: https://maproulette.org/challenge/9845
-* South Africa Overlapping Lines: https://maproulette.org/challenge/9842
-* South Africa Road Link Check: https://maproulette.org/challenge/9844
-* South Africa Routing problems: https://maproulette.org/browse/challenges/8855
-* South Africa Road connectivity check: https://maproulette.org/browse/challenges/8861
-* Tanzania -- all active challenges: https://maproulette.org/admin/project/39141
+* South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
+* Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
 * Togo Floating Roads: https://maproulette.org/challenge/8050﻿
@@ -184,10 +178,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Montenegro Sharp Angle Roads: https://maproulette.org/challenge/9702
 * Montenegro Sink Islands & Impossible Routing: https://maproulette.org/challenge/9705
 * Romania -- latest challenges: https://maproulette.org/browse/projects/38878
-* Russia Crossing Roads: https://maproulette.org/challenge/9346
-* Russia Invalid Lanes Tag: https://maproulette.org/challenge/9347
-* Russia Sharp Angle Roads: https://maproulette.org/challenge/9345
-* Russia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9340
+* Russia -- latest challenges: https://maproulette.org/browse/projects/38972
 * Serbia -- latest challenges: https://maproulette.org/browse/projects/39136
 * Serbia Building-Road Intersections: https://maproulette.org/challenge/9777
 * Ukraine -- latest challenges: https://maproulette.org/browse/projects/38879
@@ -489,6 +480,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
 * South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
+* South Africa Malformed Roundabouts: https://maproulette.org/challenge/9845
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
