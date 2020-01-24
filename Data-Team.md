@@ -329,7 +329,35 @@ Below is a list of the team members supporting the mapping projects.
 [Dorsoduro](https://www.openstreetmap.org/user/Dorsoduro) | [IsleofSkye9](https://www.openstreetmap.org/user/IsleofSkye9) |
 [ObRiver](https://www.openstreetmap.org/user/ObRiver) | [DrakePassage](https://www.openstreetmap.org/user/DrakePassage) |
 [Holosiivskyi](https://www.openstreetmap.org/user/Holosiivskyi) | [JebelJais](https://www.openstreetmap.org/user/JebelJais) |
-| [galileo_01](https://www.openstreetmap.org/user/galileo_01) |  |
+| [galileo_01](https://www.openstreetmap.org/user/galileo_01) | [AllisonRoad](https://www.openstreetmap.org/user/AllisonRoad) |
+| [AlQuoz](https://www.openstreetmap.org/user/AlQuoz) | [SozhRiver](https://www.openstreetmap.org/user/SozhRiver) |
+| [DnieperBasin](https://www.openstreetmap.org/user/DnieperBasin) | [Blachernae](https://www.openstreetmap.org/user/Blachernae) |
+| [Chemeketa](https://www.openstreetmap.org/user/Chemeketa) | [GornergratMnt](https://www.openstreetmap.org/user/GornergratMnt) |
+| [AmalfiCoast](https://www.openstreetmap.org/user/AmalfiCoast) | [BlueLagoon2](https://www.openstreetmap.org/user/BlueLagoon2) |
+| [GlenwoodCanyon](https://www.openstreetmap.org/user/GlenwoodCanyon) | [GoldenGatePark](https://www.openstreetmap.org/user/GoldenGatePark) |
+| [AngleTarn](https://www.openstreetmap.org/user/AngleTarn) | [Georgestown](https://www.openstreetmap.org/user/Georgestown) |
+| [ColdWater](https://www.openstreetmap.org/user/ColdWater) | [GasWorksPark](https://www.openstreetmap.org/user/GasWorksPark) |
+| [Bluemlisalp](https://www.openstreetmap.org/user/Bluemlisalp) | [ForsythPark](https://www.openstreetmap.org/user/ForsythPark) |
+| [ChapmansPeak](https://www.openstreetmap.org/user/ChapmansPeak) | [GangnamDistrict](https://www.openstreetmap.org/user/GangnamDistrict) |
+| [BackBay](https://www.openstreetmap.org/user/BackBay) | [Annobon](https://www.openstreetmap.org/user/Annobon) |
+| [Faxafloi](https://www.openstreetmap.org/user/Faxafloi) | [GrandTrunkRoad](https://www.openstreetmap.org/user/GrandTrunkRoad) |
+| [Condado](https://www.openstreetmap.org/user/Condado) | [ExmouthPlateau](https://www.openstreetmap.org/user/ExmouthPlateau) |
+| [BodrogRiver](https://www.openstreetmap.org/user/BodrogRiver) | [Farragut](https://www.openstreetmap.org/user/Farragut) |
+| [FairmountPark](https://www.openstreetmap.org/user/FairmountPark) | [Escambron](https://www.openstreetmap.org/user/Escambron) |
+| [GallegoRise](https://www.openstreetmap.org/user/GallegoRise) | [CopleySquare](https://www.openstreetmap.org/user/CopleySquare) |
+| [BalboaPark](https://www.openstreetmap.org/user/BalboaPark) | [FallsPark](https://www.openstreetmap.org/user/FallsPark) |
+| [DeltaDelTigre](https://www.openstreetmap.org/user/DeltaDelTigre) | [CuyahogaValleyPark](https://www.openstreetmap.org/user/CuyahogaValleyPark) |
+| [Bamiyan](https://www.openstreetmap.org/user/Bamiyan) | [ForbiddenCity](https://www.openstreetmap.org/user/ForbiddenCity) |
+| [EigerMt](https://www.openstreetmap.org/user/EigerMt) | [DosOjos](https://www.openstreetmap.org/user/DosOjos) |
+| [HaightAshbury](https://www.openstreetmap.org/user/HaightAshbury) | [GreatOuse](https://www.openstreetmap.org/user/GreatOuse) |
+| [BelleIsle](https://www.openstreetmap.org/user/BelleIsle) | [DoloresPark](https://www.openstreetmap.org/user/DoloresPark) |
+| [HangingLake](https://www.openstreetmap.org/user/HangingLake) | [DelawareWaterGap](https://www.openstreetmap.org/user/DelawareWaterGap) |
+| [BesedRiver](https://www.openstreetmap.org/user/BesedRiver) | [HighlandPark1](https://www.openstreetmap.org/user/HighlandPark1) |
+| [DelSur5](https://www.openstreetmap.org/user/DelSur5) | [BerneseAlps](https://www.openstreetmap.org/user/BerneseAlps) |
+| [Highveld](https://www.openstreetmap.org/user/Highveld) | [DelawareBay](https://www.openstreetmap.org/user/DelawareBay) |
+| [IshRiver](https://www.openstreetmap.org/user/IshRiver) |  |
+
+
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
  
