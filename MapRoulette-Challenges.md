@@ -11,6 +11,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 [Europe](#europe)  
 [Latin America & Caribbean](#lac)  
 
+* Unmapped places around the world: https://maproulette.org/browse/projects/39262
+
 <a name="africa"/>
 
 ### Africa
