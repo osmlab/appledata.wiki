@@ -251,6 +251,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Road connectivity check: https://maproulette.org/browse/challenges/8402
 * Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
+* Angola Crossing Ways: https://maproulette.org/browse/challenges/12088
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
