@@ -133,11 +133,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bosnia and Herzegovina Road Link Check: https://maproulette.org/challenge/9478
 * Bulgaria -- all active challenges: https://maproulette.org/browse/projects/39165
 * Cyprus Connectivity Check: https://maproulette.org/challenge/9248
-* Denmark Connectivity Check: https://maproulette.org/challenge/9540
+* Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
 * Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
-* Denmark Floating Edge Check: https://maproulette.org/challenge/4090	
-* Denmark Crossing Ways: https://maproulette.org/challenge/4091
-* Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088	
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
@@ -316,6 +313,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Denmark road link check: https://maproulette.org/mr3/browse/challenges/3426/
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
 * Denmark Connectivity Check: https://maproulette.org/challenge/4089	
+* Denmark Floating Edge Check: https://maproulette.org/challenge/4090
+* Denmark Crossing Ways: https://maproulette.org/challenge/4091
+* Denmark Impossible Routing and Sink Islands: https://maproulette.org/challenge/4088
+* Denmark Connectivity Check: https://maproulette.org/challenge/9540
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
