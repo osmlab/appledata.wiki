@@ -170,9 +170,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Serbia Building-Road Intersections: https://maproulette.org/challenge/9777
 * Ukraine -- latest challenges: https://maproulette.org/browse/projects/38879
 * Ukraine Building-Road Intersections: https://maproulette.org/challenge/9818
-* Ukraine Invalid Turn Restrictions: https://maproulette.org/challenge/9825
-* Ukraine Malformed Roundabouts: https://maproulette.org/challenge/9824
-* Ukraine Overlapping Lines: https://maproulette.org/challenge/9816
 
 <a name="lac"/>
 
@@ -202,8 +199,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Colombia -- latest challenges: https://maproulette.org/browse/projects/38984
 * Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
 * Ecuador -- latest challenges: https://maproulette.org/browse/projects/38883
-* Ecuador Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9546
-* Ecuador Sink Islands & Impossible Routing: https://maproulette.org/challenge/9545
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * El Salvador -- all active challenges https://maproulette.org/browse/projects/38985 
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
@@ -320,8 +315,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ecuador overlapping ways: https://maproulette.org/mr3/challenge/3559
 * Ecuador sharp road angles: https://maproulette.org/mr3/challenge/3576
 * Ecuador road links: https://maproulette.org/mr3/challenge/3558/
-* Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
+* Ecuador Sink Islands & Impossible Routing: https://maproulette.org/challenge/9545
 * Ecuador building-road intersections: https://maproulette.org/mr3/challenge/3575
+* Ecuador Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9546
+* Egypt Sharp road angles: https://maproulette.org/browse/challenges/8688
 * El Salvador road links: https://maproulette.org/mr3/browse/challenges/3797
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
@@ -511,6 +508,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine Incorrect or Mistagged Roundabout: https://maproulette.org/challenge/3989	
 * Ukraine Crossing Ways: https://maproulette.org/challenge/3990	
 * Ukraine Crossing Roads: https://maproulette.org/challenge/9820
+* Ukraine Invalid Turn Restrictions: https://maproulette.org/challenge/9825
+* Ukraine Malformed Roundabouts: https://maproulette.org/challenge/9824
+* Ukraine Overlapping Lines: https://maproulette.org/challenge/9816
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uruguay Impossible Routing and Sink Islands: https://maproulette.org/challenge/4102﻿
