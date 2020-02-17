@@ -28,7 +28,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Morocco Malformed Roundabouts: https://maproulette.org/challenge/9669
 * Morocco Overlapping Lines: https://maproulette.org/challenge/9675
 * Morocco Building-Road Intersections: https://maproulette.org/challenge/9671
-* Nigeria Crossing Roads: https://maproulette.org/challenge/9321
 * Reunion Connectivity Check: https://maproulette.org/challenge/9745
 * Reunion Crossing Roads: https://maproulette.org/challenge/9746
 * Reunion Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9741
@@ -421,6 +420,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
 * Nigeria Sharp Angle Roads: https://maproulette.org/challenge/9318
+* Nigeria Crossing Roads: https://maproulette.org/challenge/9321
 * Nigeria Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9317
 * North Macedonia impossible routing: https://maproulette.org/browse/challenges/8765
 * North Macedonia sharp road angles: https://maproulette.org/browse/challenges/8762
