@@ -40,7 +40,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
 * Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
-* Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
 * Togo Floating Roads: https://maproulette.org/challenge/8050﻿
 * Togo Sink Islands and Impossible Routing: https://maproulette.org/challenge/8048
 * Tunisia Malformed Roundabouts: https://maproulette.org/challenge/9804
@@ -490,6 +489,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Tanzania Connectivity Check: https://maproulette.org/challenge/4114﻿
 * Tunisia Invalid lanes: https://maproulette.org/browse/challenges/8885
 * Togo Sharp Angle Roads: https://maproulette.org/challenge/8051
+* Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Tunisia Connectivity Check: https://maproulette.org/challenge/9802
 * Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
