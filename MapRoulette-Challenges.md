@@ -11,6 +11,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 [Europe](#europe)  
 [Latin America & Caribbean](#lac)  
 
+### Global
+
 * Unmapped places around the world: https://maproulette.org/browse/projects/39262
 
 <a name="africa"/>
@@ -217,7 +219,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
 * Saint Lucia Connectivity Check: https://maproulette.org/challenge/9307
 * Suriname Coastline Check: https://maproulette.org/challenge/8266
-* Uruguay Connectivity Check: https://maproulette.org/challenge/9338
+* Uruguay -- all latest challenges: https://maproulette.org/browse/projects/39428
 * Uruguay Invalid Turn Restrictions: https://maproulette.org/challenge/9336
 * Uruguay Coastline Check: https://maproulette.org/challenge/8261
 * Venezuela Coastline Check: https://maproulette.org/challenge/8265
@@ -518,6 +520,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uruguay Crossing Ways: https://maproulette.org/challenge/4104﻿
 * Uruguay Crossing Roads: https://maproulette.org/challenge/9339
 * Uruguay Connectivity Check: https://maproulette.org/challenge/4106
+* Uruguay Connectivity Check: https://maproulette.org/challenge/9338
 * Uzbekistan Sharp Angle Roads: https://maproulette.org/challenge/4231
 * Vietnam Crossing Roads: https://maproulette.org/challenge/7987﻿﻿
 * Vietnam Sink Islands and Impossible Routing: https://maproulette.org/challenge/7985
