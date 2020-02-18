@@ -51,6 +51,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 ### Asia
 
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
+* Bahrain -- all active challenges: https://maproulette.org/browse/projects/39430
 * Georgia Connectivity check: https://maproulette.org/challenge/3976	
 * Georgia Crossing Ways: https://maproulette.org/challenge/3977	
 * Georgia Floating Edge: https://maproulette.org/challenge/3978	
@@ -91,7 +92,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore Malformed Roundabouts: https://maproulette.org/challenge/9769
 * Singapore Overlapping Lines: https://maproulette.org/challenge/9771
 * Singapore Sink Islands & Impossible Routing: https://maproulette.org/challenge/9766
-* Singapore connectivity check: https://maproulette.org/challenge/3911
 * Singapore building-road intersections: https://maproulette.org/challenge/3910
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka -- all active challenges: https://maproulette.org/browse/projects/39135
@@ -125,7 +125,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 ### Europe
 
-* Albania Malformed Roundabouts: https://maproulette.org/challenge/9472
+* Albania -- all active challenges: https://maproulette.org/browse/projects/39429
 * Azores/Madeira Crossing Roads: https://maproulette.org/challenge/9108
 * Azores/Madeira Malformed Roundabouts: https://maproulette.org/challenge/9112
 * Belarus -- all active challenges: https://maproulette.org/browse/projects/38978
@@ -178,14 +178,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 ### Latin America & Caribbean
 
 * Fixing protected area tagging in the Caribbean: https://maproulette.org/browse/challenges/10215
-* Anguilla Connectivity Check: https://maproulette.org/challenge/9211
 * Argentina -- all active challenges https://maproulette.org/browse/projects/39170
-* Aruba Sharp Road Angles: https://maproulette.org/challenge/9207
-* Aruba Invalid Turn Restrictions: https://maproulette.org/challenge/9206
-* Bahamas Crossing Roads: https://maproulette.org/challenge/9225
-* Bahamas Floating Ways/Disconnected Roads: https://maproulette.org/challenge/9223
-* Bahamas Invalid Turn Restrictions: https://maproulette.org/challenge/9227
-* Bahamas Malformed Roundabouts: https://maproulette.org/challenge/9224
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Bolivia -- all active challenges: https://maproulette.org/browse/projects/38986
 * Brazil -- all active challenges: https://maproulette.org/browse/projects/38970
@@ -231,6 +224,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Albania Sharp road angles: https://maproulette.org/browse/challenges/8627
 * Albania crossing roads: https://maproulette.org/browse/challenges/8633
 * Albania Road connectivity: https://maproulette.org/browse/challenges/8635
+* Albania Malformed Roundabouts: https://maproulette.org/challenge/9472
 * Algeria Crossing Ways: https://maproulette.org/challenge/4094﻿
 * Angola Connectivity Check: https://maproulette.org/challenge/4115﻿
 * Angola Routing problems: https://maproulette.org/browse/challenges/8399
@@ -243,13 +237,20 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola Sharp Road Angles: https://maproulette.org/challenge/4117﻿
 * Angola Crossing Ways: https://maproulette.org/challenge/4119﻿
 * Angola Crossing Ways: https://maproulette.org/browse/challenges/12088
+* Anguilla Connectivity Check: https://maproulette.org/challenge/9211
 * Antigua & Barbuda Building-Road Intersections: https://maproulette.org/challenge/3999	
 * Antigua & Barbuda Sink Islands and Impossible Routing: https://maproulette.org/challenge/3998	
 * Argentina road link check: https://maproulette.org/mr3/browse/challenges/3393/
 * Argentina sharp road angles: https://maproulette.org/mr3/browse/challenges/3392/
 * Argentina building-road intersections: https://maproulette.org/mr3/browse/challenges/3394/
 * Aruba Sink Islands and Impossible Routing: https://maproulette.org/challenge/4015
+* Aruba Sharp Road Angles: https://maproulette.org/challenge/9207
+* Aruba Invalid Turn Restrictions: https://maproulette.org/challenge/9206
 * Bahamas Sink Islands and Impossible Routing: https://maproulette.org/challenge/4016
+* Bahamas Crossing Roads: https://maproulette.org/challenge/9225
+* Bahamas Floating Ways/Disconnected Roads: https://maproulette.org/challenge/9223
+* Bahamas Invalid Turn Restrictions: https://maproulette.org/challenge/9227
+* Bahamas Malformed Roundabouts: https://maproulette.org/challenge/9224
 * Belarus sharp angles: https://maproulette.org/mr3/challenge/3619
 * Belarus building-road intersections: https://maproulette.org/mr3/challenge/3613/
 * Belarus overlapping ways: https://maproulette.org/mr3/challenge/3614/
@@ -462,6 +463,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * Singapore sink islands: https://maproulette.org/challenge/3912
+* Singapore connectivity check: https://maproulette.org/challenge/3911
 * South Africa Sharp Road Angles: https://maproulette.org/challenge/4187﻿
 * South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
