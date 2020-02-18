@@ -129,10 +129,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Azores/Madeira Crossing Roads: https://maproulette.org/challenge/9108
 * Azores/Madeira Malformed Roundabouts: https://maproulette.org/challenge/9112
 * Belarus -- all active challenges: https://maproulette.org/browse/projects/38978
-* Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
-* Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
-* Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
-* Bosnia and Herzegovina Road Link Check: https://maproulette.org/challenge/9478
 * Bulgaria -- all active challenges: https://maproulette.org/browse/projects/39165
 * Cyprus Connectivity Check: https://maproulette.org/challenge/9248
 * Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
@@ -183,7 +179,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bolivia -- all active challenges: https://maproulette.org/browse/projects/38986
 * Brazil -- all active challenges: https://maproulette.org/browse/projects/38970
 * Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
-* Brazil Routing Problems: https://maproulette.org/browse/challenges/8655
 * Chile -- latest challenges: https://maproulette.org/browse/projects/38976
 * Colombia -- latest challenges: https://maproulette.org/browse/projects/38984
 * Costa Rica -- latest challenges: https://maproulette.org/browse/projects/39166
@@ -259,6 +254,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bosnia and Herzegovina Invalid lane numbers: https://maproulette.org/browse/challenges/8674
 * Bosnia and Herzegovina Highway links: https://maproulette.org/browse/challenges/8667
 * Bosnia and Herzegovina Malformed roundabouts: https://maproulette.org/browse/challenges/8670
+* Bosnia and Herzegovina Crossing roads: https://maproulette.org/browse/challenges/8663
+* Bosnia and Herzegovina Impossible routing: https://maproulette.org/browse/challenges/8664
+* Bosnia and Herzegovina Floating and disconnected roads: https://maproulette.org/browse/challenges/8666
+* Bosnia and Herzegovina Road Link Check: https://maproulette.org/challenge/9478
 * Brazil Sharp Angles: https://maproulette.org/mr3/challenge/3666
 * Brazil road links: https://maproulette.org/mr3/challenge/3667
 * Brazil sharp road angles 2: https://maproulette.org/challenge/3948
