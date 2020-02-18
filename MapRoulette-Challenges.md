@@ -130,7 +130,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Azores/Madeira Malformed Roundabouts: https://maproulette.org/challenge/9112
 * Belarus -- all active challenges: https://maproulette.org/browse/projects/38978
 * Bulgaria -- all active challenges: https://maproulette.org/browse/projects/39165
-* Cyprus Connectivity Check: https://maproulette.org/challenge/9248
+* Cyprus -- all active challenges: https://maproulette.org/browse/projects/39167
 * Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
 * Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
 * Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
@@ -303,6 +303,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Cyprus Crossing Ways: https://maproulette.org/challenge/4134	
 * Cyprus Impossible Routing and Sink Islands: https://maproulette.org/challenge/4133
 * Cyprus Connectivity Check: https://maproulette.org/challenge/4145
+* Cyprus Connectivity Check: https://maproulette.org/challenge/9248
 * Denmark building-road intersections: https://maproulette.org/mr3/browse/challenges/3425/
 * Denmark road link check: https://maproulette.org/mr3/browse/challenges/3426/
 * Denmark sharp road angles: https://maproulette.org/mr3/browse/challenges/3427/
