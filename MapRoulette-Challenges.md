@@ -197,7 +197,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Brazil Invalid Turn Restrictions: https://maproulette.org/challenge/9506
 * Chile -- latest challenges: https://maproulette.org/browse/projects/38976
 * Colombia -- latest challenges: https://maproulette.org/browse/projects/38984
-* Costa Rica building-road intersections: https://maproulette.org/mr3/challenge/3578/
+* Costa Rica -- latest challenges: https://maproulette.org/browse/projects/39166
 * Ecuador -- latest challenges: https://maproulette.org/browse/projects/38883
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * El Salvador -- all active challenges https://maproulette.org/browse/projects/38985 
