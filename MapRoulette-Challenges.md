@@ -133,7 +133,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
 * Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
 * Greece -- latest challenges: https://maproulette.org/browse/projects/38853
-* Iceland Abbreviated Addresses: https://maproulette.org/challenge/4178﻿
+* Iceland -- latest challenges: https://maproulette.org/browse/projects/39461
 * Kosovo impossible routing: https://maproulette.org/browse/challenges/8937
 * Kosovo crossing roads: https://maproulette.org/browse/challenges/8934
 * Kosovo connectivity check: https://maproulette.org/browse/challenges/8932
