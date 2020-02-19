@@ -55,12 +55,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
 * Hong Kong -- all active challenges: https://maproulette.org/browse/projects/39460
 * Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
-* Iran Connectivity Check: https://maproulette.org/challenge/9613
-* Iran Crossing Roads: https://maproulette.org/challenge/9611
-* Iran Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9617
-* Iran Malformed Roundabouts: https://maproulette.org/challenge/9620
-* Iran Road Link Check: https://maproulette.org/challenge/9615
-* Iran Building-Road Intersections: https://maproulette.org/challenge/9616
+* Iran -- all active challenges: https://maproulette.org/browse/projects/39282
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
 * Malaysia Building-Road Intersections: https://maproulette.org/challenge/9711
