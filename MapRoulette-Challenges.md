@@ -52,13 +52,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
 * Bahrain -- all active challenges: https://maproulette.org/browse/projects/39430
-* Georgia Connectivity check: https://maproulette.org/challenge/3976	
-* Georgia Crossing Ways: https://maproulette.org/challenge/3977	
-* Georgia Floating Edge: https://maproulette.org/challenge/3978	
-* Georgia Malformed Roundabout: https://maproulette.org/challenge/3979	
-* Georgia Road Links: https://maproulette.org/challenge/3980	
-* Georgia Building-Road Intersection: https://maproulette.org/challenge/3975
-* Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
+* Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
 * Hong Kong Road connectivity check: https://maproulette.org/browse/challenges/9275
 * Hong Kong Invalid lanes: https://maproulette.org/browse/challenges/9273
 * Hong Kong Invalid turn restriction: https://maproulette.org/browse/challenges/9271
@@ -323,6 +317,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * El Salvador overlapping ways: https://maproulette.org/mr3/browse/challenges/3798
 * El Salvador sharp road angles: https://maproulette.org/mr3/browse/challenges/3796
 * El Salvador building-road intersections: https://maproulette.org/mr3/browse/challenges/3795
+* Finland Crossing Roads: https://maproulette.org/browse/challenges/8639
+* Finland Floating Ways / Disconnected Roads: https://maproulette.org/browse/challenges/8641
+* Finland Malformed Roundabout Check: https://maproulette.org/browse/challenges/8645
+* Finland Sharp Angle Roads: https://maproulette.org/browse/challenges/8646
 * Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981
 * Greece Connectivity Check: https://maproulette.org/challenge/4068﻿
 * Greece Impossible Routing: https://maproulette.org/challenge/4067﻿
