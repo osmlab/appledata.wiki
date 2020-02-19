@@ -53,10 +53,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
 * Bahrain -- all active challenges: https://maproulette.org/browse/projects/39430
 * Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
-* Hong Kong Road connectivity check: https://maproulette.org/browse/challenges/9275
-* Hong Kong Invalid lanes: https://maproulette.org/browse/challenges/9273
-* Hong Kong Invalid turn restriction: https://maproulette.org/browse/challenges/9271
-* Hong Kong building-road intersections: https://maproulette.org/challenge/3909
+* Hong Kong -- all active challenges: https://maproulette.org/browse/projects/39460
 * Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
 * Iran Connectivity Check: https://maproulette.org/challenge/9613
 * Iran Crossing Roads: https://maproulette.org/challenge/9611
@@ -185,6 +182,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Guatemala -- all active challenges: https://maproulette.org/browse/projects/38977
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
 * Haiti -- all active challenges: https://maproulette.org/browse/projects/39078
+* Honduras -- all active challenges: https://maproulette.org/browse/projects/39174
 * Martinique Connectivity Check: https://maproulette.org/challenge/9312
 * Martinique Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9315
 * Mexico -- latest challenges: https://maproulette.org/browse/projects/38855
@@ -349,6 +347,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong road connectivity check: https://maproulette.org/challenge/3905
 * Hong Kong sink islands/impossible navigation: https://maproulette.org/challenge/3903
 * Hong Kong incorrect roundabouts: https://maproulette.org/challenge/3907
+* Hong Kong Invalid lanes: https://maproulette.org/browse/challenges/9273
+* Hong Kong Invalid turn restriction: https://maproulette.org/browse/challenges/9271
 * Iceland Impossible Routing: https://maproulette.org/challenge/4072	
 * Iceland Connectivity Check: https://maproulette.org/challenge/4068
 * Iceland sharp angle roads: https://maproulette.org/challenge/4074
