@@ -332,6 +332,14 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Greece Invalid Turn Restrictions: https://maproulette.org/challenge/9580
 * Greece Sharp Road Angles: https://maproulette.org/challenge/4190﻿
 * Greece Malformed Roundabouts: https://maproulette.org/challenge/9584
+* Greece Connectivity Check Update: https://maproulette.org/challenge/8927
+* Greece Invalid Lanes Tag Check: https://maproulette.org/challenge/8926
+* Greece Malformed Roundabout Check: https://maproulette.org/challenge/8924
+* Greece Malformed Roundabouts: https://maproulette.org/challenge/9584
+* Greece Overlapping Lines: https://maproulette.org/challenge/9588
+* Greece Road Link Check: https://maproulette.org/challenge/8918
+* Greece Sharp Angle Roads Update: https://maproulette.org/challenge/8919
+* Greece Sink Islands & Impossible Routing: https://maproulette.org/challenge/8928
 * Grenada Impossible Routing and Sink Islands: https://maproulette.org/challenge/4079
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
