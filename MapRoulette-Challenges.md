@@ -24,7 +24,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
 * Angola -- all active challenges: https://maproulette.org/browse/projects/39139
-* Kenya Malformed Roundabouts: https://maproulette.org/challenge/9643
+* Kenya -- all active challenges: https://maproulette.org/browse/projects/39464
 * Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
 * Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
 * Morocco Malformed Roundabouts: https://maproulette.org/challenge/9669
