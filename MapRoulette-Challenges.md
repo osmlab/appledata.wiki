@@ -115,16 +115,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
 * Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
 * Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
-* Greece -- latest challenges: https://maproulette.org/browse/projects/38853
-* Iceland -- latest challenges: https://maproulette.org/browse/projects/39461
-* Kosovo -- latest challenges: https://maproulette.org/browse/projects/39466
-* Malta Connectivity Check: https://maproulette.org/challenge/9103
-* Malta Crossing Roads: https://maproulette.org/challenge/9105
-* Malta Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9099
-* Malta Invalid Turn Restrictions: https://maproulette.org/challenge/9100
-* Malta Malformed Roundabouts: https://maproulette.org/challenge/9102
-* Malta Overlapping Lines: https://maproulette.org/challenge/9104
-* Malta Sink Islands & Impossible Routing: https://maproulette.org/challenge/9101
+* Greece -- all active challenges: https://maproulette.org/browse/projects/38853
+* Iceland -- all active challenges: https://maproulette.org/browse/projects/39461
+* Kosovo -- all active challenges: https://maproulette.org/browse/projects/39466
+* Malta -- all active challenges: https://maproulette.org/browse/projects/39470
 * Moldova -- all active challenges: https://maproulette.org/browse/projects/38995
 * Montenegro Connectivity Check: https://maproulette.org/challenge/9699
 * Montenegro Crossing Roads: https://maproulette.org/challenge/9704
