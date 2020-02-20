@@ -25,8 +25,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
 * Angola -- all active challenges: https://maproulette.org/browse/projects/39139
 * Kenya -- all active challenges: https://maproulette.org/browse/projects/39464
-* Madagascar Floating Roads: https://maproulette.org/challenge/8059﻿
-* Madagascar Sink Islands and Impossible Routing: https://maproulette.org/challenge/8057
+* Madagascar -- all active challenges: https://maproulette.org/browse/projects/39469
 * Morocco Malformed Roundabouts: https://maproulette.org/challenge/9669
 * Morocco Overlapping Lines: https://maproulette.org/challenge/9675
 * Morocco Building-Road Intersections: https://maproulette.org/challenge/9671
@@ -56,15 +55,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Hong Kong -- all active challenges: https://maproulette.org/browse/projects/39460
 * Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
 * Iran -- all active challenges: https://maproulette.org/browse/projects/39282
+* Kuwait -- all active challenges: https://maproulette.org/browse/projects/39467
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
 * Macau -- all active challenges: https://maproulette.org/browse/projects/39468
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
-* Malaysia Building-Road Intersections: https://maproulette.org/challenge/9711
-* Malaysia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9712
-* Malaysia Invalid Turn Restrictions: https://maproulette.org/challenge/9717
-* Malaysia Malformed Roundabouts: https://maproulette.org/challenge/9715
-* Malaysia Overlapping Lines: https://maproulette.org/challenge/9710
-* Malaysia Sink Islands & Impossible Routing: https://maproulette.org/challenge/9708
 * Philippines Sharp angles: https://maproulette.org/browse/challenges/8808
 * Philippines Invalid Turn Restrictions: https://maproulette.org/challenge/9738
 * Philippines Malformed Roundabouts: https://maproulette.org/challenge/9734
@@ -363,7 +357,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
 * Kenya Overlapping Lines: https://maproulette.org/challenge/9639
 * Kosovo sharp road angles: https://maproulette.org/browse/challenges/8935
-* Kuwait -- all active challenges: https://maproulette.org/browse/projects/39467
 * Lebanon Crossing Roads: https://maproulette.org/challenge/9652
 * Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
 * Macau Building Road Intersections: https://maproulette.org/challenge/3995	
@@ -375,6 +368,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Malaysia Sharp Angle Roads: https://maproulette.org/challenge/4219	
 * Malaysia Crossing Roads: https://maproulette.org/challenge/4221﻿
 * Malaysia Sink Islands and Impossible Routing: https://maproulette.org/challenge/4218
+* Malaysia Connectivity Check: https://maproulette.org/challenge/8555
+* Malaysia Crossing Roads: https://maproulette.org/challenge/8558
+* Malaysia Invalid Lanes Tag Check: https://maproulette.org/challenge/8561
+* Malaysia Malformed Roundabout Check: https://maproulette.org/challenge/8556
+* Malaysia Road Link Check: https://maproulette.org/challenge/8554
+* Malaysia Sharp Angle Roads Update: https://maproulette.org/challenge/8557
 * Mexico Connectivity Check: https://maproulette.org/challenge/9677
 * Mexico Crossing Roads: https://maproulette.org/challenge/9678
 * Mexico Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9684
