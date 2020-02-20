@@ -362,10 +362,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kenya invalid turn restrictions: https://maproulette.org/browse/challenges/8742
 * Kenya Overlapping Lines: https://maproulette.org/challenge/9639
 * Kosovo sharp road angles: https://maproulette.org/browse/challenges/8935
-* Kuwait Crossing Ways: https://maproulette.org/challenge/4107
-* Kuwait Impossible Routing and Sink Islands: https://maproulette.org/challenge/4108﻿
-* Kuwait Connectivity Check: https://maproulette.org/challenge/4109
-* Kuwait Incorrect Roundabouts: https://maproulette.org/challenge/4110
+* Kuwait -- all active challenges: https://maproulette.org/browse/projects/39467
 * Lebanon Crossing Roads: https://maproulette.org/challenge/9652
 * Macau Roads Connectivity Check: https://maproulette.org/challenge/3992	
 * Macau Building Road Intersections: https://maproulette.org/challenge/3995	
