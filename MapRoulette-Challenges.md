@@ -120,14 +120,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kosovo -- all active challenges: https://maproulette.org/browse/projects/39466
 * Malta -- all active challenges: https://maproulette.org/browse/projects/39470
 * Moldova -- all active challenges: https://maproulette.org/browse/projects/38995
-* Montenegro Connectivity Check: https://maproulette.org/challenge/9699
-* Montenegro Crossing Roads: https://maproulette.org/challenge/9704
-* Montenegro Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9701
-* Montenegro Invalid Turn Restrictions: https://maproulette.org/challenge/9697
-* Montenegro Malformed Roundabouts: https://maproulette.org/challenge/9703
-* Montenegro Overlapping Lines: https://maproulette.org/challenge/9706
-* Montenegro Sharp Angle Roads: https://maproulette.org/challenge/9702
-* Montenegro Sink Islands & Impossible Routing: https://maproulette.org/challenge/9705
+* Montenegro -- all active challenges: https://maproulette.org/browse/projects/39474
 * Romania -- latest challenges: https://maproulette.org/browse/projects/38878
 * Russia -- latest challenges: https://maproulette.org/browse/projects/38972
 * Serbia -- latest challenges: https://maproulette.org/browse/projects/39136
