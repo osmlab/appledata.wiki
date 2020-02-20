@@ -159,7 +159,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Haiti -- all active challenges: https://maproulette.org/browse/projects/39078
 * Honduras -- all active challenges: https://maproulette.org/browse/projects/39174
 * Martinique Connectivity Check: https://maproulette.org/challenge/9312
-* Martinique Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9315
 * Mexico -- latest challenges: https://maproulette.org/browse/projects/38855
 * Nicaragua -- all latest challenges: https://maproulette.org/browse/projects/38975
 * Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
@@ -368,6 +367,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Malaysia Malformed Roundabout Check: https://maproulette.org/challenge/8556
 * Malaysia Road Link Check: https://maproulette.org/challenge/8554
 * Malaysia Sharp Angle Roads Update: https://maproulette.org/challenge/8557
+* Martinique Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9315
 * Mexico Connectivity Check: https://maproulette.org/challenge/9677
 * Mexico Crossing Roads: https://maproulette.org/challenge/9678
 * Mexico Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9684
