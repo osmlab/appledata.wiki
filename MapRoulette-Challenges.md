@@ -57,6 +57,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
 * Iran -- all active challenges: https://maproulette.org/browse/projects/39282
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
+* Macau -- all active challenges: https://maproulette.org/browse/projects/39468
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
 * Malaysia Building-Road Intersections: https://maproulette.org/challenge/9711
 * Malaysia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9712
