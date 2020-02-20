@@ -119,19 +119,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Cyprus -- all active challenges: https://maproulette.org/browse/projects/39167
 * Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
 * Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
-* Georgia Building-Road Intersection: https://maproulette.org/challenge/3975	
-* Georgia Connectivity check: https://maproulette.org/challenge/3976	
-* Georgia Crossing Ways: https://maproulette.org/challenge/3977	
-* Georgia Floating Edge: https://maproulette.org/challenge/3978	
-* Georgia Malformed Roundabout: https://maproulette.org/challenge/3979	
-* Georgia Road Links: https://maproulette.org/challenge/3980	
-* Georgia Sharp Angle Roads: https://maproulette.org/challenge/3981	
-* Georgia Sink Islands/Impossible Routing: https://maproulette.org/challenge/3982
+* Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
 * Greece -- latest challenges: https://maproulette.org/browse/projects/38853
 * Iceland -- latest challenges: https://maproulette.org/browse/projects/39461
-* Kosovo impossible routing: https://maproulette.org/browse/challenges/8937
-* Kosovo crossing roads: https://maproulette.org/browse/challenges/8934
-* Kosovo connectivity check: https://maproulette.org/browse/challenges/8932
+* Kosovo -- latest challenges: https://maproulette.org/browse/projects/39466
 * Malta Connectivity Check: https://maproulette.org/challenge/9103
 * Malta Crossing Roads: https://maproulette.org/challenge/9105
 * Malta Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9099
