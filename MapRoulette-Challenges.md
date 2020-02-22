@@ -27,6 +27,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Kenya -- all active challenges: https://maproulette.org/browse/projects/39464
 * Madagascar -- all active challenges: https://maproulette.org/browse/projects/39469
 * Morocco -- all active challenges: https://maproulette.org/browse/projects/39481
+* Nigeria -- all active challenges: https://maproulette.org/browse/projects/39482
 * Reunion Connectivity Check: https://maproulette.org/challenge/9745
 * Reunion Crossing Roads: https://maproulette.org/challenge/9746
 * Reunion Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9741
