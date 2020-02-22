@@ -26,9 +26,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Angola -- all active challenges: https://maproulette.org/browse/projects/39139
 * Kenya -- all active challenges: https://maproulette.org/browse/projects/39464
 * Madagascar -- all active challenges: https://maproulette.org/browse/projects/39469
-* Morocco Malformed Roundabouts: https://maproulette.org/challenge/9669
-* Morocco Overlapping Lines: https://maproulette.org/challenge/9675
-* Morocco Building-Road Intersections: https://maproulette.org/challenge/9671
+* Morocco -- all active challenges: https://maproulette.org/browse/projects/39481
 * Reunion Connectivity Check: https://maproulette.org/challenge/9745
 * Reunion Crossing Roads: https://maproulette.org/challenge/9746
 * Reunion Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9741
@@ -390,7 +388,16 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Moldova Crossing Ways: https://maproulette.org/challenge/4052
 * Moldova Floating Way Check: https://maproulette.org/challenge/4054/
 * Moldova Sink Islands and Impossible Routing: https://maproulette.org/challenge/4051
+* Morocco Connectivity Check: https://maproulette.org/challenge/8780
+* Morocco Crossing Roads: https://maproulette.org/challenge/8779
+* Morocco Floating Ways / Disconnected Roads: https://maproulette.org/challenge/8777
 * Morocco Invalid Turn Restrictions: https://maproulette.org/challenge/9670
+* Morocco Malformed Roundabout Check: https://maproulette.org/challenge/8775
+* Morocco Malformed Roundabouts: https://maproulette.org/challenge/9669
+* Morocco Overlapping Lines: https://maproulette.org/challenge/9675
+* Morocco Road Link Check: https://maproulette.org/challenge/8773
+* Morocco Sharp Angle Roads: https://maproulette.org/challenge/8770
+* Morocco Sink Islands & Impossible Routing: https://maproulette.org/challenge/8774
 * Nicaragua sharp road angles: https://maproulette.org/mr3/challenge/3762
 * Nicaragua overlapping ways: https://maproulette.org/mr3/challenge/3761
 * Nigeria Sharp Angle Roads: https://maproulette.org/challenge/9318
