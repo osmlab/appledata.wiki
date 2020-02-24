@@ -464,11 +464,12 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Tanzania Connectivity Check: https://maproulette.org/challenge/4114﻿
 * Thailand Crossing Roads: https://maproulette.org/challenge/8873
 * Thailand Sharp Angle Roads: https://maproulette.org/challenge/9792
-* Tunisia Invalid lanes: https://maproulette.org/browse/challenges/8885
 * Togo Sharp Angle Roads: https://maproulette.org/challenge/8051
 * Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
 * Trinidad and Tobago Sink Islands and Impossible Routing: https://maproulette.org/challenge/4022
 * Tunisia Connectivity Check: https://maproulette.org/challenge/9802
+* Tunisia Invalid lanes: https://maproulette.org/browse/challenges/8885
+* Tunisia Sharp Angle Roads: https://maproulette.org/challenge/8882
 * Uganda Floating and disconnected roads: https://maproulette.org/browse/challenges/8894
 * Uganda Crossing roads: https://maproulette.org/browse/challenges/8890
 * Uganda Invalid turn restriction: https://maproulette.org/browse/challenges/8901
