@@ -32,9 +32,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Rwanda -- all active challenges: https://maproulette.org/browse/projects/39498
 * South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
 * Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
-* Togo Floating Roads: https://maproulette.org/challenge/8050﻿
-* Togo Sink Islands and Impossible Routing: https://maproulette.org/challenge/8048
-* Tunisia Malformed Roundabouts: https://maproulette.org/challenge/9804
+* Togo -- all active challenges: https://maproulette.org/browse/projects/39501
+* Tunisia -- all active challenges:https://maproulette.org/browse/projects/39502
 * Uganda -- all latest challenges: https://maproulette.org/browse/projects/38973
 
 <a name="asia"/>
