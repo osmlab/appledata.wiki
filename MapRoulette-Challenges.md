@@ -416,7 +416,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Philippines Sharp Angle Roads: https://maproulette.org/challenge/8808
 * Philippines Sink Islands & Impossible Routing: https://maproulette.org/challenge/8804
 * Reunion Malformed Roundabouts: https://maproulette.org/challenge/9742
-
 * Romania Crossing roads: https://maproulette.org/browse/challenges/8831
 * Romania Floating and disconnected roads: https://maproulette.org/browse/challenges/8840
 * Romania Sharp angles: https://maproulette.org/browse/challenges/8834
@@ -432,6 +431,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania Overlapping Lines: https://maproulette.org/challenge/9751
 * Romania (ROU) - Floating and Disconnected Road Check: https://maproulette.org/challenge/10828
 * Russia Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9342
+* Russia Crossing Roads: https://maproulette.org/challenge/9346
+* Russia Invalid Lanes Tag: https://maproulette.org/challenge/9347
+* Russia Sharp Angle Roads: https://maproulette.org/challenge/9345
 * Serbia Floating and Disconnected Roads - Sept 2019: https://maproulette.org/challenge/9119
 * Serbia Impossible Routing and Sink Islands - Sept 2019: https://maproulette.org/challenge/9122
 * Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
