@@ -481,7 +481,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
-* Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
 * Ukraine sharp road angles #2: https://maproulette.org/challenge/3987	
 * Ukraine building-road intersections: https://maproulette.org/mr3/challenge/3529
 * Ukraine overlapping ways: https://maproulette.org/mr3/challenge/3530
@@ -492,7 +491,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Ukraine Invalid Turn Restrictions: https://maproulette.org/challenge/9825
 * Ukraine Malformed Roundabouts: https://maproulette.org/challenge/9824
 * Ukraine Overlapping Lines: https://maproulette.org/challenge/9816
+* Ukraine (UKR) - Crossing Road Check: https://maproulette.org/challenge/10778
+* Ukraine Connectivity Check: https://maproulette.org/challenge/8612
+* Ukraine Floating Ways / Disconnected Roads: https://maproulette.org/challenge/8617
+* Ukraine Malformed Roundabout Check: https://maproulette.org/challenge/8622
+* Ukraine Overlapping Ways: https://maproulette.org/challenge/3530
+* Ukraine Road Link Check Update: https://maproulette.org/challenge/8618
+* Ukraine Sink Islands & Impossible Routing: https://maproulette.org/challenge/8615
 * Uruguay overlapping ways: https://maproulette.org/mr3/challenge/3744
+* Uruguay sharp road angles: https://maproulette.org/mr3/challenge/3743
 * Uruguay building-road intersections: https://maproulette.org/mr3/challenge/3745
 * Uruguay Impossible Routing and Sink Islands: https://maproulette.org/challenge/4102﻿
 * Uruguay Floating Ways: https://maproulette.org/challenge/4103﻿
