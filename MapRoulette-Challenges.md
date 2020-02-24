@@ -32,7 +32,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Rwanda -- all active challenges: https://maproulette.org/browse/projects/39498
 * South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
 * Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
-* Tanzania building-road intersections: https://maproulette.org/challenge/3815
 * Togo Floating Roads: https://maproulette.org/challenge/8050﻿
 * Togo Sink Islands and Impossible Routing: https://maproulette.org/challenge/8048
 * Tunisia Malformed Roundabouts: https://maproulette.org/challenge/9804
@@ -57,14 +56,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Korea -- all active challenges: https://maproulette.org/browse/projects/39283
 * Sri Lanka -- all active challenges: https://maproulette.org/browse/projects/39135
 * Taiwan -- all active challenges: https://maproulette.org/browse/projects/39499
-* Thailand Connectivity Check: https://maproulette.org/challenge/9786
-* Thailand Sharp Angle Roads: https://maproulette.org/challenge/9792
-* Thailand Overlapping Lines: https://maproulette.org/challenge/9787
-* Thailand Sink Islands & Impossible Routing: https://maproulette.org/challenge/9784
-* Thailand Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9790
-* Thailand Invalid Turn Restrictions: https://maproulette.org/challenge/9794
-* Thailand Malformed Roundabouts: https://maproulette.org/challenge/9788
-* Thailand Road Link Check: https://maproulette.org/challenge/9793
+* Thailand -- all active challenges: https://maproulette.org/browse/projects/39500
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Uzbekistan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4232
