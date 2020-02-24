@@ -441,6 +441,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Serbia Sharp Angle Roads - Sept 2019: https://maproulette.org/challenge/9121
 * Serbia Invalid Turn Restrictions: https://maproulette.org/challenge/9775
 * Serbia Overlapping Lines: https://maproulette.org/challenge/9783
+* Serbia Connectivity Check: https://maproulette.org/challenge/8945
+* Serbia Crossing Roads: https://maproulette.org/challenge/8944
+* Serbia Floating Ways / Disconnected Roads: https://maproulette.org/challenge/8943
+* Serbia Sharp Angle Roads Update: https://maproulette.org/challenge/8947
+* Serbia Sink Islands & Impossible Routing: https://maproulette.org/challenge/8942
 * Singapore incorrect roundabouts: https://maproulette.org/challenge/3915
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * Singapore sink islands: https://maproulette.org/challenge/3912
