@@ -28,13 +28,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Madagascar -- all active challenges: https://maproulette.org/browse/projects/39469
 * Morocco -- all active challenges: https://maproulette.org/browse/projects/39481
 * Nigeria -- all active challenges: https://maproulette.org/browse/projects/39482
-* Reunion Connectivity Check: https://maproulette.org/challenge/9745
-* Reunion Crossing Roads: https://maproulette.org/challenge/9746
-* Reunion Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9741
-* Reunion Invalid Turn Restrictions: https://maproulette.org/challenge/9744
-* Reunion Malformed Roundabouts: https://maproulette.org/challenge/9742
-* Reunion Overlapping Lines: https://maproulette.org/challenge/9748
-* Reunion Building-Road Intersections: https://maproulette.org/challenge/9743
+* Reunion -- all active challenges: https://maproulette.org/browse/projects/39497
 * Rwanda Crossing Roads: https://maproulette.org/challenge/9764
 * South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
 * Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
@@ -421,6 +415,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Philippines Road Link Check: https://maproulette.org/challenge/8813
 * Philippines Sharp Angle Roads: https://maproulette.org/challenge/8808
 * Philippines Sink Islands & Impossible Routing: https://maproulette.org/challenge/8804
+* Reunion Malformed Roundabouts: https://maproulette.org/challenge/9742
 * Romania Crossing roads: https://maproulette.org/browse/challenges/8831
 * Romania Floating and disconnected roads: https://maproulette.org/browse/challenges/8840
 * Romania Sharp angles: https://maproulette.org/browse/challenges/8834
