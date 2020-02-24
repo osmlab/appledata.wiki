@@ -142,7 +142,6 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Panama -- all latest challenges: https://maproulette.org/browse/projects/38877
 * Peru -- all latest challenges: https://maproulette.org/browse/projects/38881
 * Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
-* Saint Lucia Connectivity Check: https://maproulette.org/challenge/9307
 * Suriname Coastline Check: https://maproulette.org/challenge/8266
 * Uruguay -- all latest challenges: https://maproulette.org/browse/projects/39428
 * Venezuela Coastline Check: https://maproulette.org/challenge/8265
@@ -435,6 +434,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Russia Invalid Lanes Tag: https://maproulette.org/challenge/9347
 * Russia Sharp Angle Roads: https://maproulette.org/challenge/9345
 * Rwanda Sharp Angle Roads: https://maproulette.org/challenge/8846
+* Saint Lucia Connectivity Check: https://maproulette.org/challenge/9307
 * Serbia Floating and Disconnected Roads - Sept 2019: https://maproulette.org/challenge/9119
 * Serbia Impossible Routing and Sink Islands - Sept 2019: https://maproulette.org/challenge/9122
 * Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
