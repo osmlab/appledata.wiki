@@ -53,11 +53,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Macau -- all active challenges: https://maproulette.org/browse/projects/39468
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
 * Philippines -- all active challenges: https://maproulette.org/browse/projects/39286
-* Singapore Invalid Turn Restrictions: https://maproulette.org/challenge/9768
-* Singapore Malformed Roundabouts: https://maproulette.org/challenge/9769
-* Singapore Overlapping Lines: https://maproulette.org/challenge/9771
-* Singapore Sink Islands & Impossible Routing: https://maproulette.org/challenge/9766
-* Singapore building-road intersections: https://maproulette.org/challenge/3910
+* Singapore -- all active challenges: https://maproulette.org/browse/projects/39172
 * South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
 * Sri Lanka -- all active challenges: https://maproulette.org/browse/projects/39135
 * Sri Lanka Malformed Roundabouts: https://maproulette.org/challenge/9662
@@ -450,6 +446,9 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore crossing ways: https://maproulette.org/challenge/3913
 * Singapore sink islands: https://maproulette.org/challenge/3912
 * Singapore connectivity check: https://maproulette.org/challenge/3911
+* Singapore Connectivity Check: https://maproulette.org/challenge/8596
+* Singapore Crossing Roads: https://maproulette.org/challenge/8597
+* Singapore Invalid Turn Restriction Check: https://maproulette.org/challenge/8593
 * South Africa Sharp Road Angles: https://maproulette.org/challenge/4187﻿
 * South Africa Crossing Ways: https://maproulette.org/challenge/4189﻿
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
