@@ -29,7 +29,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Morocco -- all active challenges: https://maproulette.org/browse/projects/39481
 * Nigeria -- all active challenges: https://maproulette.org/browse/projects/39482
 * Reunion -- all active challenges: https://maproulette.org/browse/projects/39497
-* Rwanda Crossing Roads: https://maproulette.org/challenge/9764
+* Rwanda -- all active challenges: https://maproulette.org/browse/projects/39498
 * South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
 * Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
 * Tanzania building-road intersections: https://maproulette.org/challenge/3815
@@ -434,6 +434,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Russia Crossing Roads: https://maproulette.org/challenge/9346
 * Russia Invalid Lanes Tag: https://maproulette.org/challenge/9347
 * Russia Sharp Angle Roads: https://maproulette.org/challenge/9345
+* Rwanda Sharp Angle Roads: https://maproulette.org/challenge/8846
 * Serbia Floating and Disconnected Roads - Sept 2019: https://maproulette.org/challenge/9119
 * Serbia Impossible Routing and Sink Islands - Sept 2019: https://maproulette.org/challenge/9122
 * Serbia Overlapping Ways - Sept 2019: https://maproulette.org/challenge/9120
