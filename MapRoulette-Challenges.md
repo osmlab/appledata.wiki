@@ -58,16 +58,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
 * Macau -- all active challenges: https://maproulette.org/browse/projects/39468
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
-* Philippines Sharp angles: https://maproulette.org/browse/challenges/8808
-* Philippines Invalid Turn Restrictions: https://maproulette.org/challenge/9738
-* Philippines Malformed Roundabouts: https://maproulette.org/challenge/9734
-* Philippines Overlapping Lines: https://maproulette.org/challenge/9737
-* Philippines Crossing roads: https://maproulette.org/browse/challenges/8807
-* Philippines Routing problems: https://maproulette.org/browse/challenges/8804
-* Philippines Floating and disconnected roads: https://maproulette.org/browse/challenges/8810
-* Philippines Road connectivity check: https://maproulette.org/browse/challenges/8806
-* Philippines Invalid lanes: https://maproulette.org/browse/challenges/8814
-* Philippines Road links: https://maproulette.org/browse/challenges/8813
+* Philippines -- all active challenges: https://maproulette.org/browse/projects/39286
 * Singapore Invalid Turn Restrictions: https://maproulette.org/challenge/9768
 * Singapore Malformed Roundabouts: https://maproulette.org/challenge/9769
 * Singapore Overlapping Lines: https://maproulette.org/challenge/9771
@@ -423,6 +414,13 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Peru Road Link Check: https://maproulette.org/challenge/9726
 * Philippines Malformed roundabouts: https://maproulette.org/browse/challenges/8809
 * Philippines Invalid turn restriction: https://maproulette.org/browse/challenges/8815
+* Philippines Connectivity Check: https://maproulette.org/challenge/8806
+* Philippines Crossing Roads: https://maproulette.org/challenge/8807
+* Philippines Floating Ways / Disconnected Roads: https://maproulette.org/challenge/8810
+* Philippines Invalid Lanes Tag Check: https://maproulette.org/challenge/8814
+* Philippines Road Link Check: https://maproulette.org/challenge/8813
+* Philippines Sharp Angle Roads: https://maproulette.org/challenge/8808
+* Philippines Sink Islands & Impossible Routing: https://maproulette.org/challenge/8804
 * Romania Crossing roads: https://maproulette.org/browse/challenges/8831
 * Romania Floating and disconnected roads: https://maproulette.org/browse/challenges/8840
 * Romania Sharp angles: https://maproulette.org/browse/challenges/8834
