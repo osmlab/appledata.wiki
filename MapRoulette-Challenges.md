@@ -463,6 +463,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Tanzania overlapping ways: https://maproulette.org/challenge/3804
 * Tanzania Impossible Routing and Sink Islands: https://maproulette.org/challenge/4112
 * Tanzania Connectivity Check: https://maproulette.org/challenge/4114﻿
+* Thailand Crossing Roads: https://maproulette.org/challenge/8873
+* Thailand Sharp Angle Roads: https://maproulette.org/challenge/9792
 * Tunisia Invalid lanes: https://maproulette.org/browse/challenges/8885
 * Togo Sharp Angle Roads: https://maproulette.org/challenge/8051
 * Togo Crossing Roads: https://maproulette.org/challenge/8049﻿
