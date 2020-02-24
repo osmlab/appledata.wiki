@@ -56,9 +56,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Singapore -- all active challenges: https://maproulette.org/browse/projects/39172
 * South Korea -- all active challenges: https://maproulette.org/browse/projects/39283
 * Sri Lanka -- all active challenges: https://maproulette.org/browse/projects/39135
-* Taiwan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4211﻿
-* Taiwan Floating Ways: https://maproulette.org/challenge/4213
-* Taiwan Crossing Ways: https://maproulette.org/challenge/4214
+* Taiwan -- all active challenges: https://maproulette.org/browse/projects/39499
 * Thailand Connectivity Check: https://maproulette.org/challenge/9786
 * Thailand Sharp Angle Roads: https://maproulette.org/challenge/9792
 * Thailand Overlapping Lines: https://maproulette.org/challenge/9787
