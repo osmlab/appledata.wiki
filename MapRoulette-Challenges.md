@@ -476,6 +476,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Uganda Malformed roundabouts: https://maproulette.org/browse/challenges/8899
 * Uganda Connectivity Check: https://maproulette.org/challenge/9808
 * Uganda Sink Islands & Impossible Routing: https://maproulette.org/challenge/9810
+* Uganda Road Link Check: https://maproulette.org/challenge/8900
+* Uganda Sharp Angle Roads: https://maproulette.org/challenge/8893
 * Ukraine sharp road angles: https://maproulette.org/mr3/challenge/3531
 * Ukraine road links: https://maproulette.org/mr3/challenge/3532
 * Ukraine Connectivity Check: https://maproulette.org/challenge/3991	
