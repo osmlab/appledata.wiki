@@ -54,9 +54,8 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
 * Philippines -- all active challenges: https://maproulette.org/browse/projects/39286
 * Singapore -- all active challenges: https://maproulette.org/browse/projects/39172
-* South Korea overlapping ways: https://maproulette.org/mr3/challenge/3504/
+* South Korea -- all active challenges: https://maproulette.org/browse/projects/39283
 * Sri Lanka -- all active challenges: https://maproulette.org/browse/projects/39135
-* Sri Lanka Malformed Roundabouts: https://maproulette.org/challenge/9662
 * Taiwan Sink Islands and Impossible Routing: https://maproulette.org/challenge/4211﻿
 * Taiwan Floating Ways: https://maproulette.org/challenge/4213
 * Taiwan Crossing Ways: https://maproulette.org/challenge/4214
@@ -454,6 +453,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * South Africa Floating and Disconnected Roads: https://maproulette.org/challenge/4188﻿
 * South Africa Crossing roads: https://maproulette.org/browse/challenges/8863
 * South Africa Malformed Roundabouts: https://maproulette.org/challenge/9845
+* South Africa Sharp Angle Roads: https://maproulette.org/challenge/8856
 * South Korea sharp road angles: https://maproulette.org/mr3/challenge/3421
 * South Korea road links: https://maproulette.org/mr3/challenge/3422
 * South Korea building-road intersections: https://maproulette.org/mr3/challenge/3423
