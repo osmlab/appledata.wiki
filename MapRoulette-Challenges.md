@@ -59,13 +59,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Turkey abbreviated street names: https://maproulette.org/mr3/browse/challenges/2777
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Uzbekistan -- all active challenges: https://maproulette.org/browse/projects/39503
-* Vietnam Sharp Angle Roads: https://maproulette.org/challenge/7986﻿﻿﻿
-* Vietnam Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9830
-* Vietnam Invalid Turn Restrictions: https://maproulette.org/challenge/9836
-* Vietnam Malformed Roundabouts: https://maproulette.org/challenge/9834
-* Vietnam Overlapping Lines: https://maproulette.org/challenge/9827
-* Vietnam Road Link Check: https://maproulette.org/challenge/9832
-* Vietnam Sink Islands & Impossible Routing: https://maproulette.org/challenge/9826
+* Vietnam -- all active challenges: https://maproulette.org/browse/projects/39504
 
 <a name="europe"/>
 
