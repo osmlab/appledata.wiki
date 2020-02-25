@@ -503,6 +503,15 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Vietnam Crossing Roads: https://maproulette.org/challenge/7987﻿﻿
 * Vietnam Sink Islands and Impossible Routing: https://maproulette.org/challenge/7985
 * Vietnam Floating Roads: https://maproulette.org/challenge/7988
+* Vietnam Connectivity Check: https://maproulette.org/challenge/8906
+* Vietnam Crossing Roads: https://maproulette.org/challenge/8908
+* Vietnam Invalid Turn Restriction Check: https://maproulette.org/challenge/8915
+* Vietnam Invalid Turn Restrictions: https://maproulette.org/challenge/9836
+* Vietnam Malformed Roundabouts: https://maproulette.org/challenge/9834
+* Vietnam Overlapping Lines: https://maproulette.org/challenge/9827
+* Vietnam Road Link Check: https://maproulette.org/challenge/9832
+* Vietnam Sharp Angle Roads: https://maproulette.org/challenge/7986
+* Vietnam Sharp Angle Roads Update: https://maproulette.org/challenge/8913
 
 
 
