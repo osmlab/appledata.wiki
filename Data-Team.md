@@ -52,7 +52,7 @@ Below is a list of the team members supporting the mapping projects.
 | [SpatialInterest](https://www.openstreetmap.org/user/SpatialInterest) | [theplateau](https://www.openstreetmap.org/user/theplateau) 	 |
 | [tangomapper](https://www.openstreetmap.org/user/tangomapper) | [ZoyaSwims](https://www.openstreetmap.org/user/ZoyaSwims) 	 |
 | [CartoDog](https://www.openstreetmap.org/user/CartoDog) | [Kitty_Mars](https://www.openstreetmap.org/user/Kitty_Mars) 	 |
-| [cuemapper](https://www.openstreetmap.org/user/cuemapper) | [Amonite1025](https://www.openstreetmap.org/user/Amonite1025) 	 |
+| [cuemapper](https://www.openstreetmap.org/user/cuemapper) | [Suny2020](https://www.openstreetmap.org/user/Suny2020)  |
 | [FarmFreshMaps](https://www.openstreetmap.org/user/FarmFreshMaps) | [geo_roads](https://www.openstreetmap.org/user/geo_roads) 	 |
 | [animalkingdom](https://www.openstreetmap.org/user/animalkingdom) | [stampsNcharts](https://www.openstreetmap.org/user/stampsNcharts) 	 |
 | [bunty_6](https://www.openstreetmap.org/user/bunty_6) | [featuresfoods](https://www.openstreetmap.org/user/featuresfoods) 	 |
@@ -377,7 +377,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Raenbow](https://www.openstreetmap.org/user/Raenbow) | [Julebox](https://www.openstreetmap.org/user/Julebox) 	 |
 | [VectorIsBetter](https://www.openstreetmap.org/user/VectorIsBetter) | [HollyDay](https://www.openstreetmap.org/user/HollyDay) 	 |
 | [Imaginashun](https://www.openstreetmap.org/user/Imaginashun) | [Coffees_and_Mappys](https://www.openstreetmap.org/user/Coffees_and_Mappys) 	 |
-| [Suny2020](https://www.openstreetmap.org/user/Suny2020) 	 |
+| 	 |
 
 
 
