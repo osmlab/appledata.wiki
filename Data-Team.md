@@ -89,7 +89,6 @@ Below is a list of the team members supporting the mapping projects.
 | [CrocusHill](https://www.openstreetmap.org/user/CrocusHill) | [Dogpatch](https://www.openstreetmap.org/user/Dogpatch) 	 |
 | [PlazaBaquedano](https://www.openstreetmap.org/user/PlazaBaquedano) | [BalconesEscarpment](https://www.openstreetmap.org/user/BalconesEscarpment) 	 |
 | [LaMosquitia](https://www.openstreetmap.org/user/LaMosquitia) | [MtRainier](https://www.openstreetmap.org/user/MtRainier) 	 |
-| [Skokomish](https://www.openstreetmap.org/user/Skokomish) | [KohIBaba](https://www.openstreetmap.org/user/KohIBaba) 	 |
 | [CentralWestEnd](https://www.openstreetmap.org/user/CentralWestEnd) | [OriginalNorthwood](https://www.openstreetmap.org/user/OriginalNorthwood) 	 |
 | [Taulliraju](https://www.openstreetmap.org/user/Taulliraju) | [Chilliwack](https://www.openstreetmap.org/user/Chilliwack) 	 |
 | [Annapurna3](https://www.openstreetmap.org/user/Annapurna3) | [DarlingRiver](https://www.openstreetmap.org/user/DarlingRiver) 	 |
@@ -102,7 +101,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Eixample](https://www.openstreetmap.org/user/Eixample) | [Tchoupitoulas](https://www.openstreetmap.org/user/Tchoupitoulas) 	 |
 | [optimusnacho](https://www.openstreetmap.org/user/optimusnacho) | [MaddMapper](https://www.openstreetmap.org/user/MaddMapper) 	 |
 | [ruggs](https://www.openstreetmap.org/user/ruggs) | [Khiva12](https://www.openstreetmap.org/user/Khiva12) 	 |
-| [NantucketShoals](https://www.openstreetmap.org/user/NantucketShoals) | [TillamookBay](https://www.openstreetmap.org/user/TillamookBay) 	 |
+| [KohIBaba](https://www.openstreetmap.org/user/KohIBaba) | [TillamookBay](https://www.openstreetmap.org/user/TillamookBay) 	 |
 | [WedgewoodHouston](https://www.openstreetmap.org/user/WedgewoodHouston) | [TsangpoGorge](https://www.openstreetmap.org/user/TsangpoGorge) 	 |
 | [Tineretului](https://www.openstreetmap.org/user/Tineretului) | [Simbirsk](https://www.openstreetmap.org/user/Simbirsk) 	 |
 | [MarcyAve](https://www.openstreetmap.org/user/MarcyAve) | [Huascaran1](https://www.openstreetmap.org/user/Huascaran1) 	 |
@@ -110,14 +109,13 @@ Below is a list of the team members supporting the mapping projects.
 | [Nullarbor](https://www.openstreetmap.org/user/Nullarbor) | [LomasDelGuijarro](https://www.openstreetmap.org/user/LomasDelGuijarro) 	 |
 | [HindmarshSquare](https://www.openstreetmap.org/user/HindmarshSquare) | [4thandGill](https://www.openstreetmap.org/user/4thandGill) 	 |
 | [StateOfFranklin](https://www.openstreetmap.org/user/StateOfFranklin) | [JemaaElFna](https://www.openstreetmap.org/user/JemaaElFna) 	 |
-| [Pannonia](https://www.openstreetmap.org/user/Pannonia) | [RannOfKutch](https://www.openstreetmap.org/user/RannOfKutch) 	 |
+| [Pannonia](https://www.openstreetmap.org/user/Pannonia) | [MountKumotori](https://www.openstreetmap.org/user/MountKumotori) 	 |
 | [GarabogazBay](https://www.openstreetmap.org/user/GarabogazBay) | [WesternGhats](https://www.openstreetmap.org/user/WesternGhats) 	 |
 | [AltaiMountains](https://www.openstreetmap.org/user/AltaiMountains) | [CayosCochinos](https://www.openstreetmap.org/user/CayosCochinos) 	 |
 | [Holston](https://www.openstreetmap.org/user/Holston) | [AmbergrisCaye](https://www.openstreetmap.org/user/AmbergrisCaye) 	 |
-| [MountKumotori](https://www.openstreetmap.org/user/MountKumotori) | [Oxus](https://www.openstreetmap.org/user/Oxus) 	 |
 | [Tubbataha](https://www.openstreetmap.org/user/Tubbataha) | [RainbowReef](https://www.openstreetmap.org/user/RainbowReef) 	 |
 | [IslaContoy](https://www.openstreetmap.org/user/IslaContoy) | [Popolopen](https://www.openstreetmap.org/user/Popolopen) 	 |
-| [Liamuiga](https://www.openstreetmap.org/user/Liamuiga) | [DaleOfAire](https://www.openstreetmap.org/user/DaleOfAire) 	 |
+| [CowlesBog](https://www.openstreetmap.org/user/CowlesBog) | [DaleOfAire](https://www.openstreetmap.org/user/DaleOfAire) 	 |
 | [GobiDesert](https://www.openstreetmap.org/user/GobiDesert) | [Comayagua](https://www.openstreetmap.org/user/Comayagua) 	 |
 | [HavelockIsland](https://www.openstreetmap.org/user/HavelockIsland) | [AngriaBank](https://www.openstreetmap.org/user/AngriaBank) 	 |
 | [Darwaza](https://www.openstreetmap.org/user/Darwaza) | [Skagit2](https://www.openstreetmap.org/user/Skagit2) 	 |
@@ -309,7 +307,6 @@ Below is a list of the team members supporting the mapping projects.
 | [Harajuku](https://www.openstreetmap.org/user/Harajuku) | [ForestPark](https://www.openstreetmap.org/user/ForestPark) 	 |
 | [JebelQara](https://www.openstreetmap.org/user/JebelQara) | [Aoraki](https://www.openstreetmap.org/user/Aoraki) 	 |
 | [PiedmontPark](https://www.openstreetmap.org/user/PiedmontPark) | [Jungfrau9](https://www.openstreetmap.org/user/Jungfrau9) 	 |
-| [Gosaikunda](https://www.openstreetmap.org/user/Gosaikunda) | [CowlesBog](https://www.openstreetmap.org/user/CowlesBog) 	 |
 | [GreatBearLake](https://www.openstreetmap.org/user/GreatBearLake) | [HikkaduwaBeach](https://www.openstreetmap.org/user/HikkaduwaBeach) 	 |
 | [DentsDuMidi](https://www.openstreetmap.org/user/DentsDuMidi) | [BlackCanyon](https://www.openstreetmap.org/user/BlackCanyon) 	 |
 | [NatchezTrace](https://www.openstreetmap.org/user/NatchezTrace) | [CabinCreek01](https://www.openstreetmap.org/user/CabinCreek01) 	 |
@@ -321,7 +318,7 @@ Below is a list of the team members supporting the mapping projects.
 | [DollySods](https://www.openstreetmap.org/user/DollySods) | [AllisonRoad](https://www.openstreetmap.org/user/AllisonRoad) 	 |
 | [AlQuoz](https://www.openstreetmap.org/user/AlQuoz) | [SozhRiver](https://www.openstreetmap.org/user/SozhRiver) 	 |
 | [DnieperBasin](https://www.openstreetmap.org/user/DnieperBasin) | [Blachernae](https://www.openstreetmap.org/user/Blachernae) 	 |
-| [Chemeketa](https://www.openstreetmap.org/user/Chemeketa) | [GornergratMnt](https://www.openstreetmap.org/user/GornergratMnt) 	 |
+| [Coffees_and_Mappys](https://www.openstreetmap.org/user/Coffees_and_Mappys) | [GornergratMnt](https://www.openstreetmap.org/user/GornergratMnt) 	 |
 | [AmalfiCoast](https://www.openstreetmap.org/user/AmalfiCoast) | [BlueLagoon2](https://www.openstreetmap.org/user/BlueLagoon2) 	 |
 | [GlenwoodCanyon](https://www.openstreetmap.org/user/GlenwoodCanyon) | [GoldenGatePark](https://www.openstreetmap.org/user/GoldenGatePark) 	 |
 | [AngleTarn](https://www.openstreetmap.org/user/AngleTarn) | [Georgestown](https://www.openstreetmap.org/user/Georgestown) 	 |
@@ -376,9 +373,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Hightide10](https://www.openstreetmap.org/user/Hightide10) | [Pakuhi_Ahi](https://www.openstreetmap.org/user/Pakuhi_Ahi) 	 |
 | [Raenbow](https://www.openstreetmap.org/user/Raenbow) | [Julebox](https://www.openstreetmap.org/user/Julebox) 	 |
 | [VectorIsBetter](https://www.openstreetmap.org/user/VectorIsBetter) | [HollyDay](https://www.openstreetmap.org/user/HollyDay) 	 |
-| [Imaginashun](https://www.openstreetmap.org/user/Imaginashun) | [Coffees_and_Mappys](https://www.openstreetmap.org/user/Coffees_and_Mappys) 	 |
-| 	 |
-
+| [Imaginashun](https://www.openstreetmap.org/user/Imaginashun) |  	 |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
