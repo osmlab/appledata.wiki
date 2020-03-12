@@ -373,7 +373,7 @@ Below is a list of the team members supporting the mapping projects.
 | [Hightide10](https://www.openstreetmap.org/user/Hightide10) | [Pakuhi_Ahi](https://www.openstreetmap.org/user/Pakuhi_Ahi) 	 |
 | [Raenbow](https://www.openstreetmap.org/user/Raenbow) | [Julebox](https://www.openstreetmap.org/user/Julebox) 	 |
 | [VectorIsBetter](https://www.openstreetmap.org/user/VectorIsBetter) | [HollyDay](https://www.openstreetmap.org/user/HollyDay) 	 |
-| [Imaginashun](https://www.openstreetmap.org/user/Imaginashun) |  	 |
+| [Imaginashun](https://www.openstreetmap.org/user/Imaginashun) | [Chemeketa](https://www.openstreetmap.org/user/Chemeketa) 	 |
 
 
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
