@@ -72,7 +72,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Bulgaria -- all active challenges: https://maproulette.org/browse/projects/39165
 * Cyprus -- all active challenges: https://maproulette.org/browse/projects/39167
 * Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
-* Denmark Invalid Turn Restrictions: https://maproulette.org/challenge/9544
+* Finland -- all active challenges: https://maproulette.org/browse/projects/39458
 * Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
 * Greece -- all active challenges: https://maproulette.org/browse/projects/38853
 * Iceland -- all active challenges: https://maproulette.org/browse/projects/39461
@@ -83,9 +83,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Romania -- latest challenges: https://maproulette.org/browse/projects/38878
 * Russia -- latest challenges: https://maproulette.org/browse/projects/38972
 * Serbia -- latest challenges: https://maproulette.org/browse/projects/39136
-* Serbia Building-Road Intersections: https://maproulette.org/challenge/9777
 * Ukraine -- latest challenges: https://maproulette.org/browse/projects/38879
-* Ukraine Building-Road Intersections: https://maproulette.org/challenge/9818
 
 <a name="lac"/>
 
@@ -96,10 +94,10 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Bolivia -- all active challenges: https://maproulette.org/browse/projects/38986
 * Brazil -- all active challenges: https://maproulette.org/browse/projects/38970
-* Brazil Building-Road Intersections: https://maproulette.org/challenge/9502
 * Chile -- latest challenges: https://maproulette.org/browse/projects/38976
 * Colombia -- latest challenges: https://maproulette.org/browse/projects/38984
 * Costa Rica -- latest challenges: https://maproulette.org/browse/projects/39166
+* Dominican Republic -- latest challenges: https://maproulette.org/browse/projects/39220
 * Ecuador -- latest challenges: https://maproulette.org/browse/projects/38883
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * El Salvador -- all active challenges https://maproulette.org/browse/projects/38985 
@@ -113,12 +111,11 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 * Martinique Connectivity Check: https://maproulette.org/challenge/9312
 * Mexico -- latest challenges: https://maproulette.org/browse/projects/38855
 * Nicaragua -- all latest challenges: https://maproulette.org/browse/projects/38975
-* Nicaragua building-road intersections: https://maproulette.org/mr3/challenge/3760
 * Panama -- all latest challenges: https://maproulette.org/browse/projects/38877
 * Peru -- all latest challenges: https://maproulette.org/browse/projects/38881
-* Peru building-road intersections: https://maproulette.org/mr3/challenge/3551
 * Suriname Coastline Check: https://maproulette.org/challenge/8266
 * Uruguay -- all latest challenges: https://maproulette.org/browse/projects/39428
+* Venezuela -- all latest challenges: https://maproulette.org/browse/projects/39222
 * Venezuela Coastline Check: https://maproulette.org/challenge/8265
 
 ## Completed and old challenges
