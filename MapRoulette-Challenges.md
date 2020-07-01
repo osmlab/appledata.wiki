@@ -42,6 +42,7 @@ In MapRoulette you can either pick a random task to fix or click on a specific o
 
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
 * Bahrain -- all active challenges: https://maproulette.org/browse/projects/39430
+* Brunei -- all active challenges: https://maproulette.org/browse/projects/40689
 * Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
 * Hong Kong -- all active challenges: https://maproulette.org/browse/projects/39460
 * Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
