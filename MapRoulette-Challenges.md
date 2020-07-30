@@ -122,3 +122,5 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Uruguay -- all latest challenges: https://maproulette.org/browse/projects/39428
 * Venezuela -- all latest challenges: https://maproulette.org/browse/projects/39222
 * Venezuela Coastline Check: https://maproulette.org/challenge/8265
+
+Completed challenges from before February 2020 are [[Completed MapRoulette Challenges|here]].
