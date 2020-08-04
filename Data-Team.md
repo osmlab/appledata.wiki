@@ -1,5 +1,7 @@
 Below is a list of the team members supporting the mapping projects. 
 
+For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
+
 | Name 	 | Name |
 | ---------------- | ---------------- |
 | [aDSAT ](https://www.openstreetmap.org/user/aDSAT ) | [KingRichardV](https://www.openstreetmap.org/user/KingRichardV) 	 |
@@ -380,7 +382,3 @@ Below is a list of the team members supporting the mapping projects.
 | [SatsumasaLaMode](https://www.openstreetmap.org/user/SatsumasaLaMode) | [mullica_q](https://www.openstreetmap.org/user/mullica_q) 	 |
 | [tufahtayiim](https://www.openstreetmap.org/user/tufahtayiim) 	 |
 
-
-
-
-For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
