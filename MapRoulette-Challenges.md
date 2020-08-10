@@ -102,12 +102,12 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Chile -- latest challenges: https://maproulette.org/browse/projects/38976
 * Colombia -- latest challenges: https://maproulette.org/browse/projects/38984
 * Costa Rica -- latest challenges: https://maproulette.org/browse/projects/39166
+* Cuba -- latest challenges: https://maproulette.org/browse/projects/40665
 * Dominican Republic -- latest challenges: https://maproulette.org/browse/projects/39220
 * Ecuador -- latest challenges: https://maproulette.org/browse/projects/38883
 * Ecuador Coastline Check: https://maproulette.org/challenge/8260
 * El Salvador -- all active challenges https://maproulette.org/browse/projects/38985 
-* French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
-* French Guiana Coastline Check: https://maproulette.org/challenge/8262	
+* French Guiana -- all active challenges https://maproulette.org/browse/projects/41185
 * Guatemala -- all active challenges: https://maproulette.org/browse/projects/38977
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
 * Haiti -- all active challenges: https://maproulette.org/browse/projects/39078
