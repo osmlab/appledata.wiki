@@ -144,6 +144,7 @@ This is a list of MapRoulette challenges that we posted that have been finished,
 * Greece Sink Islands & Impossible Routing: https://maproulette.org/challenge/8928
 * Grenada Impossible Routing and Sink Islands: https://maproulette.org/challenge/4079
 * Guadeloupe Sink Islands and Impossible Routing: https://maproulette.org/challenge/4019
+* Guadeloupe Sink Islands & Impossible Routing: https://maproulette.org/challenge/9266
 * Haiti Sink Islands and Impossible Routing: https://maproulette.org/challenge/4020
 * Haiti Sharp Angle Roads: https://maproulette.org/challenge/4023
 * Hong Kong sharp road angles: https://maproulette.org/challenge/3908
@@ -198,6 +199,7 @@ This is a list of MapRoulette challenges that we posted that have been finished,
 * Malaysia Road Link Check: https://maproulette.org/challenge/8554
 * Malaysia Sharp Angle Roads Update: https://maproulette.org/challenge/8557
 * Martinique Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9315
+* Martinique Connectivity Check: https://maproulette.org/challenge/9312
 * Mexico Connectivity Check: https://maproulette.org/challenge/9677
 * Mexico Crossing Roads: https://maproulette.org/challenge/9678
 * Mexico Floating Ways & Disconnected Roads: https://maproulette.org/challenge/9684
