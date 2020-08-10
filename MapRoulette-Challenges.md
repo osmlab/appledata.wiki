@@ -95,8 +95,8 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 ### Latin America & Caribbean
 
 * Fixing protected area tagging in the Caribbean: https://maproulette.org/browse/challenges/10215
+* Caribbean Islands -- all active challenges https://maproulette.org/browse/projects/40697
 * Argentina -- all active challenges https://maproulette.org/browse/projects/39170
-* Barbados Building-Road Intersections: https://maproulette.org/challenge/4000
 * Bolivia -- all active challenges: https://maproulette.org/browse/projects/38986
 * Brazil -- all active challenges: https://maproulette.org/browse/projects/38970
 * Chile -- latest challenges: https://maproulette.org/browse/projects/38976
@@ -108,12 +108,10 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * El Salvador -- all active challenges https://maproulette.org/browse/projects/38985 
 * French Guiana Impossible Routing and Sink Islands: https://maproulette.org/challenge/4147﻿
 * French Guiana Coastline Check: https://maproulette.org/challenge/8262	
-* Guadeloupe Sink Islands & Impossible Routing: https://maproulette.org/challenge/9266
 * Guatemala -- all active challenges: https://maproulette.org/browse/projects/38977
 * Guyana Coastline Check: https://maproulette.org/challenge/8264
 * Haiti -- all active challenges: https://maproulette.org/browse/projects/39078
 * Honduras -- all active challenges: https://maproulette.org/browse/projects/39174
-* Martinique Connectivity Check: https://maproulette.org/challenge/9312
 * Mexico -- latest challenges: https://maproulette.org/browse/projects/38855
 * Nicaragua -- all latest challenges: https://maproulette.org/browse/projects/38975
 * Panama -- all latest challenges: https://maproulette.org/browse/projects/38877
