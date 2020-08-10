@@ -1,4 +1,4 @@
-This is a list of MapRoulette challenges that we posted that have been finished, accurate as of February 2020. More have been finished since then.
+This is a list of [[MapRoulette Challenges]] that we posted that have been finished, accurate as of February 2020. More have been finished since then.
 
 ## Completed and old challenges
 
