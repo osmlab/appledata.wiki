@@ -36,6 +36,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Reunion -- all active challenges: https://maproulette.org/browse/projects/39497
 * Rwanda -- all active challenges: https://maproulette.org/browse/projects/39498
 * South Africa -- all active challenges: https://maproulette.org/browse/projects/39168
+* Sudan -- all active challenges: https://maproulette.org/browse/projects/41145
 * Tanzania -- all active challenges: https://maproulette.org/browse/projects/39141
 * Togo -- all active challenges: https://maproulette.org/browse/projects/39501
 * Tunisia -- all active challenges:https://maproulette.org/browse/projects/39502
@@ -67,6 +68,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Turkey building-road intersections: https://maproulette.org/mr3/browse/challenges/2778
 * Uzbekistan -- all active challenges: https://maproulette.org/browse/projects/39503
 * Vietnam -- all active challenges: https://maproulette.org/browse/projects/39504
+* Yemen -- all active challenges: https://maproulette.org/browse/projects/40686
 
 <a name="europe"/>
 
@@ -87,6 +89,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Malta -- all active challenges: https://maproulette.org/browse/projects/39470
 * Moldova -- all active challenges: https://maproulette.org/browse/projects/38995
 * Montenegro -- all active challenges: https://maproulette.org/browse/projects/39474
+* North Macedonia -- all active challenges: https://maproulette.org/browse/projects/40680
 * Romania -- latest challenges: https://maproulette.org/browse/projects/38878
 * Russia -- latest challenges: https://maproulette.org/browse/projects/38972
 * Serbia -- latest challenges: https://maproulette.org/browse/projects/39136
