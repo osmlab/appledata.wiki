@@ -58,6 +58,9 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
 * Macau -- all active challenges: https://maproulette.org/browse/projects/39468
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
+* Mongolia -- all active challenges: https://maproulette.org/browse/projects/40677
+* Myanmar -- all active challenges: https://maproulette.org/browse/projects/40679
+* Nepal -- all active challenges: https://maproulette.org/browse/projects/40678
 * Philippines -- all active challenges: https://maproulette.org/browse/projects/39286
 * Singapore -- all active challenges: https://maproulette.org/browse/projects/39172
 * South Korea -- all active challenges: https://maproulette.org/browse/projects/39283
