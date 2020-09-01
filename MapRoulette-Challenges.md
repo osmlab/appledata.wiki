@@ -28,6 +28,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Algeria Floating Ways: https://maproulette.org/challenge/4097﻿
 * Algeria Connectivity Check: https://maproulette.org/challenge/4098﻿
 * Angola -- all active challenges: https://maproulette.org/browse/projects/39139
+* Ethiopia -- all active challenges: https://maproulette.org/browse/projects/40668
 * Kenya -- all active challenges: https://maproulette.org/browse/projects/39464
 * Madagascar -- all active challenges: https://maproulette.org/browse/projects/39469
 * Morocco -- all active challenges: https://maproulette.org/browse/projects/39481
@@ -46,6 +47,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
 * Bahrain -- all active challenges: https://maproulette.org/browse/projects/39430
+* Bangladesh -- all active challenges: https://maproulette.org/browse/projects/40656
 * Brunei -- all active challenges: https://maproulette.org/browse/projects/40689
 * Georgia -- all active challenges: https://maproulette.org/browse/projects/39459
 * Hong Kong -- all active challenges: https://maproulette.org/browse/projects/39460
