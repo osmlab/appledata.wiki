@@ -214,7 +214,7 @@ For more information please contact our community project lead [Andrew Wiseman](
 | [Aiviekste](https://www.openstreetmap.org/user/Aiviekste) | [AlumRock](https://www.openstreetmap.org/user/AlumRock) 	 |
 | [AntelopeCliif](https://www.openstreetmap.org/user/AntelopeCliif) | [Belletower](https://www.openstreetmap.org/user/Belletower) 	 |
 | [BeiraLake](https://www.openstreetmap.org/user/BeiraLake) | [EmbarcaderoPier](https://www.openstreetmap.org/user/EmbarcaderoPier) 	 |
-| [Fjällsjöälven](https://www.openstreetmap.org/user/Fjällsjöälven) | [BeltWoods](https://www.openstreetmap.org/user/BeltWoods) 	 |
+| [Fjallsjoalven](https://www.openstreetmap.org/user/Fjallsjoalven) | [BeltWoods](https://www.openstreetmap.org/user/BeltWoods) 	 |
 | [CedarSwamp](https://www.openstreetmap.org/user/CedarSwamp) | [DnieperBeck](https://www.openstreetmap.org/user/DnieperBeck) 	 |
 | [Admasawi](https://www.openstreetmap.org/user/Admasawi) | [Msalmanq](https://www.openstreetmap.org/user/Msalmanq) 	 |
 | [NorthwestPassage](https://www.openstreetmap.org/user/NorthwestPassage) | [QuackLake](https://www.openstreetmap.org/user/QuackLake) 	 |
