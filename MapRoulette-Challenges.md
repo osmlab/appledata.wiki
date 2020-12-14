@@ -81,6 +81,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Azores/Madeira Crossing Roads: https://maproulette.org/challenge/9108
 * Azores/Madeira Malformed Roundabouts: https://maproulette.org/challenge/9112
 * Belarus -- all active challenges: https://maproulette.org/browse/projects/38978
+* Bosnia and Herzegovina -- all active challenges: https://maproulette.org/browse/projects/40191
 * Bulgaria -- all active challenges: https://maproulette.org/browse/projects/39165
 * Cyprus -- all active challenges: https://maproulette.org/browse/projects/39167
 * Denmark -- all active challenges: https://maproulette.org/browse/projects/39285
