@@ -55,6 +55,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Indonesia -- all active challenges: https://maproulette.org/browse/projects/39171
 * Iran -- all active challenges: https://maproulette.org/browse/projects/39282
 * Kuwait -- all active challenges: https://maproulette.org/browse/projects/39467
+* Kyrgyzstan -- all active challenges https://maproulette.org/browse/projects/41140
 * Lebanon Building-Road Intersections: https://maproulette.org/challenge/9649
 * Macau -- all active challenges: https://maproulette.org/browse/projects/39468
 * Malaysia -- all active challenges: https://maproulette.org/browse/projects/39169
