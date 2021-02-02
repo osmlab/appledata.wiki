@@ -26,32 +26,56 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Fixing protected area tagging in Africa: https://maproulette.org/browse/challenges/10847
 * Algeria: https://maproulette.org/browse/projects/40692
 * Angola: https://maproulette.org/browse/projects/39139
+* Benin: https://maproulette.org/browse/projects/40690
+* Bostwana: https://maproulette.org/browse/projects/40659
+* Burkina Faso: https://maproulette.org/browse/projects/40660
+* Cameroon: https://maproulette.org/browse/projects/40663
+* Cote d’Ivoire: https://maproulette.org/browse/projects/40664
+* Dem Congo: https://maproulette.org/browse/projects/40666
+* Egypt: https://maproulette.org/browse/projects/40667
 * Ethiopia: https://maproulette.org/browse/projects/40668
+* Ghana: https://maproulette.org/browse/projects/40669
+* Guinea: https://maproulette.org/browse/projects/40687
+* Jamaica: https://maproulette.org/browse/projects/40670
 * Kenya: https://maproulette.org/browse/projects/39464
+* Libya: https://maproulette.org/browse/projects/41182
 * Madagascar: https://maproulette.org/browse/projects/39469
+* Mali: https://maproulette.org/browse/projects/41141
+* Mauritius: https://maproulette.org/browse/projects/40676
 * Morocco: https://maproulette.org/browse/projects/39481
+* Mozambique: https://maproulette.org/browse/projects/41142
 * Nigeria: https://maproulette.org/browse/projects/39482
+* Republic of Congo: https://maproulette.org/browse/projects/40683
 * Reunion: https://maproulette.org/browse/projects/39497
 * Rwanda: https://maproulette.org/browse/projects/39498
+* Senegal: https://maproulette.org/browse/projects/41144
 * South Africa: https://maproulette.org/browse/projects/39168
 * Sudan: https://maproulette.org/browse/projects/41145
 * Tanzania: https://maproulette.org/browse/projects/39141
 * Togo: https://maproulette.org/browse/projects/39501
 * Tunisia:https://maproulette.org/browse/projects/39502
 * Uganda: https://maproulette.org/browse/projects/38973
-
+* Zambia: https://maproulette.org/browse/projects/41147
+* Zimbabwe: https://maproulette.org/browse/projects/41148
 <a name="asia"/>
 
 ### Asia
 
 * Fixing protected area tagging in the Indian and Pacific Oceans: https://maproulette.org/browse/challenges/10850
+* Afghanistan: https://maproulette.org/browse/projects/40693 
+* Armenia: https://maproulette.org/browse/projects/40657 
+* Azerbaijan: https://maproulette.org/browse/projects/40658
 * Bahrain: https://maproulette.org/browse/projects/39430
 * Bangladesh: https://maproulette.org/browse/projects/40656
 * Brunei: https://maproulette.org/browse/projects/40689
+* Cambodia: https://maproulette.org/browse/projects/40662
+* China: https://maproulette.org/browse/projects/39223
 * Georgia: https://maproulette.org/browse/projects/39459
 * Hong Kong: https://maproulette.org/browse/projects/39460
 * Indonesia: https://maproulette.org/browse/projects/39171
 * Iran: https://maproulette.org/browse/projects/39282
+* Jordan: https://maproulette.org/browse/projects/40672
+* Kazakhstan: https://maproulette.org/browse/projects/40673
 * Kuwait: https://maproulette.org/browse/projects/39467
 * Kyrgyzstan: https://maproulette.org/browse/projects/41140
 * Lebanon: https://maproulette.org/browse/projects/40675
@@ -60,12 +84,17 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Mongolia: https://maproulette.org/browse/projects/40677
 * Myanmar: https://maproulette.org/browse/projects/40679
 * Nepal: https://maproulette.org/browse/projects/40678
+* Oman: https://maproulette.org/browse/projects/40681
+* Pakistan: https://maproulette.org/browse/projects/40694
 * Philippines: https://maproulette.org/browse/projects/39286
 * Singapore: https://maproulette.org/browse/projects/39172
 * South Korea: https://maproulette.org/browse/projects/39283
 * Sri Lanka: https://maproulette.org/browse/projects/39135
+* Syria: https://maproulette.org/browse/projects/41146
 * Taiwan: https://maproulette.org/browse/projects/39499
 * Thailand: https://maproulette.org/browse/projects/39500
+* Turkmenistan: https://maproulette.org/browse/projects/40684
+* Qatar: https://maproulette.org/browse/projects/40682
 * Uzbekistan: https://maproulette.org/browse/projects/39503
 * Vietnam: https://maproulette.org/browse/projects/39504
 * Yemen: https://maproulette.org/browse/projects/40686
@@ -76,6 +105,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 
 * Albania: https://maproulette.org/browse/projects/39429
 * Belarus: https://maproulette.org/browse/projects/38978
+* Belize: https://maproulette.org/browse/projects/40691
 * Bosnia and Herzegovina: https://maproulette.org/browse/projects/40191
 * Bulgaria: https://maproulette.org/browse/projects/39165
 * Cyprus: https://maproulette.org/browse/projects/39167
@@ -111,12 +141,14 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Ecuador: https://maproulette.org/browse/projects/38883
 * El Salvador: https://maproulette.org/browse/projects/38985 
 * French Guiana: https://maproulette.org/browse/projects/41185
+* Guadeloupe: https://maproulette.org/browse/projects/40688
 * Guatemala: https://maproulette.org/browse/projects/38977
 * Haiti: https://maproulette.org/browse/projects/39078
 * Honduras: https://maproulette.org/browse/projects/39174
 * Mexico: https://maproulette.org/browse/projects/38855
 * Nicaragua: https://maproulette.org/browse/projects/38975
 * Panama: https://maproulette.org/browse/projects/38877
+* Paraguay: https://maproulette.org/browse/projects/41183
 * Peru: https://maproulette.org/browse/projects/38881
 * Uruguay: https://maproulette.org/browse/projects/39428
 * Venezuela: https://maproulette.org/browse/projects/39222
