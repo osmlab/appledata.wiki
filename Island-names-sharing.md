@@ -40,7 +40,7 @@ TBD
 ### Data Catalog
 
 | Name    | Shape Count | Projection | Link |
-| ------------|-------------|--------------|-------------------------------------------------------------------|------------|------------|
+| ------------|-------------|--------------|------------|
 | Island names    | X   | [EPSG:4326](http://www.epsg-registry.org/report.htm?type=selection&entity=urn:ogc:def:crs:EPSG::4326&reportDetail=short&style=urn:uuid:report-style:default-with-code&style_name=OGP%20Default%20With%20Code&title=EPSG:4326)  | [Download]   |
 
 
