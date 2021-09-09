@@ -5,9 +5,6 @@ There are two options for the island names sharing. A short version (similar to 
 
 ## Island names
 
-
-## Introduction
-
 Apple is sharing island name data (link here) in multiple languages for various islands. This contribution is made available for use under the OpenStreetMap [ODbL](https://opendatacommons.org/licenses/odbl/) license. The data includes names in different languages collected by (TBD). 
 
 # Long version
@@ -15,17 +12,17 @@ Apple is sharing island name data (link here) in multiple languages for various 
 ## Island names
 
 
-## Introduction
+### Introduction
 
 Apple is sharing island name data in multiple languages for various islands.
 
 
-## License
+### License
 
 This contribution is made available for use under the OpenStreetMap [ODbL](https://opendatacommons.org/licenses/odbl/) license. 
 
 
-## Documentation
+### Documentation
 
 **Included data**
 
@@ -40,7 +37,7 @@ TBD
 TBD
 
 
-## Data Catalog
+### Data Catalog
 
 | Name    | Shape Count | Projection | Link |
 | ------------|-------------|--------------|-------------------------------------------------------------------|------------|------------|
@@ -49,9 +46,9 @@ TBD
 
 
 
-## Additional Information
+### Additional Information
 For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman).
 
 
-## Comments
+### Comments
 If you are interested in importing the data, please review the OSM [Import Guidelines](https://wiki.openstreetmap.org/wiki/Import/Guidelines) and [Automated Edits Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct).
