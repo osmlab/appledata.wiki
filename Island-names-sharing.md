@@ -1,18 +1,18 @@
 There are two options for the island names sharing. A short version (similar to ferries) and a long version (similar to building sharing). Personally I think the longer one would be better.
 
-**# Short version**
+# Short version
 
 
-# Island names
+## Island names
 
 
 ## Introduction
 
 Apple is sharing island name data (link here) in multiple languages for various islands. This contribution is made available for use under the OpenStreetMap [ODbL](https://opendatacommons.org/licenses/odbl/) license. The data includes names in different languages collected by (TBD). 
 
-**# Long version**
+# Long version
 
-# Island names
+## Island names
 
 
 ## Introduction
