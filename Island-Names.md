@@ -14,7 +14,7 @@ Names of 44 islands in 4 different languages.
 
 **Creation process**
 
-The names were compiled by industry expert researchers with local knowledge
+The names were compiled by industry expert researchers with local knowledge.
 
 
 ### Data Catalog
