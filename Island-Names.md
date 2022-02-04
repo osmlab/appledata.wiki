@@ -1,5 +1,3 @@
-## Island names
-
 ### Introduction
 
 Apple is sharing island name data in multiple languages for various islands.
