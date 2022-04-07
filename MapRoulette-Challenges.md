@@ -28,6 +28,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Angola: https://maproulette.org/browse/projects/39139
 * Benin: https://maproulette.org/browse/projects/40690
 * Bostwana: https://maproulette.org/browse/projects/40659
+* Burundii: https://maproulette.org/browse/projects/40661
 * Burkina Faso: https://maproulette.org/browse/projects/40660
 * Cameroon: https://maproulette.org/browse/projects/40663
 * Cote d’Ivoire: https://maproulette.org/browse/projects/40664
@@ -73,6 +74,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Georgia: https://maproulette.org/browse/projects/39459
 * Hong Kong: https://maproulette.org/browse/projects/39460
 * Indonesia: https://maproulette.org/browse/projects/39171
+* Iraq: https://maproulette.org/browse/projects/40671
 * Iran: https://maproulette.org/browse/projects/39282
 * Jordan: https://maproulette.org/browse/projects/40672
 * Kazakhstan: https://maproulette.org/browse/projects/40673
@@ -95,6 +97,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Thailand: https://maproulette.org/browse/projects/39500
 * Turkmenistan: https://maproulette.org/browse/projects/40684
 * Qatar: https://maproulette.org/browse/projects/40682
+* United Arab Emirates: https://maproulette.org/browse/projects/40685
 * Uzbekistan: https://maproulette.org/browse/projects/39503
 * Vietnam: https://maproulette.org/browse/projects/39504
 * Yemen: https://maproulette.org/browse/projects/40686
@@ -129,7 +132,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 ### Latin America & Caribbean
 
 * Fixing protected area tagging in the Caribbean: https://maproulette.org/browse/challenges/10215
-* Caribbean Islands: https://maproulette.org/browse/projects/40697
+* Caribbean region: https://maproulette.org/browse/projects/40697
 * Argentina: https://maproulette.org/browse/projects/39170
 * Bolivia: https://maproulette.org/browse/projects/38986
 * Brazil: https://maproulette.org/browse/projects/38970
