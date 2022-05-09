@@ -1,7 +1,3 @@
-Below is a list of the team members supporting the mapping projects. 
-
-For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
-
 | Name 	 | Name |
 | ---------------- | ---------------- |
 | [LessThan3Nodes](https://www.openstreetmap.org/user/LessThan3Nodes) | [Josefstadt](https://www.openstreetmap.org/user/Josefstadt) |
@@ -180,5 +176,4 @@ For more information please contact our community project lead [Andrew Wiseman](
 | [Fernandina1](https://www.openstreetmap.org/user/Fernandina1) | [pale_blue_dot](https://www.openstreetmap.org/user/pale_blue_dot) |
 | [Ometepe](https://www.openstreetmap.org/user/Ometepe) | [FlyTy](https://www.openstreetmap.org/user/FlyTy) |
 | [Casentenisi](https://www.openstreetmap.org/user/Casentenisi) | [Human1each](https://www.openstreetmap.org/user/Human1each) |
-| [Josefstadt](https://www.openstreetmap.org/user/Josefstadt) | [PumpkinPieAficionado](https://www.openstreetmap.org/user/PumpkinPieAficionado) |
-| [ErzsebetTer](https://www.openstreetmap.org/user/ErzsebetTer) | [NittyGrittyInTheCity](https://www.openstreetmap.org/user/NittyGrittyInTheCity) |
+| [NittyGrittyInTheCity](https://www.openstreetmap.org/user/NittyGrittyInTheCity) | [PumpkinPieAficionado](https://www.openstreetmap.org/user/PumpkinPieAficionado) |
