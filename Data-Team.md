@@ -1,3 +1,7 @@
+Below is a list of the team members supporting the mapping projects.
+
+For more information please contact our community project lead [Andrew Wiseman](https://www.openstreetmap.org/user/andrewwiseman)
+
 | Name 	 | Name |
 | ---------------- | ---------------- |
 | [cartogram](https://www.openstreetmap.org/user/cartogram) | [feta2](https://www.openstreetmap.org/user/feta2) 	 |
