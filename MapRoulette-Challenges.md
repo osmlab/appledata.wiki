@@ -28,7 +28,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Angola: https://maproulette.org/browse/projects/39139
 * Benin: https://maproulette.org/browse/projects/40690
 * Bostwana: https://maproulette.org/browse/projects/40659
-* Burundii: https://maproulette.org/browse/projects/40661
+* Burundi: https://maproulette.org/browse/projects/40661
 * Burkina Faso: https://maproulette.org/browse/projects/40660
 * Cameroon: https://maproulette.org/browse/projects/40663
 * Cote d’Ivoire: https://maproulette.org/browse/projects/40664
