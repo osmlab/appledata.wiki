@@ -37,7 +37,6 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Ethiopia: https://maproulette.org/browse/projects/40668
 * Ghana: https://maproulette.org/browse/projects/40669
 * Guinea: https://maproulette.org/browse/projects/40687
-* Jamaica: https://maproulette.org/browse/projects/40670
 * Kenya: https://maproulette.org/browse/projects/39464
 * Libya: https://maproulette.org/browse/projects/41182
 * Madagascar: https://maproulette.org/browse/projects/39469
@@ -148,6 +147,7 @@ For more information, please contact [Andrew Wiseman](https://www.openstreetmap.
 * Guatemala: https://maproulette.org/browse/projects/38977
 * Haiti: https://maproulette.org/browse/projects/39078
 * Honduras: https://maproulette.org/browse/projects/39174
+* Jamaica: https://maproulette.org/browse/projects/40670
 * Mexico: https://maproulette.org/browse/projects/38855
 * Nicaragua: https://maproulette.org/browse/projects/38975
 * Panama: https://maproulette.org/browse/projects/38877
