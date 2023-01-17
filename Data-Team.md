@@ -181,3 +181,4 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [MercedarioMountain](https://www.openstreetmap.org/user/MercedarioMountain) | [RezovskiCreek](https://www.openstreetmap.org/user/RezovskiCreek) 	 |
 | [WardijaRidge](https://www.openstreetmap.org/user/WardijaRidge) | [MountLoolmalasin](https://www.openstreetmap.org/user/MountLoolmalasin) 	 |
 | [Mapperson](https://www.openstreetmap.org/user/Mapperson) 	 | [MountArarat](https://www.openstreetmap.org/user/MountArarat) |
+| [MarkaguntPlateau](https://www.openstreetmap.org/user/MarkaguntPlateau) | [GuaviareRiver](https://www.openstreetmap.org/user/GuaviareRiver) |
