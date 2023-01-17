@@ -180,4 +180,4 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [LechuguillaDesert](https://www.openstreetmap.org/user/LechuguillaDesert) | [WadiWishkaDam](https://www.openstreetmap.org/user/WadiWishkaDam) 	 |
 | [MercedarioMountain](https://www.openstreetmap.org/user/MercedarioMountain) | [RezovskiCreek](https://www.openstreetmap.org/user/RezovskiCreek) 	 |
 | [WardijaRidge](https://www.openstreetmap.org/user/WardijaRidge) | [MountLoolmalasin](https://www.openstreetmap.org/user/MountLoolmalasin) 	 |
-| [Mapperson](https://www.openstreetmap.org/user/Mapperson) 	 |
+| [Mapperson](https://www.openstreetmap.org/user/Mapperson) 	 | [MountArarat] (https://www.openstreetmap.org/user/MountArarat) |
