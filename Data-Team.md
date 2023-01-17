@@ -182,3 +182,12 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [WardijaRidge](https://www.openstreetmap.org/user/WardijaRidge) | [MountLoolmalasin](https://www.openstreetmap.org/user/MountLoolmalasin) 	 |
 | [Mapperson](https://www.openstreetmap.org/user/Mapperson) 	 | [MountArarat](https://www.openstreetmap.org/user/MountArarat) |
 | [MarkaguntPlateau](https://www.openstreetmap.org/user/MarkaguntPlateau) | [GuaviareRiver](https://www.openstreetmap.org/user/GuaviareRiver) |
+| [LakeBaikal](https://www.openstreetmap.org/user/LakeBaikal) | [MountParnis](https://www.openstreetmap.org/user/MountParnis) |
+| [KhoperRiver](https://www.openstreetmap.org/user/KhoperRiver) | [ParmaCanal](https://www.openstreetmap.org/user/ParmaCanal) |
+| [MountBabia](https://www.openstreetmap.org/user/MountBabia) | [Lake Towada](https://www.openstreetmap.org/user/Lake%20Towada) |
+| [Vermont22](https://www.openstreetmap.org/user/Vermont22) | [LakeNasser](https://www.openstreetmap.org/user/LakeNasser) |
+| [Toluca](https://www.openstreetmap.org/user/Toluca) | [Altiplano14](https://www.openstreetmap.org/user/Altiplano14) |
+| [KapuasRiver](https://www.openstreetmap.org/user/KapuasRiver) | [SetonCanal](https://www.openstreetmap.org/user/SetonCanal) |
+| [LakePoyang](https://www.openstreetmap.org/user/LakePoyang) | [MountShasta](https://www.openstreetmap.org/user/MountShasta) |
+| [MapMagics](https://www.openstreetmap.org/user/MapMagics) | [MissMarcoPolo](https://www.openstreetmap.org/user/MissMarcoPolo) |
+| [OSMCowboy](https://www.openstreetmap.org/user/OSMCowboy) | [Leoriversf](https://www.openstreetmap.org/user/Leoriversf) |
