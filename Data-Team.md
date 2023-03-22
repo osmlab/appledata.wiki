@@ -166,7 +166,7 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [AltiplanoPlateau](https://www.openstreetmap.org/user/AltiplanoPlateau) | [SalweenRiver](https://www.openstreetmap.org/user/SalweenRiver) 	 |
 | [CorinthCanal](https://www.openstreetmap.org/user/CorinthCanal) | [LakeBato](https://www.openstreetmap.org/user/LakeBato) 	 |
 | [MountPinatubo](https://www.openstreetmap.org/user/MountPinatubo) | [BavarianPlateau](https://www.openstreetmap.org/user/BavarianPlateau) 	 |
-| [IrtyshRiver](https://www.openstreetmap.org/user/IrtyshRiver) | [MountApo](https://www.openstreetmap.org/user/MountApo) 	 |
+| [IrtyshRiver](https://www.openstreetmap.org/user/IrtyshRiver) | [MountApo](https://www.openstreetmap.org/user/MountApo) 	 |"
 | [LakeBuhi](https://www.openstreetmap.org/user/LakeBuhi) | [FanSiPeak](https://www.openstreetmap.org/user/FanSiPeak) 	 |
 | [MongolianPlateau](https://www.openstreetmap.org/user/MongolianPlateau) | [OlenyokRiver](https://www.openstreetmap.org/user/OlenyokRiver) 	 |
 | [CaledonianCanal](https://www.openstreetmap.org/user/CaledonianCanal) | [LakeArendsee](https://www.openstreetmap.org/user/LakeArendsee) 	 |
