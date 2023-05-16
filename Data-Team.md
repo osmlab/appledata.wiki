@@ -2,7 +2,7 @@ Below is a list of the team members supporting the mapping projects.
 
 For more information please contact Teddy Ahlvin, our community project lead, via [email](mailto:tahlvin@apple.com) or [OSM](https://www.openstreetmap.org/user/LessThan3Nodes).
 
-[| Name 	 | Name |
+| Name 	 | Name |
 | ---------------- | ---------------- |
 | [GneissBaker](https://www.openstreetmap.org/user/GneissBaker) | [ChromeLotus](https://www.openstreetmap.org/user/ChromeLotus) 	 |
 | [Lauxsin](https://www.openstreetmap.org/user/Lauxsin) | [Kuskokwim](https://www.openstreetmap.org/user/Kuskokwim) 	 |
@@ -184,5 +184,3 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [MountShasta](https://www.openstreetmap.org/user/MountShasta) | [MapMagics](https://www.openstreetmap.org/user/MapMagics) 	 |
 | [MissMarcoPolo](https://www.openstreetmap.org/user/MissMarcoPolo) | [OSMCowboy](https://www.openstreetmap.org/user/OSMCowboy) 	 |
 | [Leoriversf](https://www.openstreetmap.org/user/Leoriversf) 	 |
-
-](https://github.geo.apple.com/andrew-wiseman/OSMcommunity/wiki/Apple-Data-Team)
