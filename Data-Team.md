@@ -184,3 +184,4 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [MountShasta](https://www.openstreetmap.org/user/MountShasta) | [MapMagics](https://www.openstreetmap.org/user/MapMagics) 	 |
 | [MissMarcoPolo](https://www.openstreetmap.org/user/MissMarcoPolo) | [OSMCowboy](https://www.openstreetmap.org/user/OSMCowboy) 	 |
 | [Leoriversf](https://www.openstreetmap.org/user/Leoriversf) 	 |
+
