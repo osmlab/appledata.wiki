@@ -185,23 +185,3 @@ For more information please contact Teddy Ahlvin, our community project lead, vi
 | [MissMarcoPolo](https://www.openstreetmap.org/user/MissMarcoPolo) | [OSMCowboy](https://www.openstreetmap.org/user/OSMCowboy) 	 |
 | [Leoriversf](https://www.openstreetmap.org/user/Leoriversf) 	 |
 
-| [MountPinatubo](https://www.openstreetmap.org/user/MountPinatubo) | [BavarianPlateau](https://www.openstreetmap.org/user/BavarianPlateau) 	 |
-| [IrtyshRiver](https://www.openstreetmap.org/user/IrtyshRiver) | [MountApo](https://www.openstreetmap.org/user/MountApo) 	 |
-| [LakeBuhi](https://www.openstreetmap.org/user/LakeBuhi) | [FanSiPeak](https://www.openstreetmap.org/user/FanSiPeak) 	 |
-| [MongolianPlateau](https://www.openstreetmap.org/user/MongolianPlateau) | [OlenyokRiver](https://www.openstreetmap.org/user/OlenyokRiver) 	 |
-| [CaledonianCanal](https://www.openstreetmap.org/user/CaledonianCanal) | [LakeArendsee](https://www.openstreetmap.org/user/LakeArendsee) 	 |
-| [SlieveCroob](https://www.openstreetmap.org/user/SlieveCroob) | [Mesata](https://www.openstreetmap.org/user/Mesata) 	 |
-| [KeelePeak](https://www.openstreetmap.org/user/KeelePeak) | [Swedishcanal](https://www.openstreetmap.org/user/Swedishcanal) 	 |
-| [AttabadLake](https://www.openstreetmap.org/user/AttabadLake) | [BolivarPeak](https://www.openstreetmap.org/user/BolivarPeak) 	 |
-| [MountArarat](https://www.openstreetmap.org/user/MountArarat) | [MarkaguntPlateau](https://www.openstreetmap.org/user/MarkaguntPlateau) 	 |
-| [GuaviareRiver](https://www.openstreetmap.org/user/GuaviareRiver) | [LakeBaikal](https://www.openstreetmap.org/user/LakeBaikal) 	 |
-| [MountParnis](https://www.openstreetmap.org/user/MountParnis) | [KhoperRiver](https://www.openstreetmap.org/user/KhoperRiver) 	 |
-| [ParmaCanal](https://www.openstreetmap.org/user/ParmaCanal) | [MountBabia ](https://www.openstreetmap.org/user/MountBabia ) 	 |
-| [Lake Towada](https://www.openstreetmap.org/user/Lake%20Towada) | [Vermont22](https://www.openstreetmap.org/user/Vermont22) 	 |
-| [LakeNasser](https://www.openstreetmap.org/user/LakeNasser) | [Toluca](https://www.openstreetmap.org/user/Toluca) 	 |
-| [Altiplano14](https://www.openstreetmap.org/user/Altiplano14) | [KapuasRiver](https://www.openstreetmap.org/user/KapuasRiver) 	 |
-| [SetonCanal](https://www.openstreetmap.org/user/SetonCanal) | [LakePoyang](https://www.openstreetmap.org/user/LakePoyang) 	 |
-| [MountShasta](https://www.openstreetmap.org/user/MountShasta) | [MapMagics](https://www.openstreetmap.org/user/MapMagics) 	 |
-| [MissMarcoPolo](https://www.openstreetmap.org/user/MissMarcoPolo) | [OSMCowboy](https://www.openstreetmap.org/user/OSMCowboy) 	 |
-| [Leoriversf](https://www.openstreetmap.org/user/Leoriversf) 	 |
-
